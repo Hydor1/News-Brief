@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daily Tech Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a pre-open market brief for one investor, English or Arabic
+   IDEA the front page of a financial paper's tech section, finding first, your holdings on top
+   PICTURE today's movers as one solid vermilion bar mass, gainers vs losers
+   COLOUR white, black, vermilion #ff4a1c; night on #120d0b
+   TYPE Sofia Sans Condensed 800 + Instrument Sans; IBM Plex Sans Arabic for Arabic
+   LAYOUT laptop: headline + figures left, movers right, watchlist table full width below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5d5753,#b3a8a2);--rule:light-dark(#e4dfdc,#332823);--acc:light-dark(#e63d12,#ff6a42);--neg:light-dark(#3c3735,#8f8580);--tint:light-dark(#fff1ec,#1d1411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-skin=classic]{color-scheme:light}:root[data-skin=night]{color-scheme:dark}
+:root[data-skin=sand]{color-scheme:light;--bg:#f6f1e7;--ink:#1d1a14;--mute:#665d4e;--rule:#e2d9c6;--acc:#1f6b4a;--neg:#5b544a;--tint:#ece4d2}
+:root[data-skin=ice]{color-scheme:light;--bg:#f7f9fc;--ink:#0f1a2a;--mute:#56637a;--rule:#dde3ee;--acc:#1d5fd1;--neg:#46506a;--tint:#e8eefb}
+:root[data-skin=graphite]{color-scheme:dark;--bg:#1a1a1a;--ink:#ececec;--mute:#a3a3a3;--rule:#333333;--acc:#f0a830;--neg:#7d7d7d;--tint:#242424}
+:root[data-skin=midnight]{color-scheme:dark;--bg:#0b1324;--ink:#e6edf7;--mute:#9aa8c0;--rule:#22304a;--acc:#2ec4b6;--neg:#6c7a93;--tint:#111c33}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ctrls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.theme select{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.band{padding-block:clamp(22px,3.2vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.bar-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.date{color:var(--mute);font-size:15px;margin:0}
+.lang{display:inline-flex;border:1.5px solid var(--ink)}
+.lang button{font:600 15px/1 inherit;font-family:inherit;padding:10px 16px;min-height:44px;background:transparent;color:var(--ink);border:0;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+h1,h2,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+html[lang=ar] h1,html[lang=ar] h2{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;letter-spacing:0;line-height:1.3}
+h1{font-size:clamp(32px,4.4vw,50px)}
+h2{font-size:clamp(25px,2.8vw,32px);margin-bottom:12px}
+.lede{font-size:17px;max-width:62ch;margin:14px 0 0}
+.top{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:18px 20px;margin-top:24px;border-top:2px solid var(--ink);padding-top:14px}
+.fig-k{font-size:14px;color:var(--mute)}
+.big{font-size:clamp(30px,3.4vw,40px);white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.up{color:var(--acc)}
+.fig-n{font-size:13px;color:var(--mute)}
+.chart{background:var(--tint);padding:20px 20px 16px}
+.chart h3{font-size:17px;margin:0 0 4px}
+.chart p{margin:0 0 12px;font-size:14px;color:var(--mute)}
+.row{display:grid;grid-template-columns:4.4em minmax(0,1fr) 4.4em;align-items:center;gap:10px;padding:4px 0;font-size:14px;direction:ltr}
+.tk{font-weight:600;white-space:nowrap}
+.trk{position:relative;height:20px}
+.bar{position:absolute;top:0;bottom:0;background:var(--acc)}
+.bar.n{background:var(--neg)}
+.mid{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--ink)}
+.val{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;border-top:2px solid var(--ink)}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.t{font-weight:600;white-space:nowrap;direction:ltr}
+td.m{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;direction:ltr;text-align:end}
+th.m{text-align:end}
+.flag{display:inline-block;width:9px;height:9px;background:var(--acc);margin-inline-end:6px;vertical-align:1px}
+.grp td{background:var(--tint);font-weight:600;font-size:14px;color:var(--mute)}
+.stories{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink)}
+@media(min-width:760px){.stories{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}}
+.st{border-bottom:1px solid var(--rule);padding:16px 0}
+.st h3{font-size:19px;line-height:1.3;margin:0 0 6px}
+.st p{margin:0 0 8px}
+.why{background:var(--tint);padding:8px 12px;font-size:15px}
+.why b{color:var(--acc)}
+.src{font-size:14px;color:var(--mute)}
+.sectors{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:0 32px;border-top:2px solid var(--ink)}
+.sec{border-bottom:1px solid var(--rule);padding:14px 0}
+.sec h3{font-size:17px;margin:0 0 4px}
+.sec p{margin:0;font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(min-width:860px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.cal{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.cal li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.cal .t{font-weight:600;white-space:nowrap;min-width:6.5em}
+.live{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink)}
+.li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.li .tm{font-weight:600;font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
+.li.hot .tm{color:var(--acc)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);padding:1px 8px;margin-inline-end:8px}
+.upd{font-weight:600;color:var(--acc)}
+.foot{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 4px}.wl thead{display:none}.wl tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-block:8px;border-bottom:1px solid var(--rule)}.wl td{border:0;padding:2px 0}.wl td.w{grid-column:1/-1}.wl .grp{display:block}.src-t td{display:block;border:0;padding:2px 0}.src-t tr{display:block;padding-block:8px;border-bottom:1px solid var(--rule)}.src-t thead{display:none}}
+</style>
+</head>
+<body>
+
+<section class="band"><div class="wrap">
+  <div class="bar-top">
+    <p class="date" id="date"></p>
+    <div class="ctrls">
+      <div class="lang" role="group" aria-label="Language"><button id="b-en" type="button">English</button><button id="b-ar" type="button" lang="ar">العربية</button></div>
+      <label class="theme"><span class="vh" id="th-l">Theme</span><select id="theme"></select></label>
+    </div>
+  </div>
+  <div class="top">
+    <div>
+      <h1 id="h1"></h1>
+      <p class="lede" id="lede"></p>
+      <div class="figs" id="figs"></div>
+    </div>
+    <div class="chart">
+      <h3 id="ch-t"></h3>
+      <p id="ch-s"></p>
+      <div id="movers"></div>
+      <div class="note" id="ch-n"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="bar-top"><h2 id="lv-h" style="margin:0"></h2><span class="upd" id="lv-u"></span></div>
+  <div class="live" id="live"></div>
+  <p class="note" id="lv-n"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="wl-h"></h2>
+  <div class="scroll"><table class="wl"><thead><tr><th id="th-t"></th><th id="th-w"></th></tr></thead><tbody id="wl"></tbody></table></div>
+  <p class="note" id="wl-n"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="st-h"></h2>
+  <div class="stories" id="stories"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="cal-h"></h2><ul class="cal" id="cal"></ul>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="src-h"></h2>
+  <div class="scroll"><table class="src-t"><thead><tr><th id="th-s1"></th><th id="th-s2"></th><th id="th-s3"></th></tr></thead><tbody id="srcs"></tbody></table></div>
+</div></section>
+
+<section class="band foot"><div class="wrap" id="foot"></div></section>
+
+<script id="brief-data" type="application/json">{"headline": {"en": "Chip stocks lead a third day of AI recovery as Huang faces Congress", "ar": "أسهم الرقائق تقود اليوم الثالث من تعافي قطاع الذكاء الاصطناعي بينما يمثل هوانغ أمام الكونغرس"}, "lede": {"en": "Nvidia, AMD, Broadcom and Palantir pulled the Nasdaq higher on AI deals and analyst upgrades. Bitcoin bounced after its worst month since 2022. The risk: the 10-year Treasury yield is above 5% and a Fed hike is expected next week.", "ar": "قادت إنفيديا وAMD وبرودكوم وبالانتير مؤشر ناسداك للارتفاع بفضل صفقات الذكاء الاصطناعي وترقيات المحللين. وارتد البيتكوين بعد أسوأ شهر له منذ 2022. أما الخطر فهو تجاوز عائد سندات الخزانة لأجل 10 سنوات مستوى 5% وتوقع رفع الفائدة الأسبوع المقبل."}, "movers_note": {"en": "Intraday readings between 10:00 and 11:45 AM New York time, so they will move. Sources in the tables below.", "ar": "قراءات خلال الجلسة بين 10:00 و11:45 صباحاً بتوقيت نيويورك، لذا ستتغير. المصادر في الجداول أدناه."}, "summary": {"en": "", "ar": ""}, "footer": {"en": "Built from AP, StockTitan (which compiles company press releases), JournalArta, CoinDesk, 24/7 Wall St., Fast Company (reporting the WSJ), USAGold and Press Gazette. Some pages, such as the Washington Post, could not be read. \"Why it matters\" lines are analysis, not reported fact. Nothing here is investment advice.", "ar": "مبني على مصادر منها AP وStockTitan (الذي يجمع البيانات الصحفية للشركات) وJournalArta وCoinDesk و24/7 Wall St. وFast Company (نقلاً عن وول ستريت جورنال) وUSAGold وPress Gazette. تعذّرت قراءة بعض الصفحات مثل واشنطن بوست. فقرات \"لماذا يهم\" تحليل وليست أخباراً مؤكدة. لا شيء هنا يُعد نصيحة استثمارية."}, "figures": [{"label": {"en": "Nasdaq Composite", "ar": "ناسداك المركب"}, "value": "+1.0%", "note": {"en": "S\u0026P 500 +0.7%", "ar": "إس آند بي 500 ‎+0.7%"}, "positive": true}, {"label": {"en": "Chip ETF (SMH)", "ar": "صندوق الرقائق SMH"}, "value": "+3.0%", "note": {"en": "QQQ +1.3%", "ar": "QQQ ‎+1.3%"}, "positive": true}, {"label": {"en": "Bitcoin", "ar": "بيتكوين"}, "value": "$60,650", "note": {"en": "+3.1% in 24h", "ar": "‎+3.1% خلال 24 ساعة"}, "positive": false}, {"label": {"en": "US 10-year yield", "ar": "عائد السندات الأمريكية 10 سنوات"}, "value": "5.05%", "note": {"en": "from 4.93% Monday", "ar": "من 4.93% يوم الاثنين"}, "positive": false}], "movers": [{"ticker": "CBRS", "pct": 26.9}, {"ticker": "MARA", "pct": 11.0}, {"ticker": "AMD", "pct": 7.6}, {"ticker": "PLTR", "pct": 7.0}, {"ticker": "NVDA", "pct": 4.2}, {"ticker": "AVGO", "pct": 3.7}, {"ticker": "GOOGL", "pct": 0.9}, {"ticker": "AMZN", "pct": -0.9}, {"ticker": "AAPL", "pct": -1.0}, {"ticker": "PRGS", "pct": -17.0}], "latest": [{"time": "18:21", "alert": false, "text": {"en": "Micron says it has substantial room to buy back shares.", "ar": "مايكرون تقول إن لديها قدرة كبيرة على إعادة شراء أسهمها."}, "sources": [{"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"}]}, {"time": "17:39", "alert": false, "text": {"en": "Nvidia CFO Colette Kress says there is no evidence AI spending is peaking.", "ar": "المديرة المالية لإنفيديا كوليت كريس تقول إنه لا يوجد دليل على أن الإنفاق على الذكاء الاصطناعي بلغ ذروته."}, "sources": [{"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"}]}, {"time": "16:14", "alert": false, "text": {"en": "Salesforce expands its partnership with Nvidia.", "ar": "سيلزفورس توسّع شراكتها مع إنفيديا."}, "sources": [{"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"}]}, {"time": "19:45", "alert": false, "text": {"en": "Nasdaq up 1.0%, S\u0026P 500 up 0.7%, heading for a third straight gain. AMD up 7.6%, Broadcom up 5.1%. 10-year yield at 5.05%.", "ar": "ناسداك يرتفع 1.0% وإس آند بي 500 يرتفع 0.7% متجهاً لثالث مكسب متتالٍ. AMD ترتفع 7.6% وبرودكوم 5.1%. عائد السندات لأجل 10 سنوات عند 5.05%."}, "sources": [{"name": "AP", "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"}]}, {"time": "19:37", "alert": false, "text": {"en": "Bitcoin about $60,650, up 3.1% in 24 hours. MARA up 11% with crypto stocks.", "ar": "البيتكوين عند نحو 60,650 دولاراً مرتفعاً 3.1% خلال 24 ساعة. MARA ترتفع 11% مع أسهم العملات المشفرة."}, "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"}]}, {"time": "18:53", "alert": false, "text": {"en": "Apple slips 1% to $350.63, lagging the market with no clear news.", "ar": "أبل تتراجع 1% إلى 350.63 دولاراً متأخرة عن السوق دون أخبار واضحة."}, "sources": [{"name": "JournalArta", "url": "https://journalarta.com/en/2026/12/01/apple-stock-slips-to-350-63-as-sp-500-gains/"}]}, {"time": "17:30", "alert": true, "text": {"en": "US market opens. Nvidia up about 4% as Jensen Huang begins closed-door sessions in Congress on China exports.", "ar": "افتتاح السوق الأمريكي. إنفيديا ترتفع نحو 4% مع بدء جنسن هوانغ جلسات مغلقة في الكونغرس بشأن صادرات الرقائق للصين."}, "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]}, {"time": "15:01", "alert": false, "text": {"en": "Amazon plans about $13 billion of convertible bonds due 2030. Shares down 0.9% before the open.", "ar": "أمازون تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030. السهم يتراجع 0.9% قبل الافتتاح."}, "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]}, {"time": "13:00", "alert": true, "text": {"en": "Nvidia signs a multiyear deal with Cerebras and unveils a space computer designed with SpaceX.", "ar": "إنفيديا توقع صفقة متعددة السنوات مع Cerebras وتكشف عن حاسوب فضائي صُمم مع سبيس إكس."}, "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]}], "watchlist": [{"ticker": "TSLA", "text": {"en": "WSJ reports SpaceX is closer to a deal to buy Tesla, possibly by year-end, at a premium of at least 20% over Friday's $400 close. No terms signed. Stock rose as much as 4% Monday.", "ar": "ذكرت وول ستريت جورنال أن سبيس إكس اقتربت من صفقة للاستحواذ على تسلا، ربما قبل نهاية العام، بعلاوة لا تقل عن 20% فوق إغلاق الجمعة البالغ 400 دولار. لم تُوقّع أي شروط بعد. ارتفع السهم حتى 4% يوم الاثنين."}, "sources": []}, {"ticker": "AAPL", "text": {"en": "At $350.63, lagging the market with no clear catalyst. Apple signed 21 news publishers to supply Siri AI answers. COO Sabih Khan sold about $38.8M of stock last week.", "ar": "عند 350.63 دولاراً متأخراً عن السوق دون محفز واضح. وقّعت أبل مع 21 ناشراً إخبارياً لتزويد إجابات Siri بالذكاء الاصطناعي. باع مدير العمليات صبيح خان أسهماً بنحو 38.8 مليون دولار الأسبوع الماضي."}, "sources": []}, {"ticker": "META", "text": {"en": "No company news found today. Investors are focused on its AI spending.", "ar": "لم أجد أخباراً عن الشركة اليوم. تركيز المستثمرين على إنفاقها على الذكاء الاصطناعي."}, "sources": []}, {"ticker": "AMZN", "text": {"en": "Plans about $13 billion of convertible bonds due 2030, likely to fund AI and cloud spending. Shares were down 0.9% before the open.", "ar": "تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030، على الأرجح لتمويل الإنفاق على الذكاء الاصطناعي والسحابة. تراجع السهم 0.9% قبل الافتتاح."}, "sources": []}, {"ticker": "NVDA", "text": {"en": "Up 4.2%. Multiyear deal with Cerebras, a space computer designed with SpaceX, and CEO Huang, reinstated last month after a brief ouster, in closed-door sessions in Congress over China export questions. A reported idea of a US government stake is unconfirmed.", "ar": "ارتفع 4.2%. صفقة متعددة السنوات مع Cerebras، وحاسوب فضائي صُمم مع سبيس إكس، ومثول الرئيس التنفيذي هوانغ، الذي أُعيد إلى منصبه الشهر الماضي بعد إقالة قصيرة، في جلسات مغلقة بالكونغرس بشأن تصدير الرقائق للصين. فكرة حصة حكومية أمريكية مذكورة في التقارير لكنها غير مؤكدة."}, "sources": []}, {"ticker": "MSFT", "text": {"en": "Around $478, testing a 20-day low as its correction deepens (headline only, no catalyst found).", "ar": "عند نحو 478 دولاراً، يختبر أدنى مستوى في 20 يوماً مع تعمّق التصحيح (عنوان فقط، دون محفز واضح)."}, "sources": []}, {"ticker": "GOOG", "text": {"en": "GOOGL at $297.68 after jumping 7.4% Monday. Still 26% below its May high.", "ar": "سهم GOOGL عند 297.68 دولاراً بعد قفزة 7.4% يوم الاثنين. لا يزال أقل بنسبة 26% من قمته في مايو."}, "sources": []}, {"ticker": "PLTR", "text": {"en": "At $179.46. Bernstein started coverage at Outperform with a $274 target; Stifel at Buy with $205.", "ar": "عند 179.46 دولاراً. بدأت Bernstein تغطيته بتوصية أداء متفوق وسعر مستهدف 274 دولاراً، وStifel بتوصية شراء ومستهدف 205 دولارات."}, "sources": []}, {"ticker": "AMD", "text": {"en": "Up 7.6%, one of the day's biggest chip gainers as AI stocks recover.", "ar": "ارتفع 7.6%، من أكبر الرابحين في قطاع الرقائق اليوم مع تعافي أسهم الذكاء الاصطناعي."}, "sources": []}, {"ticker": "AGLT", "text": {"en": "I believe this is Agility Robotics (humanoid robots, Nasdaq). No news found. Please confirm it's the right company.", "ar": "أعتقد أنه Agility Robotics (روبوتات بشرية الشكل، ناسداك). لم أجد أخباراً. أرجو تأكيد أنها الشركة الصحيحة."}, "sources": []}, {"ticker": "SPCX", "text": {"en": "SpaceX is the buyer in the Tesla talks and co-designed Nvidia's new space computer. Rose as much as 3% Monday.", "ar": "سبيس إكس هي المشتري في محادثات تسلا، وشاركت في تصميم حاسوب إنفيديا الفضائي الجديد. ارتفع السهم حتى 3% يوم الاثنين."}, "sources": []}, {"ticker": "MARA", "text": {"en": "At $6.53, riding the crypto rebound. No company news.", "ar": "عند 6.53 دولار مستفيداً من ارتداد العملات المشفرة. لا أخبار خاصة بالشركة."}, "sources": []}, {"ticker": "HYMC", "text": {"en": "No company news. Gold rose 0.5% to about $3,647 an ounce.", "ar": "لا أخبار خاصة بالشركة. ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً للأونصة."}, "sources": []}, {"ticker": "ARM", "text": {"en": "No company news found. The chip group rose about 3%.", "ar": "لم أجد أخباراً عن الشركة. ارتفع قطاع الرقائق نحو 3%."}, "sources": []}, {"ticker": "IONQ", "text": {"en": "Closed +3.0% Monday at $26.49 on record quarterly revenue of $173.8M and raised guidance.", "ar": "أغلق مرتفعاً 3.0% يوم الاثنين عند 26.49 دولاراً بعد إيرادات فصلية قياسية بلغت 173.8 مليون دولار ورفع التوقعات."}, "sources": []}, {"ticker": "SOFI", "text": {"en": "No company news found. Peers Robinhood and Coinbase rose about 7.7%.", "ar": "لم أجد أخباراً عن الشركة. ارتفع المنافسان Robinhood وCoinbase بنحو 7.7%."}, "sources": []}, {"ticker": "ENPH", "text": {"en": "No company news found today.", "ar": "لم أجد أخباراً عن الشركة اليوم."}, "sources": []}, {"ticker": "ASML", "text": {"en": "No company news found. Korea's record chip exports point to strong demand for chip equipment.", "ar": "لم أجد أخباراً عن الشركة. صادرات كوريا القياسية من الرقائق تشير إلى طلب قوي على معدات تصنيعها."}, "sources": []}, {"ticker": "AVGO", "text": {"en": "Up 3.7% to $336.17 with the chip group (AP had it +5.1% later). Earnings due 9 December after the close.", "ar": "ارتفع 3.7% إلى 336.17 دولاراً مع قطاع الرقائق (وأظهرت AP ارتفاعه 5.1% لاحقاً). النتائج في 9 ديسمبر بعد الإغلاق."}, "sources": []}, {"ticker": "RKLB", "text": {"en": "No fresh news found today. Last quarter brought record revenue, but its Neutron rocket's first launch slipped to 2027.", "ar": "لم أجد أخباراً جديدة اليوم. حقق الربع الأخير إيرادات قياسية، لكن أول إطلاق لصاروخ Neutron تأجل إلى 2027."}, "sources": []}, {"ticker": "BTCUSD", "text": {"en": "About $60,650, bouncing after a drop of nearly 25% in November, its worst month since 2022.", "ar": "نحو 60,650 دولاراً، مرتداً بعد هبوط يقارب 25% في نوفمبر، وهو أسوأ شهر له منذ 2022."}, "sources": []}], "stories": [{"title": {"en": "Nvidia rallies while Jensen Huang testifies on Capitol Hill", "ar": "إنفيديا ترتفع بينما يدلي جنسن هوانغ بشهادته في الكونغرس"}, "body": {"en": "Huang, reinstated as CEO after a brief ouster in November, is answering lawmakers' questions in closed-door sessions over export controls and whether Nvidia chips reached China. Nvidia is now about 34% below its 6 October record, after nearly halving.", "ar": "يجيب هوانغ، الذي أُعيد رئيساً تنفيذياً بعد إقالة قصيرة في نوفمبر، عن أسئلة المشرعين في جلسات مغلقة حول قيود التصدير وما إذا كانت رقائق إنفيديا وصلت إلى الصين. السهم الآن أقل بنحو 34% من قمته في 6 أكتوبر بعد أن كاد يفقد نصف قيمته."}, "why": {"en": "Export rules are the biggest swing factor for Nvidia's China sales and can move the whole chip group, including AMD, AVGO, ARM and ASML on your list.", "ar": "قيود التصدير هي العامل الأكبر في مبيعات إنفيديا للصين، ويمكن أن تحرك قطاع الرقائق بأكمله، بما فيه AMD وAVGO وARM وASML في قائمتك."}, "label": "confirmed", "sources": [{"name": "AP", "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"}, {"name": "Washington Post", "url": "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/"}]}, {"title": {"en": "SpaceX moves closer to buying Tesla", "ar": "سبيس إكس تقترب من الاستحواذ على تسلا"}, "body": {"en": "The Wall Street Journal reports the companies could announce a deal by year-end. Advisers expect a premium of at least 20% over Tesla's $400 Friday close. No terms are signed.", "ar": "تقول وول ستريت جورنال إن الشركتين قد تعلنان صفقة قبل نهاية العام. ويتوقع المستشارون علاوة لا تقل عن 20% فوق إغلاق تسلا يوم الجمعة عند 400 دولار. لم تُوقّع أي شروط."}, "why": {"en": "This touches two names on your list, TSLA and SPCX. A deal price near $480 or more would set a floor for Tesla; a collapse in talks would remove it.", "ar": "يمس هذا سهمين في قائمتك، TSLA وSPCX. سعر صفقة قرب 480 دولاراً أو أكثر سيضع حداً أدنى لسهم تسلا، وانهيار المحادثات سيزيله."}, "label": "confirmed", "sources": [{"name": "Fast Company, citing WSJ", "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"}]}, {"title": {"en": "Cerebras jumps 27% on a multiyear Nvidia deal", "ar": "Cerebras تقفز 27% بعد صفقة متعددة السنوات مع إنفيديا"}, "body": {"en": "The deal pairs Nvidia GB300 racks with Cerebras systems. Nvidia also unveiled Kyber Galaxy, a space version of its Vera Rubin system designed with SpaceX.", "ar": "تجمع الصفقة بين خوادم إنفيديا GB300 وأنظمة Cerebras. كما كشفت إنفيديا عن Kyber Galaxy، نسخة فضائية من نظام Vera Rubin صُممت مع سبيس إكس."}, "why": {"en": "Nvidia is partnering with rival chip makers instead of fighting them, which widens its reach.", "ar": "إنفيديا تتعاون مع منافسيها في صناعة الرقائق بدلاً من محاربتهم، مما يوسع نفوذها."}, "label": "confirmed", "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]}, {"title": {"en": "Palantir climbs 7% on two bullish analyst starts", "ar": "بالانتير ترتفع 7% بعد بدء تغطية إيجابية من محللَين"}, "body": {"en": "Bernstein set a $274 target and Stifel started at Buy. Last quarter revenue rose 96% to $2.31 billion.", "ar": "حددت Bernstein سعراً مستهدفاً عند 274 دولاراً وبدأت Stifel بتوصية شراء. ارتفعت إيرادات الربع الأخير 96% إلى 2.31 مليار دولار."}, "why": {"en": "Wall Street is still paying up for software that sells AI to governments and large firms.", "ar": "لا تزال وول ستريت مستعدة لدفع أسعار مرتفعة لشركات البرمجيات التي تبيع الذكاء الاصطناعي للحكومات والشركات الكبرى."}, "label": "confirmed", "sources": [{"name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/01/palantir-rallies-7-as-bernstein-sets-274-target-and-stifel-starts-at-buy-snowflake-and-c3-ai-rise-3/"}]}, {"title": {"en": "Hut 8 signs a $7.2 billion AI data center lease", "ar": "Hut 8 توقع عقد إيجار مركز بيانات للذكاء الاصطناعي بقيمة 7.2 مليار دولار"}, "body": {"en": "An 18-year lease with an unnamed AI lab, worth up to about $21.3 billion with renewals. Crypto miners are turning their power sites into AI data centers.", "ar": "عقد لمدة 18 عاماً مع مختبر ذكاء اصطناعي غير مسمى، قد تصل قيمته إلى نحو 21.3 مليار دولار مع التجديد. شركات تعدين العملات المشفرة تحوّل مواقع الطاقة لديها إلى مراكز بيانات للذكاء الاصطناعي."}, "why": {"en": "A path MARA could follow, and a sign that AI demand for power hasn't cooled.", "ar": "مسار قد تسلكه MARA، ومؤشر على أن طلب الذكاء الاصطناعي على الطاقة لم يتراجع."}, "label": "confirmed", "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]}, {"title": {"en": "Rates are the headwind to watch", "ar": "أسعار الفائدة هي العائق الذي يجب مراقبته"}, "body": {"en": "The 10-year yield hit 5.05% and much of Wall Street expects the Fed to resume rate hikes on 8 to 9 December. Brent oil jumped 5.2% to $95.", "ar": "بلغ عائد السندات لأجل 10 سنوات 5.05%، ويتوقع كثيرون في وول ستريت أن يستأنف الفيدرالي رفع الفائدة في 8 و9 ديسمبر. وقفز خام برنت 5.2% إلى 95 دولاراً."}, "why": {"en": "High-valuation tech, crypto and space stocks are the most sensitive to rising yields, so a hawkish Fed could cut short this rally.", "ar": "أسهم التقنية والعملات المشفرة والفضاء ذات التقييمات المرتفعة هي الأكثر تأثراً بارتفاع العوائد، لذا قد يوقف فيدرالي متشدد هذا الارتفاع."}, "label": "confirmed", "sources": [{"name": "AP", "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"}]}], "also_noted": [{"title": {"en": "Crypto", "ar": "العملات المشفرة"}, "body": {"en": "Bitcoin bounced about 3% to $60,650 after falling nearly 25% in November. Coinbase, Robinhood and Strategy rose 7 to 8%. A Fed hike is the main risk.", "ar": "ارتد البيتكوين نحو 3% إلى 60,650 دولاراً بعد هبوط يقارب 25% في نوفمبر. ارتفعت Coinbase وRobinhood وStrategy بين 7 و8%. رفع الفائدة هو الخطر الرئيسي."}, "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"}]}, {"title": {"en": "Fintech", "ar": "التقنية المالية"}, "body": {"en": "Robinhood up 7.7% with crypto. No SoFi-specific news. Higher rates can help lenders' margins but hurt loan demand.", "ar": "ارتفعت Robinhood بنسبة 7.7% مع العملات المشفرة. لا أخبار خاصة بـSoFi. ارتفاع الفائدة قد يحسن هوامش المقرضين لكنه يضعف الطلب على القروض."}, "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"}]}, {"title": {"en": "Space", "ar": "الفضاء"}, "body": {"en": "The Tesla and SpaceX merger talks and Nvidia's space computer keep the sector in focus. No new Rocket Lab news today.", "ar": "محادثات الاندماج بين تسلا وسبيس إكس وحاسوب إنفيديا الفضائي تبقي القطاع في دائرة الاهتمام. لا أخبار جديدة عن Rocket Lab اليوم."}, "sources": [{"name": "Fast Company", "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"}]}, {"title": {"en": "Quantum", "ar": "الحوسبة الكمية"}, "body": {"en": "Infleqtion rose 15% after agreeing to install a quantum computer at Nvidia's research center. IonQ posted record revenue and raised guidance.", "ar": "ارتفعت Infleqtion بنسبة 15% بعد الاتفاق على تركيب حاسوب كمي في مركز أبحاث إنفيديا. وحققت IonQ إيرادات قياسية ورفعت توقعاتها."}, "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}, {"name": "Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/01/ionq-shares-rise-record-q3-revenue"}]}, {"title": {"en": "Clean energy", "ar": "الطاقة النظيفة"}, "body": {"en": "No major solar headline found today. Rising yields are a headwind for solar companies like Enphase, which depend on financing.", "ar": "لم أجد أخباراً بارزة عن الطاقة الشمسية اليوم. ارتفاع العوائد عائق أمام شركات الطاقة الشمسية مثل Enphase التي تعتمد على التمويل."}, "sources": []}, {"title": {"en": "Gold mining", "ar": "تعدين الذهب"}, "body": {"en": "Gold rose 0.5% to about $3,647 after three monthly losses. The World Gold Council says the dollar looks stretched. Resistance near $3,700.", "ar": "ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً بعد ثلاثة أشهر من الخسائر. يرى مجلس الذهب العالمي أن الدولار مبالغ في قيمته. المقاومة قرب 3,700 دولار."}, "sources": [{"name": "USAGold", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"}]}], "upcoming": [{"when": {"en": "Today, after close", "ar": "اليوم بعد الإغلاق"}, "what": {"en": "Earnings: Marvell, CrowdStrike, Credo, MongoDB, Okta, GitLab. Marvell is a read on AI networking demand.", "ar": "نتائج: Marvell وCrowdStrike وCredo وMongoDB وOkta وGitLab. نتائج Marvell مؤشر على الطلب على شبكات الذكاء الاصطناعي."}}, {"when": {"en": "Thursday", "ar": "الخميس"}, "what": {"en": "Huang appears before the Senate Banking Committee.", "ar": "يمثل هوانغ أمام لجنة البنوك في مجلس الشيوخ."}}, {"when": {"en": "8–9 Dec", "ar": "8–9 ديسمبر"}, "what": {"en": "Federal Reserve rate decision. A hike is widely expected.", "ar": "قرار الفيدرالي بشأن الفائدة. رفعها متوقع على نطاق واسع."}}, {"when": {"en": "9 Dec", "ar": "9 ديسمبر"}, "what": {"en": "Broadcom (AVGO) earnings after the close.", "ar": "نتائج برودكوم (AVGO) بعد الإغلاق."}}], "title": {"en": "Daily Tech Brief", "ar": "الملخص التقني اليومي"}, "date_line": {"en": "Tuesday 1 December 2026 · This page updates through the day as important news lands; all times are Riyadh time", "ar": "الثلاثاء 1 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"}, "last_updated": {"en": "Last updated 9:44 PM Riyadh", "ar": "آخر تحديث 9:44 مساءً بتوقيت الرياض"}, "made_by": "mock / sample-data", "trusted_sources": [{"name": "Reuters", "why": {"en": "Wire service with strict sourcing; often first on deals and policy", "ar": "وكالة أنباء بمعايير توثيق صارمة؛ غالباً الأولى في أخبار الصفقات والسياسات"}, "access": {"en": "Mostly free with sign-up", "ar": "مجاني غالباً مع التسجيل"}}, {"name": "Bloomberg", "why": {"en": "Deepest market data and many deal scoops", "ar": "أعمق بيانات للأسواق وكثير من الأخبار الحصرية"}, "access": {"en": "Paywall", "ar": "اشتراك مدفوع"}}, {"name": "Financial Times", "why": {"en": "Global tech, chips and policy; careful sourcing", "ar": "التقنية العالمية والرقائق والسياسات بتوثيق دقيق"}, "access": {"en": "Paywall", "ar": "اشتراك مدفوع"}}, {"name": "Wall Street Journal", "why": {"en": "Big tech, earnings and Washington; frequent scoops", "ar": "شركات التقنية الكبرى والنتائج وواشنطن؛ أخبار حصرية متكررة"}, "access": {"en": "Paywall", "ar": "اشتراك مدفوع"}}, {"name": "AP", "why": {"en": "Neutral wire with a reliable daily market wrap", "ar": "وكالة محايدة بملخص يومي موثوق للأسواق"}, "access": {"en": "Free", "ar": "مجاني"}}, {"name": "CNBC", "why": {"en": "Fast market reaction and executive interviews", "ar": "رد فعل سريع للأسواق ومقابلات مع التنفيذيين"}, "access": {"en": "Mostly free", "ar": "مجاني غالباً"}}, {"name": "The Information", "why": {"en": "Inside news on AI labs and big tech", "ar": "أخبار من الداخل عن مختبرات الذكاء الاصطناعي وشركات التقنية الكبرى"}, "access": {"en": "Paywall, expensive", "ar": "اشتراك مدفوع ومرتفع"}}, {"name": "Nikkei Asia", "why": {"en": "Asian chip supply chain: TSMC, Samsung", "ar": "سلسلة توريد الرقائق في آسيا: TSMC وسامسونج"}, "access": {"en": "Paywall", "ar": "اشتراك مدفوع"}}, {"name": "CoinDesk", "why": {"en": "Leading crypto market news", "ar": "أبرز أخبار سوق العملات المشفرة"}, "access": {"en": "Free", "ar": "مجاني"}}, {"name": "Company releases and SEC filings", "why": {"en": "Primary source for every number", "ar": "المصدر الأساسي لكل رقم"}, "access": {"en": "Free", "ar": "مجاني"}}, {"name": "Asharq Business with Bloomberg", "why": {"en": "Bloomberg's reporting in Arabic, good for reading the news in your language", "ar": "تقارير بلومبرغ باللغة العربية، مناسبة لقراءة الأخبار بلغتك"}, "access": {"en": "Mostly free", "ar": "مجاني غالباً"}}, {"name": "Barron's and MarketWatch", "why": {"en": "Dow Jones titles focused on stocks, analyst calls and what moves prices", "ar": "مطبوعات داو جونز المتخصصة في الأسهم وتوصيات المحللين ومحركات الأسعار"}, "access": {"en": "Barron's paywall, MarketWatch mostly free", "ar": "Barron's مدفوع، وMarketWatch مجاني غالباً"}}, {"name": "SemiAnalysis", "why": {"en": "Deep, well-sourced research on chips and AI data centers; widely read by the industry", "ar": "أبحاث معمقة وموثقة عن الرقائق ومراكز بيانات الذكاء الاصطناعي، يقرؤها أهل الصناعة"}, "access": {"en": "Some free, full reports paid", "ar": "بعضه مجاني والتقارير الكاملة مدفوعة"}}, {"name": "TechCrunch", "why": {"en": "Startup funding and product news, early signals on AI companies", "ar": "أخبار تمويل الشركات الناشئة والمنتجات، وإشارات مبكرة عن شركات الذكاء الاصطناعي"}, "access": {"en": "Mostly free", "ar": "مجاني غالباً"}}, {"name": "The Block", "why": {"en": "Crypto news and data with a strong research desk", "ar": "أخبار وبيانات العملات المشفرة مع فريق أبحاث قوي"}, "access": {"en": "Mostly free", "ar": "مجاني غالباً"}}, {"name": "SpaceNews", "why": {"en": "The industry's trade paper for launches and contracts (RKLB, SpaceX)", "ar": "الصحيفة المتخصصة لصناعة الفضاء في الإطلاقات والعقود (RKLB وسبيس إكس)"}, "access": {"en": "Partly paywalled", "ar": "مدفوع جزئياً"}}, {"name": "The Quantum Insider", "why": {"en": "Tracks quantum computing companies, deals and research (IONQ)", "ar": "يتابع شركات الحوسبة الكمية وصفقاتها وأبحاثها (IONQ)"}, "access": {"en": "Mostly free", "ar": "مجاني غالباً"}}, {"name": "Kitco and World Gold Council", "why": {"en": "Gold prices, mining news and official gold demand data (HYMC)", "ar": "أسعار الذهب وأخبار التعدين وبيانات الطلب الرسمية على الذهب (HYMC)"}, "access": {"en": "Free", "ar": "مجاني"}}, {"name": "Canary Media", "why": {"en": "Clean energy and solar industry reporting (ENPH)", "ar": "تغطية قطاع الطاقة النظيفة والطاقة الشمسية (ENPH)"}, "access": {"en": "Free", "ar": "مجاني"}}], "roundup_date": "2026-12-01", "updated_at": "2026-12-01T18:44:49+00:00", "mode": "roundup", "watchlist_source": "config.json"}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('brief-data').textContent);
+const L={
+lvH:["Latest","آخر المستجدات"],alert:["Alert","تنبيه"],
+lvN:["Newest first. Items marked Alert are the ones that also send you a notification.","الأحدث أولاً. الأخبار المعلّمة بكلمة تنبيه هي التي ترسل لك إشعاراً أيضاً."],
+chT:["Today's biggest movers","أكبر التحركات اليوم"],chS:["Percent change vs previous close","نسبة التغير مقارنة بالإغلاق السابق"],
+wlH:["Your watchlist","قائمة متابعتك"],thT:["Stock","السهم"],thW:["What happened","ما الذي حدث"],
+wlN:["When a stock has no news, the line says so plainly.","عندما لا توجد أخبار عن سهم، يذكر السطر ذلك بوضوح."],
+stH:["What matters today","أهم ما يجب معرفته اليوم"],why:["Why it matters:","لماذا يهم:"],an:["Analysis","تحليل"],
+alsoH:["Also noted","أخبار أخرى"],
+calH:["Coming up","مواعيد قادمة"],
+srcH:["Sources this brief draws on","المصادر التي يعتمد عليها الملخص"],s1:["Source","المصدر"],s2:["Why trusted","سبب الثقة"],s3:["Access","الوصول"],
+lab:{"single-source":["Single source","مصدر واحد"],"unconfirmed":["Unconfirmed","غير مؤكد"]},
+by:["Written by","كتبه"],empty:["Nothing yet.","لا شيء بعد."],
+thL:["Theme","المظهر"],wlS:["List synced from","القائمة متزامنة من"],
+themes:[["","Main (follows device)","الأساسي (حسب الجهاز)"],["classic","Light · Classic","فاتح · كلاسيكي"],["sand","Light · Sand","فاتح · رملي"],["ice","Light · Ice","فاتح · ثلجي"],["night","Dark · Night","داكن · ليلي"],["graphite","Dark · Graphite","داكن · رصاصي"],["midnight","Dark · Midnight","داكن · كحلي"]]
+};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=(o,i)=>esc(o?(i?(o.ar||o.en):(o.en||o.ar)):'');
+const okUrl=u=>/^https?:\/\//i.test(u||'');
+const src=a=>(a||[]).filter(s=>s&&s.name).map(s=>okUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)).join(' · ');
+const num=v=>{const n=Number(v);return isFinite(n)?n:0};
+function movers(){
+  const m=(D.movers||[]).map(x=>[x.ticker,num(x.pct)]);
+  if(!m.length){$('movers').innerHTML='';return}
+  const max=Math.max(...m.map(x=>Math.abs(x[1])),0.1);
+  const neg=Math.max(...m.filter(x=>x[1]<0).map(x=>-x[1]),0);
+  const pos=Math.max(...m.filter(x=>x[1]>0).map(x=>x[1]),0);
+  const scale=100/((pos+neg)||max),zero=neg*scale;
+  $('movers').innerHTML=m.map(([tk,v])=>{const w=Math.abs(v)*scale,left=v>=0?zero:zero-w;return `<div class="row"><span class="tk">${esc(tk)}</span><span class="trk"><span class="bar${v<0?' n':''}" style="left:${left}%;width:${w}%"></span><span class="mid" style="left:${zero}%"></span></span><span class="val${v>0?' up':''}">${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(1)}%</span></div>`}).join('');
+}
+function render(lang){
+  const i=lang==='ar'?1:0;
+  document.documentElement.lang=lang;document.documentElement.dir=i?'rtl':'ltr';
+  document.title=t(D.title,i)||'Daily Tech Brief';
+  $('b-en').setAttribute('aria-pressed',!i);$('b-ar').setAttribute('aria-pressed',!!i);
+  const fixed={'ch-t':'chT','ch-s':'chS','wl-h':'wlH','th-t':'thT','th-w':'thW','wl-n':'wlN','st-h':'stH','cal-h':'calH','src-h':'srcH','th-s1':'s1','th-s2':'s2','th-s3':'s3','lv-h':'lvH','lv-n':'lvN'};
+  for(const k in fixed)$(k).textContent=L[fixed[k]][i];
+  $('date').innerHTML=t(D.date_line,i);
+  $('lv-u').innerHTML=t(D.last_updated,i);
+  $('h1').innerHTML=t(D.headline,i);$('lede').innerHTML=t(D.lede,i);$('ch-n').innerHTML=t(D.movers_note,i);
+  $('figs').innerHTML=(D.figures||[]).map(f=>`<div><div class="fig-k">${t(f.label,i)}</div><div class="big${f.positive?' up':''}">${esc(f.value)}</div><div class="fig-n">${t(f.note,i)}</div></div>`).join('');
+  $('wl').innerHTML=(D.watchlist||[]).map(r=>`<tr><td class="t">${esc(r.ticker)}</td><td class="w">${t(r.text,i)}${(r.sources||[]).length?` <span class="src">${src(r.sources)}</span>`:''}</td></tr>`).join('');
+  const lab=s=>L.lab[s.label]?`<span class="tag">${L.lab[s.label][i]}</span>`:'';
+  $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"><h3>${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
+  $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"><h3>${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
+  const lv=(D.latest||[]).slice().sort((a,b)=>String(b.time).localeCompare(String(a.time)));
+  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"><span class="tm">${esc(x.time)}</span><span>${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('cal').innerHTML=(D.upcoming||[]).map(c=>`<li><span class="t">${t(c.when,i)}</span><span>${t(c.what,i)}</span></li>`).join('');
+  $('srcs').innerHTML=(D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');
+  $('foot').innerHTML=`${t(D.footer,i)}${D.made_by?` <br>${L.by[i]}: ${esc(D.made_by)}`:''}`;
+  if(D.watchlist_source)$('wl-n').textContent=L.wlN[i]+' '+L.wlS[i]+' '+D.watchlist_source+'.';
+  $('th-l').textContent=L.thL[i];
+  const cur=document.documentElement.dataset.skin||'';
+  $('theme').innerHTML=L.themes.map(x=>`<option value="${x[0]}"${x[0]===cur?' selected':''}>${x[1+i]}</option>`).join('');
+  try{localStorage.setItem('lang',lang)}catch(e){}
+}
+function skin(v){if(v)document.documentElement.dataset.skin=v;else delete document.documentElement.dataset.skin;try{localStorage.setItem('skin',v)}catch(e){}}
+try{skin(localStorage.getItem('skin')||'')}catch(e){}
+$('theme').onchange=e=>skin(e.target.value);
+movers();
+let start='en';try{start=localStorage.getItem('lang')||'en'}catch(e){}
+$('b-en').onclick=()=>render('en');$('b-ar').onclick=()=>render('ar');
+render(start);
+}
+</script>
+</body>
+</html>

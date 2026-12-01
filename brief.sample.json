@@ -1,0 +1,679 @@
+{
+ "headline": {
+  "en": "Chip stocks lead a third day of AI recovery as Huang faces Congress",
+  "ar": "أسهم الرقائق تقود اليوم الثالث من تعافي قطاع الذكاء الاصطناعي بينما يمثل هوانغ أمام الكونغرس"
+ },
+ "lede": {
+  "en": "Nvidia, AMD, Broadcom and Palantir pulled the Nasdaq higher on AI deals and analyst upgrades. Bitcoin bounced after its worst month since 2022. The risk: the 10-year Treasury yield is above 5% and a Fed hike is expected next week.",
+  "ar": "قادت إنفيديا وAMD وبرودكوم وبالانتير مؤشر ناسداك للارتفاع بفضل صفقات الذكاء الاصطناعي وترقيات المحللين. وارتد البيتكوين بعد أسوأ شهر له منذ 2022. أما الخطر فهو تجاوز عائد سندات الخزانة لأجل 10 سنوات مستوى 5% وتوقع رفع الفائدة الأسبوع المقبل."
+ },
+ "figures": [
+  {
+   "label": {
+    "en": "Nasdaq Composite",
+    "ar": "ناسداك المركب"
+   },
+   "value": "+1.0%",
+   "note": {
+    "en": "S&P 500 +0.7%",
+    "ar": "إس آند بي 500 ‎+0.7%"
+   },
+   "positive": true
+  },
+  {
+   "label": {
+    "en": "Chip ETF (SMH)",
+    "ar": "صندوق الرقائق SMH"
+   },
+   "value": "+3.0%",
+   "note": {
+    "en": "QQQ +1.3%",
+    "ar": "QQQ ‎+1.3%"
+   },
+   "positive": true
+  },
+  {
+   "label": {
+    "en": "Bitcoin",
+    "ar": "بيتكوين"
+   },
+   "value": "$60,650",
+   "note": {
+    "en": "+3.1% in 24h",
+    "ar": "‎+3.1% خلال 24 ساعة"
+   },
+   "positive": false
+  },
+  {
+   "label": {
+    "en": "US 10-year yield",
+    "ar": "عائد السندات الأمريكية 10 سنوات"
+   },
+   "value": "5.05%",
+   "note": {
+    "en": "from 4.93% Monday",
+    "ar": "من 4.93% يوم الاثنين"
+   },
+   "positive": false
+  }
+ ],
+ "movers": [
+  {
+   "ticker": "CBRS",
+   "pct": 26.9
+  },
+  {
+   "ticker": "MARA",
+   "pct": 11
+  },
+  {
+   "ticker": "AMD",
+   "pct": 7.6
+  },
+  {
+   "ticker": "PLTR",
+   "pct": 7
+  },
+  {
+   "ticker": "NVDA",
+   "pct": 4.2
+  },
+  {
+   "ticker": "AVGO",
+   "pct": 3.7
+  },
+  {
+   "ticker": "GOOGL",
+   "pct": 0.9
+  },
+  {
+   "ticker": "AMZN",
+   "pct": -0.9
+  },
+  {
+   "ticker": "AAPL",
+   "pct": -1
+  },
+  {
+   "ticker": "PRGS",
+   "pct": -17
+  }
+ ],
+ "movers_note": {
+  "en": "Intraday readings between 10:00 and 11:45 AM New York time, so they will move. Sources in the tables below.",
+  "ar": "قراءات خلال الجلسة بين 10:00 و11:45 صباحاً بتوقيت نيويورك، لذا ستتغير. المصادر في الجداول أدناه."
+ },
+ "latest": [
+  {
+   "time": "18:21",
+   "alert": false,
+   "text": {
+    "en": "Micron says it has substantial room to buy back shares.",
+    "ar": "مايكرون تقول إن لديها قدرة كبيرة على إعادة شراء أسهمها."
+   },
+   "sources": [
+    {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+    }
+   ]
+  },
+  {
+   "time": "17:39",
+   "alert": false,
+   "text": {
+    "en": "Nvidia CFO Colette Kress says there is no evidence AI spending is peaking.",
+    "ar": "المديرة المالية لإنفيديا كوليت كريس تقول إنه لا يوجد دليل على أن الإنفاق على الذكاء الاصطناعي بلغ ذروته."
+   },
+   "sources": [
+    {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+    }
+   ]
+  },
+  {
+   "time": "16:14",
+   "alert": false,
+   "text": {
+    "en": "Salesforce expands its partnership with Nvidia.",
+    "ar": "سيلزفورس توسّع شراكتها مع إنفيديا."
+   },
+   "sources": [
+    {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+    }
+   ]
+  },
+  {
+   "time": "19:45",
+   "alert": false,
+   "text": {
+    "en": "Nasdaq up 1.0%, S&P 500 up 0.7%, heading for a third straight gain. AMD up 7.6%, Broadcom up 5.1%. 10-year yield at 5.05%.",
+    "ar": "ناسداك يرتفع 1.0% وإس آند بي 500 يرتفع 0.7% متجهاً لثالث مكسب متتالٍ. AMD ترتفع 7.6% وبرودكوم 5.1%. عائد السندات لأجل 10 سنوات عند 5.05%."
+   },
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+    }
+   ]
+  },
+  {
+   "time": "19:37",
+   "alert": false,
+   "text": {
+    "en": "Bitcoin about $60,650, up 3.1% in 24 hours. MARA up 11% with crypto stocks.",
+    "ar": "البيتكوين عند نحو 60,650 دولاراً مرتفعاً 3.1% خلال 24 ساعة. MARA ترتفع 11% مع أسهم العملات المشفرة."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+    }
+   ]
+  },
+  {
+   "time": "18:53",
+   "alert": false,
+   "text": {
+    "en": "Apple slips 1% to $350.63, lagging the market with no clear news.",
+    "ar": "أبل تتراجع 1% إلى 350.63 دولاراً متأخرة عن السوق دون أخبار واضحة."
+   },
+   "sources": [
+    {
+     "name": "JournalArta",
+     "url": "https://journalarta.com/en/2026/12/01/apple-stock-slips-to-350-63-as-sp-500-gains/"
+    }
+   ]
+  },
+  {
+   "time": "17:30",
+   "alert": true,
+   "text": {
+    "en": "US market opens. Nvidia up about 4% as Jensen Huang begins closed-door sessions in Congress on China exports.",
+    "ar": "افتتاح السوق الأمريكي. إنفيديا ترتفع نحو 4% مع بدء جنسن هوانغ جلسات مغلقة في الكونغرس بشأن صادرات الرقائق للصين."
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    }
+   ]
+  },
+  {
+   "time": "15:01",
+   "alert": false,
+   "text": {
+    "en": "Amazon plans about $13 billion of convertible bonds due 2030. Shares down 0.9% before the open.",
+    "ar": "أمازون تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030. السهم يتراجع 0.9% قبل الافتتاح."
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    }
+   ]
+  },
+  {
+   "time": "13:00",
+   "alert": true,
+   "text": {
+    "en": "Nvidia signs a multiyear deal with Cerebras and unveils a space computer designed with SpaceX.",
+    "ar": "إنفيديا توقع صفقة متعددة السنوات مع Cerebras وتكشف عن حاسوب فضائي صُمم مع سبيس إكس."
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "ticker": "TSLA",
+   "text": {
+    "en": "WSJ reports SpaceX is closer to a deal to buy Tesla, possibly by year-end, at a premium of at least 20% over Friday's $400 close. No terms signed. Stock rose as much as 4% Monday.",
+    "ar": "ذكرت وول ستريت جورنال أن سبيس إكس اقتربت من صفقة للاستحواذ على تسلا، ربما قبل نهاية العام، بعلاوة لا تقل عن 20% فوق إغلاق الجمعة البالغ 400 دولار. لم تُوقّع أي شروط بعد. ارتفع السهم حتى 4% يوم الاثنين."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "AAPL",
+   "text": {
+    "en": "At $350.63, lagging the market with no clear catalyst. Apple signed 21 news publishers to supply Siri AI answers. COO Sabih Khan sold about $38.8M of stock last week.",
+    "ar": "عند 350.63 دولاراً متأخراً عن السوق دون محفز واضح. وقّعت أبل مع 21 ناشراً إخبارياً لتزويد إجابات Siri بالذكاء الاصطناعي. باع مدير العمليات صبيح خان أسهماً بنحو 38.8 مليون دولار الأسبوع الماضي."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "META",
+   "text": {
+    "en": "No company news found today. Investors are focused on its AI spending.",
+    "ar": "لم أجد أخباراً عن الشركة اليوم. تركيز المستثمرين على إنفاقها على الذكاء الاصطناعي."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "AMZN",
+   "text": {
+    "en": "Plans about $13 billion of convertible bonds due 2030, likely to fund AI and cloud spending. Shares were down 0.9% before the open.",
+    "ar": "تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030، على الأرجح لتمويل الإنفاق على الذكاء الاصطناعي والسحابة. تراجع السهم 0.9% قبل الافتتاح."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "NVDA",
+   "text": {
+    "en": "Up 4.2%. Multiyear deal with Cerebras, a space computer designed with SpaceX, and CEO Huang, reinstated last month after a brief ouster, in closed-door sessions in Congress over China export questions. A reported idea of a US government stake is unconfirmed.",
+    "ar": "ارتفع 4.2%. صفقة متعددة السنوات مع Cerebras، وحاسوب فضائي صُمم مع سبيس إكس، ومثول الرئيس التنفيذي هوانغ، الذي أُعيد إلى منصبه الشهر الماضي بعد إقالة قصيرة، في جلسات مغلقة بالكونغرس بشأن تصدير الرقائق للصين. فكرة حصة حكومية أمريكية مذكورة في التقارير لكنها غير مؤكدة."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "MSFT",
+   "text": {
+    "en": "Around $478, testing a 20-day low as its correction deepens (headline only, no catalyst found).",
+    "ar": "عند نحو 478 دولاراً، يختبر أدنى مستوى في 20 يوماً مع تعمّق التصحيح (عنوان فقط، دون محفز واضح)."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "GOOG",
+   "text": {
+    "en": "GOOGL at $297.68 after jumping 7.4% Monday. Still 26% below its May high.",
+    "ar": "سهم GOOGL عند 297.68 دولاراً بعد قفزة 7.4% يوم الاثنين. لا يزال أقل بنسبة 26% من قمته في مايو."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "AVGO",
+   "text": {
+    "en": "Up 3.7% to $336.17 with the chip group (AP had it +5.1% later). Earnings due 9 December after the close.",
+    "ar": "ارتفع 3.7% إلى 336.17 دولاراً مع قطاع الرقائق (وأظهرت AP ارتفاعه 5.1% لاحقاً). النتائج في 9 ديسمبر بعد الإغلاق."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "RKLB",
+   "text": {
+    "en": "No fresh news found today. Last quarter brought record revenue, but its Neutron rocket's first launch slipped to 2027.",
+    "ar": "لم أجد أخباراً جديدة اليوم. حقق الربع الأخير إيرادات قياسية، لكن أول إطلاق لصاروخ Neutron تأجل إلى 2027."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "PLTR",
+   "text": {
+    "en": "At $179.46. Bernstein started coverage at Outperform with a $274 target; Stifel at Buy with $205.",
+    "ar": "عند 179.46 دولاراً. بدأت Bernstein تغطيته بتوصية أداء متفوق وسعر مستهدف 274 دولاراً، وStifel بتوصية شراء ومستهدف 205 دولارات."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "AMD",
+   "text": {
+    "en": "Up 7.6%, one of the day's biggest chip gainers as AI stocks recover.",
+    "ar": "ارتفع 7.6%، من أكبر الرابحين في قطاع الرقائق اليوم مع تعافي أسهم الذكاء الاصطناعي."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "AGLT",
+   "text": {
+    "en": "I believe this is Agility Robotics (humanoid robots, Nasdaq). No news found. Please confirm it's the right company.",
+    "ar": "أعتقد أنه Agility Robotics (روبوتات بشرية الشكل، ناسداك). لم أجد أخباراً. أرجو تأكيد أنها الشركة الصحيحة."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "SPCX",
+   "text": {
+    "en": "SpaceX is the buyer in the Tesla talks and co-designed Nvidia's new space computer. Rose as much as 3% Monday.",
+    "ar": "سبيس إكس هي المشتري في محادثات تسلا، وشاركت في تصميم حاسوب إنفيديا الفضائي الجديد. ارتفع السهم حتى 3% يوم الاثنين."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "MARA",
+   "text": {
+    "en": "At $6.53, riding the crypto rebound. No company news.",
+    "ar": "عند 6.53 دولار مستفيداً من ارتداد العملات المشفرة. لا أخبار خاصة بالشركة."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "HYMC",
+   "text": {
+    "en": "No company news. Gold rose 0.5% to about $3,647 an ounce.",
+    "ar": "لا أخبار خاصة بالشركة. ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً للأونصة."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "ARM",
+   "text": {
+    "en": "No company news found. The chip group rose about 3%.",
+    "ar": "لم أجد أخباراً عن الشركة. ارتفع قطاع الرقائق نحو 3%."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "IONQ",
+   "text": {
+    "en": "Closed +3.0% Monday at $26.49 on record quarterly revenue of $173.8M and raised guidance.",
+    "ar": "أغلق مرتفعاً 3.0% يوم الاثنين عند 26.49 دولاراً بعد إيرادات فصلية قياسية بلغت 173.8 مليون دولار ورفع التوقعات."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "SOFI",
+   "text": {
+    "en": "No company news found. Peers Robinhood and Coinbase rose about 7.7%.",
+    "ar": "لم أجد أخباراً عن الشركة. ارتفع المنافسان Robinhood وCoinbase بنحو 7.7%."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "ENPH",
+   "text": {
+    "en": "No company news found today.",
+    "ar": "لم أجد أخباراً عن الشركة اليوم."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "ASML",
+   "text": {
+    "en": "No company news found. Korea's record chip exports point to strong demand for chip equipment.",
+    "ar": "لم أجد أخباراً عن الشركة. صادرات كوريا القياسية من الرقائق تشير إلى طلب قوي على معدات تصنيعها."
+   },
+   "sources": []
+  },
+  {
+   "ticker": "BTCUSD",
+   "text": {
+    "en": "About $60,650, bouncing after a drop of nearly 25% in November, its worst month since 2022.",
+    "ar": "نحو 60,650 دولاراً، مرتداً بعد هبوط يقارب 25% في نوفمبر، وهو أسوأ شهر له منذ 2022."
+   },
+   "sources": []
+  }
+ ],
+ "stories": [
+  {
+   "title": {
+    "en": "Nvidia rallies while Jensen Huang testifies on Capitol Hill",
+    "ar": "إنفيديا ترتفع بينما يدلي جنسن هوانغ بشهادته في الكونغرس"
+   },
+   "body": {
+    "en": "Huang, reinstated as CEO after a brief ouster in November, is answering lawmakers' questions in closed-door sessions over export controls and whether Nvidia chips reached China. Nvidia is now about 34% below its 6 October record, after nearly halving.",
+    "ar": "يجيب هوانغ، الذي أُعيد رئيساً تنفيذياً بعد إقالة قصيرة في نوفمبر، عن أسئلة المشرعين في جلسات مغلقة حول قيود التصدير وما إذا كانت رقائق إنفيديا وصلت إلى الصين. السهم الآن أقل بنحو 34% من قمته في 6 أكتوبر بعد أن كاد يفقد نصف قيمته."
+   },
+   "why": {
+    "en": "Export rules are the biggest swing factor for Nvidia's China sales and can move the whole chip group, including AMD, AVGO, ARM and ASML on your list.",
+    "ar": "قيود التصدير هي العامل الأكبر في مبيعات إنفيديا للصين، ويمكن أن تحرك قطاع الرقائق بأكمله، بما فيه AMD وAVGO وARM وASML في قائمتك."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "SpaceX moves closer to buying Tesla",
+    "ar": "سبيس إكس تقترب من الاستحواذ على تسلا"
+   },
+   "body": {
+    "en": "The Wall Street Journal reports the companies could announce a deal by year-end. Advisers expect a premium of at least 20% over Tesla's $400 Friday close. No terms are signed.",
+    "ar": "تقول وول ستريت جورنال إن الشركتين قد تعلنان صفقة قبل نهاية العام. ويتوقع المستشارون علاوة لا تقل عن 20% فوق إغلاق تسلا يوم الجمعة عند 400 دولار. لم تُوقّع أي شروط."
+   },
+   "why": {
+    "en": "This touches two names on your list, TSLA and SPCX. A deal price near $480 or more would set a floor for Tesla; a collapse in talks would remove it.",
+    "ar": "يمس هذا سهمين في قائمتك، TSLA وSPCX. سعر صفقة قرب 480 دولاراً أو أكثر سيضع حداً أدنى لسهم تسلا، وانهيار المحادثات سيزيله."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "Fast Company, citing WSJ",
+     "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Cerebras jumps 27% on a multiyear Nvidia deal",
+    "ar": "Cerebras تقفز 27% بعد صفقة متعددة السنوات مع إنفيديا"
+   },
+   "body": {
+    "en": "The deal pairs Nvidia GB300 racks with Cerebras systems. Nvidia also unveiled Kyber Galaxy, a space version of its Vera Rubin system designed with SpaceX.",
+    "ar": "تجمع الصفقة بين خوادم إنفيديا GB300 وأنظمة Cerebras. كما كشفت إنفيديا عن Kyber Galaxy، نسخة فضائية من نظام Vera Rubin صُممت مع سبيس إكس."
+   },
+   "why": {
+    "en": "Nvidia is partnering with rival chip makers instead of fighting them, which widens its reach.",
+    "ar": "إنفيديا تتعاون مع منافسيها في صناعة الرقائق بدلاً من محاربتهم، مما يوسع نفوذها."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Palantir climbs 7% on two bullish analyst starts",
+    "ar": "بالانتير ترتفع 7% بعد بدء تغطية إيجابية من محللَين"
+   },
+   "body": {
+    "en": "Bernstein set a $274 target and Stifel started at Buy. Last quarter revenue rose 96% to $2.31 billion.",
+    "ar": "حددت Bernstein سعراً مستهدفاً عند 274 دولاراً وبدأت Stifel بتوصية شراء. ارتفعت إيرادات الربع الأخير 96% إلى 2.31 مليار دولار."
+   },
+   "why": {
+    "en": "Wall Street is still paying up for software that sells AI to governments and large firms.",
+    "ar": "لا تزال وول ستريت مستعدة لدفع أسعار مرتفعة لشركات البرمجيات التي تبيع الذكاء الاصطناعي للحكومات والشركات الكبرى."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/01/palantir-rallies-7-as-bernstein-sets-274-target-and-stifel-starts-at-buy-snowflake-and-c3-ai-rise-3/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Hut 8 signs a $7.2 billion AI data center lease",
+    "ar": "Hut 8 توقع عقد إيجار مركز بيانات للذكاء الاصطناعي بقيمة 7.2 مليار دولار"
+   },
+   "body": {
+    "en": "An 18-year lease with an unnamed AI lab, worth up to about $21.3 billion with renewals. Crypto miners are turning their power sites into AI data centers.",
+    "ar": "عقد لمدة 18 عاماً مع مختبر ذكاء اصطناعي غير مسمى، قد تصل قيمته إلى نحو 21.3 مليار دولار مع التجديد. شركات تعدين العملات المشفرة تحوّل مواقع الطاقة لديها إلى مراكز بيانات للذكاء الاصطناعي."
+   },
+   "why": {
+    "en": "A path MARA could follow, and a sign that AI demand for power hasn't cooled.",
+    "ar": "مسار قد تسلكه MARA، ومؤشر على أن طلب الذكاء الاصطناعي على الطاقة لم يتراجع."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Rates are the headwind to watch",
+    "ar": "أسعار الفائدة هي العائق الذي يجب مراقبته"
+   },
+   "body": {
+    "en": "The 10-year yield hit 5.05% and much of Wall Street expects the Fed to resume rate hikes on 8 to 9 December. Brent oil jumped 5.2% to $95.",
+    "ar": "بلغ عائد السندات لأجل 10 سنوات 5.05%، ويتوقع كثيرون في وول ستريت أن يستأنف الفيدرالي رفع الفائدة في 8 و9 ديسمبر. وقفز خام برنت 5.2% إلى 95 دولاراً."
+   },
+   "why": {
+    "en": "High-valuation tech, crypto and space stocks are the most sensitive to rising yields, so a hawkish Fed could cut short this rally.",
+    "ar": "أسهم التقنية والعملات المشفرة والفضاء ذات التقييمات المرتفعة هي الأكثر تأثراً بارتفاع العوائد، لذا قد يوقف فيدرالي متشدد هذا الارتفاع."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+    }
+   ]
+  }
+ ],
+ "also_noted": [
+  {
+   "title": {
+    "en": "Crypto",
+    "ar": "العملات المشفرة"
+   },
+   "body": {
+    "en": "Bitcoin bounced about 3% to $60,650 after falling nearly 25% in November. Coinbase, Robinhood and Strategy rose 7 to 8%. A Fed hike is the main risk.",
+    "ar": "ارتد البيتكوين نحو 3% إلى 60,650 دولاراً بعد هبوط يقارب 25% في نوفمبر. ارتفعت Coinbase وRobinhood وStrategy بين 7 و8%. رفع الفائدة هو الخطر الرئيسي."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fintech",
+    "ar": "التقنية المالية"
+   },
+   "body": {
+    "en": "Robinhood up 7.7% with crypto. No SoFi-specific news. Higher rates can help lenders' margins but hurt loan demand.",
+    "ar": "ارتفعت Robinhood بنسبة 7.7% مع العملات المشفرة. لا أخبار خاصة بـSoFi. ارتفاع الفائدة قد يحسن هوامش المقرضين لكنه يضعف الطلب على القروض."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Space",
+    "ar": "الفضاء"
+   },
+   "body": {
+    "en": "The Tesla and SpaceX merger talks and Nvidia's space computer keep the sector in focus. No new Rocket Lab news today.",
+    "ar": "محادثات الاندماج بين تسلا وسبيس إكس وحاسوب إنفيديا الفضائي تبقي القطاع في دائرة الاهتمام. لا أخبار جديدة عن Rocket Lab اليوم."
+   },
+   "sources": [
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Quantum",
+    "ar": "الحوسبة الكمية"
+   },
+   "body": {
+    "en": "Infleqtion rose 15% after agreeing to install a quantum computer at Nvidia's research center. IonQ posted record revenue and raised guidance.",
+    "ar": "ارتفعت Infleqtion بنسبة 15% بعد الاتفاق على تركيب حاسوب كمي في مركز أبحاث إنفيديا. وحققت IonQ إيرادات قياسية ورفعت توقعاتها."
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/01/ionq-shares-rise-record-q3-revenue"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Clean energy",
+    "ar": "الطاقة النظيفة"
+   },
+   "body": {
+    "en": "No major solar headline found today. Rising yields are a headwind for solar companies like Enphase, which depend on financing.",
+    "ar": "لم أجد أخباراً بارزة عن الطاقة الشمسية اليوم. ارتفاع العوائد عائق أمام شركات الطاقة الشمسية مثل Enphase التي تعتمد على التمويل."
+   },
+   "sources": []
+  },
+  {
+   "title": {
+    "en": "Gold mining",
+    "ar": "تعدين الذهب"
+   },
+   "body": {
+    "en": "Gold rose 0.5% to about $3,647 after three monthly losses. The World Gold Council says the dollar looks stretched. Resistance near $3,700.",
+    "ar": "ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً بعد ثلاثة أشهر من الخسائر. يرى مجلس الذهب العالمي أن الدولار مبالغ في قيمته. المقاومة قرب 3,700 دولار."
+   },
+   "sources": [
+    {
+     "name": "USAGold",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"
+    }
+   ]
+  }
+ ],
+ "upcoming": [
+  {
+   "when": {
+    "en": "Today, after close",
+    "ar": "اليوم بعد الإغلاق"
+   },
+   "what": {
+    "en": "Earnings: Marvell, CrowdStrike, Credo, MongoDB, Okta, GitLab. Marvell is a read on AI networking demand.",
+    "ar": "نتائج: Marvell وCrowdStrike وCredo وMongoDB وOkta وGitLab. نتائج Marvell مؤشر على الطلب على شبكات الذكاء الاصطناعي."
+   }
+  },
+  {
+   "when": {
+    "en": "Thursday",
+    "ar": "الخميس"
+   },
+   "what": {
+    "en": "Huang appears before the Senate Banking Committee.",
+    "ar": "يمثل هوانغ أمام لجنة البنوك في مجلس الشيوخ."
+   }
+  },
+  {
+   "when": {
+    "en": "8–9 Dec",
+    "ar": "8–9 ديسمبر"
+   },
+   "what": {
+    "en": "Federal Reserve rate decision. A hike is widely expected.",
+    "ar": "قرار الفيدرالي بشأن الفائدة. رفعها متوقع على نطاق واسع."
+   }
+  },
+  {
+   "when": {
+    "en": "9 Dec",
+    "ar": "9 ديسمبر"
+   },
+   "what": {
+    "en": "Broadcom (AVGO) earnings after the close.",
+    "ar": "نتائج برودكوم (AVGO) بعد الإغلاق."
+   }
+  }
+ ],
+ "footer": {
+  "en": "Built from AP, StockTitan (which compiles company press releases), JournalArta, CoinDesk, 24/7 Wall St., Fast Company (reporting the WSJ), USAGold and Press Gazette. Some pages, such as the Washington Post, could not be read. \"Why it matters\" lines are analysis, not reported fact. Nothing here is investment advice.",
+  "ar": "مبني على مصادر منها AP وStockTitan (الذي يجمع البيانات الصحفية للشركات) وJournalArta وCoinDesk و24/7 Wall St. وFast Company (نقلاً عن وول ستريت جورنال) وUSAGold وPress Gazette. تعذّرت قراءة بعض الصفحات مثل واشنطن بوست. فقرات \"لماذا يهم\" تحليل وليست أخباراً مؤكدة. لا شيء هنا يُعد نصيحة استثمارية."
+ }
+}
