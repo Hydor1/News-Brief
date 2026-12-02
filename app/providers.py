@@ -1,27 +1,28 @@
 """Talk to whichever AI provider the API key belongs to.
 
-Each provider gets the same prompt and must return the same JSON. The rest
-of the app never needs to know which AI wrote the brief.
+The AI no longer searches the web. The app collects the news itself (see
+collect.py) and the AI only ranks, summarizes and translates it. That keeps
+each run to one small request, which fits Gemini's free tier.
 
 Supported:
-  anthropic  (Claude)   key starts with "sk-ant-"   web search: yes
-  openai     (ChatGPT)  key starts with "sk-"       web search: yes
-  gemini     (Google)   key starts with "AIza"      web search: yes (Google Search grounding)
-  mock       (testing)  no key needed               returns the sample brief, no internet
+  gemini     (Google)   key starts with "AIza"      free tier works
+  anthropic  (Claude)   key starts with "sk-ant-"   paid
+  openai     (ChatGPT)  key starts with "sk-"       paid
+  mock       (testing)  no key needed, returns sample data
 """
 
 import json
 import os
+import re
 import time
 
-# Default model per provider when AI_MODEL is left empty.
-# The Claude model is checked. The OpenAI and Gemini names are educated
-# guesses (Dec 2026); set AI_MODEL to the newest model you see in your
-# provider's dashboard if these are out of date.
+# Default model per provider when AI_MODEL is empty. For Gemini the app also
+# looks up which Flash models your key can use and tries them in turn, so an
+# old or renamed model name doesn't break the run.
 DEFAULT_MODELS = {
+    "gemini": "gemini-flash-latest",
     "anthropic": "claude-opus-5-5",
     "openai": "gpt-5",
-    "gemini": "gemini-2.5-pro",
     "mock": "sample-data",
 }
 
@@ -32,7 +33,7 @@ def detect_provider(api_key: str, override: str = "") -> str:
     override = aliases.get(override, override)
     if override:
         if override not in DEFAULT_MODELS:
-            raise SystemExit(f"AI_PROVIDER '{override}' is not supported. Use anthropic, openai or gemini.")
+            raise SystemExit(f"AI_PROVIDER '{override}' is not supported. Use gemini, anthropic or openai.")
         return override
     key = (api_key or "").strip()
     if not key:
@@ -43,106 +44,105 @@ def detect_provider(api_key: str, override: str = "") -> str:
         return "gemini"
     if key.startswith("sk-"):
         return "openai"
-    raise SystemExit("Could not tell which AI this key belongs to. Set the AI_PROVIDER variable to anthropic, openai or gemini.")
-
-
-def _retry(fn, attempts=3):
-    for i in range(attempts):
-        try:
-            return fn()
-        except Exception as e:  # network blips, rate limits, overloaded servers
-            if i == attempts - 1:
-                raise
-            wait = 20 * (i + 1)
-            print(f"  call failed ({type(e).__name__}: {str(e)[:200]}); retrying in {wait}s")
-            time.sleep(wait)
-
-
-# ---------------------------------------------------------------- Anthropic
-def _anthropic(prompt, model, api_key, web, max_searches):
-    import anthropic
-
-    client = anthropic.Anthropic(api_key=api_key, max_retries=3, timeout=900)
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": max_searches}] if web else []
-    messages = [{"role": "user", "content": prompt}]
-
-    def call(msgs, use_fallbacks):
-        kwargs = dict(
-            model=model,
-            max_tokens=64000,
-            messages=msgs,
-            output_config={"effort": "medium"},
-        )
-        if tools:
-            kwargs["tools"] = tools
-        if use_fallbacks:
-            # If Claude's safety filter declines, the API retries on another
-            # Claude model in the same call instead of failing the run.
-            with client.beta.messages.stream(
-                betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs
-            ) as s:
-                return s.get_final_message()
-        with client.messages.stream(**kwargs) as s:
-            return s.get_final_message()
-
-    use_fb = True
-    for _ in range(6):  # web search turns can pause; resume up to 5 times
-        try:
-            resp = call(messages, use_fb)
-        except anthropic.BadRequestError as e:
-            if use_fb and "fallback" in str(e).lower():
-                use_fb = False  # model or account doesn't support fallbacks; carry on without
-                resp = call(messages, False)
-            else:
-                raise
-        if resp.stop_reason == "pause_turn":
-            messages = [messages[0], {"role": "assistant", "content": resp.content}]
-            continue
-        break
-    if resp.stop_reason == "refusal":
-        raise RuntimeError("Claude declined this request (refusal). Try again later or another model.")
-    return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
-
-
-# ------------------------------------------------------------------- OpenAI
-def _openai(prompt, model, api_key, web, max_searches):
-    from openai import OpenAI
-
-    client = OpenAI(api_key=api_key, timeout=900, max_retries=3)
-    kwargs = dict(model=model, input=prompt)
-    if web:
-        kwargs["tools"] = [{"type": "web_search"}]
-    resp = client.responses.create(**kwargs)
-    return resp.output_text
+    raise SystemExit("Could not tell which AI this key belongs to. Set the AI_PROVIDER variable to gemini, anthropic or openai.")
 
 
 # ------------------------------------------------------------------- Gemini
-def _gemini(prompt, model, api_key, web, max_searches):
+_SKIP = ("image", "tts", "audio", "live", "embedding", "vision", "robotics", "computer", "native")
+
+
+def _gemini_candidates(client, wanted):
+    """The model you asked for first, then other text Flash models your key can use, newest first."""
+    names = []
+    try:
+        for m in client.models.list():
+            name = (m.name or "").replace("models/", "")
+            actions = getattr(m, "supported_actions", None) or []
+            if "generateContent" not in actions or "flash" not in name or any(s in name for s in _SKIP):
+                continue
+            names.append(name)
+    except Exception as e:
+        print(f"  could not list Gemini models ({str(e)[:120]})")
+
+    def rank(n):
+        m = re.search(r"(\d+(?:\.\d+)?)", n)
+        ver = float(m.group(1)) if m else 0.0
+        return ("latest" not in n, "preview" in n or "exp" in n, "lite" in n, -ver)
+
+    ordered = [wanted] + [n for n in sorted(set(names), key=rank) if n != wanted]
+    return ordered[:5]
+
+
+def _gemini(prompt, model, api_key):
     from google import genai
     from google.genai import types
 
     client = genai.Client(api_key=api_key)
-    config = types.GenerateContentConfig(
-        tools=[types.Tool(google_search=types.GoogleSearch())] if web else None,
-        max_output_tokens=65536,
-    )
-    resp = client.models.generate_content(model=model, contents=prompt, config=config)
-    return resp.text or ""
+    config = types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=32768, temperature=0.3)
+    last = None
+    for name in _gemini_candidates(client, model):
+        for attempt in range(2):
+            try:
+                print(f"  asking Gemini model {name}")
+                resp = client.models.generate_content(model=name, contents=prompt, config=config)
+                if not resp.text:
+                    raise RuntimeError("empty reply")
+                return resp.text, name
+            except Exception as e:
+                last, msg = e, str(e)
+                if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                    wait = re.search(r"retry in ([\d.]+)s|retryDelay['\"]?:\s*['\"]?(\d+)", msg)
+                    secs = float(next(g for g in wait.groups() if g)) if wait else 60
+                    if attempt == 0 and secs <= 90 and "PerDay" not in msg:
+                        print(f"  rate limit; waiting {secs:.0f}s")
+                        time.sleep(secs + 2)
+                        continue
+                    print("  this model's free quota is used up; trying another model")
+                elif "404" in msg or "NOT_FOUND" in msg:
+                    print(f"  model {name} not available to this key; trying another")
+                else:
+                    print(f"  error: {msg[:200]}")
+                    if attempt == 0:
+                        time.sleep(15)
+                        continue
+                break
+    raise RuntimeError(f"No Gemini model worked. Last error: {str(last)[:400]}")
+
+
+# ---------------------------------------------------------------- Anthropic
+def _anthropic(prompt, model, api_key):
+    import anthropic
+
+    client = anthropic.Anthropic(api_key=api_key, max_retries=3, timeout=900)
+    with client.messages.stream(model=model, max_tokens=64000, messages=[{"role": "user", "content": prompt}],
+                                output_config={"effort": "medium"}) as s:
+        resp = s.get_final_message()
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("Claude declined this request (refusal).")
+    return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text"), model
+
+
+# ------------------------------------------------------------------- OpenAI
+def _openai(prompt, model, api_key):
+    from openai import OpenAI
+
+    client = OpenAI(api_key=api_key, timeout=900, max_retries=3)
+    return client.responses.create(model=model, input=prompt).output_text, model
 
 
 # --------------------------------------------------------------------- Mock
-def _mock(prompt, model, api_key, web, max_searches):
+def _mock(prompt, model, api_key):
     here = os.path.dirname(os.path.abspath(__file__))
     with open(os.path.join(here, "..", "sample", "brief.sample.json"), encoding="utf-8") as f:
-        return f.read()
+        return f.read(), model
 
 
-CALLERS = {"anthropic": _anthropic, "openai": _openai, "gemini": _gemini, "mock": _mock}
+CALLERS = {"gemini": _gemini, "anthropic": _anthropic, "openai": _openai, "mock": _mock}
 
 
-def ask(provider, prompt, model, api_key, web=True, max_searches=25):
-    """Send the prompt, return the raw text the AI wrote."""
-    return _retry(lambda: CALLERS[provider](prompt, model, api_key, web, max_searches))
+def ask(provider, prompt, model, api_key):
+    """Send the prompt. Returns (raw text, model actually used)."""
+    return CALLERS[provider](prompt, model, api_key)
 
 
 def extract_json(text: str) -> dict:

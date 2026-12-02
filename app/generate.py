@@ -3,14 +3,19 @@
 GitHub runs this every hour on weekdays. It decides by itself whether it is
 time for the full pre-market roundup, an hourly update, or nothing.
 
+Each run: collect.py gathers news from free feeds and prices, then ONE AI
+request ranks, summarizes and translates them. The AI never searches the web,
+which keeps it inside Gemini's free tier.
+
 Settings come from:
-  config.json                  watchlist, schedule, trusted sources
+  config.json                  watchlist, schedule, news feeds, trusted sources
   prompt/rules.md              the rulebook the AI follows
   GitHub secret  AI_API_KEY    your key; the provider is detected from it
   GitHub variable AI_PROVIDER  optional: anthropic / openai / gemini
   GitHub variable AI_MODEL     optional: a specific model name
   GitHub variable WATCHLIST_URL  optional: shared TradingView watchlist link
   watchlist.csv                optional: a Yahoo Finance watchlist export
+  GitHub variable SEC_CONTACT_EMAIL  optional: turns on SEC filings (SEC asks for a contact email)
   GitHub secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID   optional phone alerts
 
 Run by hand:
@@ -28,6 +33,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from collect import build_figures, build_movers, collect_market, collect_news, market_table  # noqa: E402
 from providers import DEFAULT_MODELS, ask, detect_provider, extract_json  # noqa: E402
 from render import render  # noqa: E402
 from watchlist import get_watchlist  # noqa: E402
@@ -93,40 +99,30 @@ def fmt_clock(t, ar=False):
     return f"{h}:{t.minute:02d} {'AM' if t.hour < 12 else 'PM'}"
 
 
-def build_prompt(cfg, prev, mode, now_ny, now_local, tz_name):
+def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
     with open(os.path.join(ROOT, "prompt", "rules.md"), encoding="utf-8") as f:
         rules = f.read()
     notes = cfg.get("watchlist_notes", {})
-    wl = ", ".join(cfg["watchlist"])
-    wl_notes = "\n".join(f"- {k}: {v}" for k, v in notes.items())
+    tz = ZoneInfo(tz_name)
+    lines = []
+    for x in items:
+        when = x["published"].astimezone(tz).strftime("%H:%M") if x["published"] else "--:--"
+        tag = f" [{x['ticker']}]" if x.get("ticker") else ""
+        summ = f" | {x['summary']}" if x.get("summary") else ""
+        lines.append(f"{x['id']} | {when} | {x['source']}{tag} | {x['title']}{summ}")
     ctx = [
         "## Right now",
         f"- New York time: {now_ny:%A %d %B %Y, %H:%M}",
-        f"- Display time zone for every time you write: {tz_name} (now {now_local:%H:%M})",
-        f"- Watchlist, in this order: {wl}",
+        f"- Times below are {tz_name} time (now {now_local:%H:%M})",
+        f"- Watchlist, in this order: {', '.join(cfg['watchlist'])}",
     ]
-    if wl_notes:
-        ctx.append("- Watchlist notes:\n" + wl_notes)
-    if mode == "roundup":
-        ctx.append(
-            "\n## Task\nThis is the full pre-market roundup, one hour before the US market opens. "
-            "Search widely and write the whole brief from scratch. Start the 'latest' list fresh "
-            "with today's overnight and pre-market news."
-        )
-    else:
-        ctx.append(
-            "\n## Task\nThis is an hourly update during the trading day. Below is the brief as it "
-            "stands. Search for news since it was last updated. Update prices, movers, figures, the "
-            "watchlist lines and stories where something changed, and re-rank if needed. Keep every "
-            "earlier 'latest' item from today and add new ones on top with their times. Return the "
-            "complete updated brief in the same JSON shape.\n\nCurrent brief:\n"
-            + json.dumps({k: v for k, v in prev.items() if k in SHAPE_KEYS}, ensure_ascii=False)
-        )
+    if notes:
+        ctx.append("- Watchlist notes: " + "; ".join(f"{k}: {v}" for k, v in notes.items()))
+    ctx += ["", "## Market prices", market_table(market), "", f"## News items ({len(items)})", *lines]
     return rules + "\n\n" + "\n".join(ctx)
 
 
-SHAPE_KEYS = ["headline", "lede", "figures", "movers", "movers_note", "latest", "watchlist",
-              "stories", "also_noted", "upcoming", "summary", "footer"]
+SHAPE_KEYS = ["headline", "lede", "latest", "watchlist", "stories", "also_noted", "upcoming", "summary", "footer"]
 
 
 def bi(o):
@@ -137,60 +133,78 @@ def bi(o):
     return {"en": str(o.get("en") or o.get("ar") or ""), "ar": str(o.get("ar") or o.get("en") or "")}
 
 
-def clean_sources(lst):
-    out = []
-    for s in lst or []:
-        if isinstance(s, dict) and s.get("name"):
-            url = str(s.get("url") or "")
-            out.append({"name": str(s["name"]), "url": url if url.startswith(("http://", "https://")) else ""})
-    return out
+def make_sourcer(items):
+    """Turn the ids the AI cites into real outlet names and links. Unknown ids are dropped."""
+    by_id = {x["id"]: x for x in items}
+
+    def sources(lst):
+        out = []
+        for s in lst or []:
+            if isinstance(s, str) and s in by_id:
+                x = by_id[s]
+                out.append({"name": x["source"], "url": x["link"]})
+            elif isinstance(s, dict) and s.get("name"):  # sample data format
+                url = str(s.get("url") or "")
+                out.append({"name": str(s["name"]), "url": url if url.startswith(("http://", "https://")) else ""})
+        uniq = []
+        for o in out:
+            if o not in uniq:
+                uniq.append(o)
+        return uniq
+    return sources, by_id
 
 
-def normalise(b, cfg):
-    """Fill gaps so the page never breaks, and force the watchlist into your order."""
-    n = {k: bi(b.get(k)) for k in ("headline", "lede", "movers_note", "summary", "footer")}
-    n["figures"] = [
-        {"label": bi(f.get("label")), "value": str(f.get("value", "")), "note": bi(f.get("note")), "positive": bool(f.get("positive"))}
-        for f in b.get("figures") or [] if isinstance(f, dict)
-    ][:6]
-    mv = []
-    for m in b.get("movers") or []:
-        try:
-            mv.append({"ticker": str(m["ticker"]), "pct": float(m["pct"])})
-        except (KeyError, TypeError, ValueError):
-            pass
-    n["movers"] = sorted(mv, key=lambda m: -m["pct"])[:10]
-    n["latest"] = [
-        {"time": str(x.get("time", ""))[:5], "alert": bool(x.get("alert")), "text": bi(x.get("text")), "sources": clean_sources(x.get("sources"))}
-        for x in b.get("latest") or [] if isinstance(x, dict)
-    ]
+def normalise(b, cfg, items, market, tz_name):
+    """Fill gaps so the page never breaks, attach real links, and force the watchlist into your order."""
+    sources, by_id = make_sourcer(items)
+    tz = ZoneInfo(tz_name)
+    n = {k: bi(b.get(k)) for k in ("headline", "lede", "summary", "footer")}
+    n["latest"] = []
+    for x in b.get("latest") or []:
+        if not isinstance(x, dict):
+            continue
+        it = by_id.get(x.get("id"))
+        if it:
+            when = it["published"].astimezone(tz).strftime("%H:%M") if it["published"] else ""
+            n["latest"].append({"time": when, "alert": bool(x.get("alert")), "text": bi(x.get("text")),
+                                "sources": [{"name": it["source"], "url": it["link"]}], "link": it["link"]})
+        elif x.get("time"):  # sample data format
+            n["latest"].append({"time": str(x["time"])[:5], "alert": bool(x.get("alert")), "text": bi(x.get("text")),
+                                "sources": sources(x.get("sources")), "link": ""})
     by = {str(w.get("ticker", "")).upper(): w for w in b.get("watchlist") or [] if isinstance(w, dict)}
     n["watchlist"] = []
     for t in cfg["watchlist"]:
         w = by.get(t)
         if w:
-            n["watchlist"].append({"ticker": t, "text": bi(w.get("text")), "sources": clean_sources(w.get("sources"))})
+            n["watchlist"].append({"ticker": t, "text": bi(w.get("text")), "sources": sources(w.get("sources"))})
         else:
             n["watchlist"].append({"ticker": t, "text": {"en": "No update in this run.", "ar": "لا يوجد تحديث في هذه الدورة."}, "sources": []})
     n["stories"] = [
         {"title": bi(s.get("title")), "body": bi(s.get("body")), "why": bi(s.get("why")),
          "label": s.get("label") if s.get("label") in ("single-source", "unconfirmed") else "confirmed",
-         "sources": clean_sources(s.get("sources"))}
+         "sources": sources(s.get("sources"))}
         for s in b.get("stories") or [] if isinstance(s, dict)
     ]
     n["also_noted"] = [
-        {"title": bi(s.get("title")), "body": bi(s.get("body")), "sources": clean_sources(s.get("sources"))}
+        {"title": bi(s.get("title")), "body": bi(s.get("body")), "sources": sources(s.get("sources"))}
         for s in b.get("also_noted") or [] if isinstance(s, dict)
     ]
     n["upcoming"] = [{"when": bi(c.get("when")), "what": bi(c.get("what"))} for c in b.get("upcoming") or [] if isinstance(c, dict)]
+    # Numbers come from price data, not from the AI.
+    if market:
+        n["figures"] = build_figures(market)
+        n["movers"] = build_movers(market, cfg["watchlist"])
+    else:  # no prices this run (or sample data): keep whatever the sample has
+        n["figures"] = b.get("figures") or []
+        n["movers"] = b.get("movers") or []
     return n
 
 
 def merge_latest(new, prev_latest):
-    """Keep earlier items the AI dropped, so 'Latest' only grows during the day."""
-    seen_times = {x["time"] for x in new}
-    kept = [x for x in prev_latest or [] if x.get("time") not in seen_times]
-    return new + kept
+    """Keep earlier items from today that the AI didn't pick again, so 'Latest' only grows."""
+    seen = {(x.get("link") or x["time"] + x["text"]["en"]) for x in new}
+    kept = [x for x in prev_latest or [] if (x.get("link") or x.get("time", "") + x.get("text", {}).get("en", "")) not in seen]
+    return (new + kept)[:40]
 
 
 def telegram(text):
@@ -232,19 +246,36 @@ def main():
     model = (os.environ.get("AI_MODEL") or "").strip() or DEFAULT_MODELS[provider]
     print(f"Mode: {mode} | AI: {provider} / {model}")
 
-    prompt = build_prompt(cfg, prev, mode, now_ny, now_local, tz_name)
-    raw = ask(provider, prompt, model, api_key, web=True, max_searches=cfg.get("max_web_searches_per_run", 25))
+    # 1. Collect news and prices from free sources (no AI involved).
+    items, report = collect_news(cfg, now_utc)
+    market = collect_market(cfg)
+    print(f"News items for the AI: {len(items)}")
+    if not items and provider != "mock":
+        raise SystemExit("No news could be collected from any source. The old page is kept.")
+
+    # 2. One request: the AI ranks, summarizes and translates.
+    prompt = build_prompt(cfg, items, market, now_ny, now_local, tz_name)
+    print(f"Prompt size: about {len(prompt) // 4:,} tokens")
+    raw, used_model = ask(provider, prompt, model, api_key)
     try:
         data = extract_json(raw)
     except Exception as e:
         print(f"Reply was not clean JSON ({e}); asking the AI to fix its format.")
         fix = ("Turn the following text into ONE valid JSON object with exactly these keys: "
-               + ", ".join(SHAPE_KEYS) + ". Keep all facts and links as they are. Reply with JSON only.\n\n" + raw)
-        data = extract_json(ask(provider, fix, model, api_key, web=False))
+               + ", ".join(SHAPE_KEYS) + ". Keep all content and ids as they are. Reply with JSON only.\n\n" + raw)
+        raw, used_model = ask(provider, fix, used_model, api_key)
+        data = extract_json(raw)
 
-    brief = normalise(data, cfg)
+    brief = normalise(data, cfg, items, market, tz_name)
     if mode == "update":
         brief["latest"] = merge_latest(brief["latest"], prev.get("latest"))
+    model = used_model
+    stamp = now_local.strftime("%H:%M")
+    brief["movers_note"] = {
+        "en": f"Prices from Yahoo Finance at {stamp} {tz_name.split('/')[-1]} time, against the previous close. They move during the day.",
+        "ar": f"الأسعار من Yahoo Finance عند {stamp} بتوقيت {CITY.get(tz_name, ('', tz_name))[1]}، مقارنة بالإغلاق السابق، وتتغير خلال اليوم.",
+    }
+    brief["feeds_report"] = report
 
     city_en, city_ar = CITY.get(tz_name, (tz_name.split("/")[-1].replace("_", " "), tz_name))
     d = now_local
@@ -279,7 +310,7 @@ def main():
         old = {(x.get("time"), x.get("text", {}).get("en")) for x in prev.get("latest") or []}
         for x in brief["latest"]:
             if x["alert"] and (x["time"], x["text"]["en"]) not in old:
-                link = next((s["url"] for s in x["sources"] if s["url"]), "")
+                link = x.get("link") or next((s["url"] for s in x["sources"] if s["url"]), "")
                 telegram(f"Alert {x['time']}: {x['text']['en']}\n{link}")
 
 

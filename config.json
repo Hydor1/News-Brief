@@ -1,5 +1,5 @@
 {
-  "_read_me": "Settings you can change in the GitHub website. The AI provider and key are NOT here: they live in GitHub Settings > Secrets and variables > Actions (see SETUP-GUIDE.md). The 'watchlist' below is used only when no TradingView link or Yahoo watchlist.csv is set.",
+  "_read_me": "Settings you can change in the GitHub website. The AI provider and key are NOT here: they live in GitHub Settings > Secrets and variables > Actions (see SETUP-GUIDE.md). The 'watchlist' below is used only when no TradingView link or Yahoo watchlist.csv is set. 'feeds' are the free news sources read each run; you can add or remove any RSS feed.",
   "title": {
     "en": "Daily Tech Brief",
     "ar": "الملخص التقني اليومي"
@@ -49,7 +49,6 @@
     ]
   },
   "display_timezone": "Asia/Riyadh",
-  "max_web_searches_per_run": 25,
   "trusted_sources": [
     {
       "name": "Reuters",
@@ -260,5 +259,116 @@
         "ar": "مجاني"
       }
     }
-  ]
+  ],
+  "feeds": [
+    {
+      "name": "CNBC Top News",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+      "topic": "markets"
+    },
+    {
+      "name": "CNBC Technology",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
+      "topic": "tech"
+    },
+    {
+      "name": "CNBC Finance",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "topic": "markets"
+    },
+    {
+      "name": "MarketWatch",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "topic": "markets"
+    },
+    {
+      "name": "MarketWatch Market Pulse",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
+      "topic": "markets"
+    },
+    {
+      "name": "Wall Street Journal (headlines)",
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "topic": "markets"
+    },
+    {
+      "name": "Wall Street Journal Tech (headlines)",
+      "url": "https://feeds.a.dj.com/rss/RSSWSJD.xml",
+      "topic": "tech"
+    },
+    {
+      "name": "Financial Times Tech (headlines)",
+      "url": "https://www.ft.com/technology?format=rss",
+      "topic": "tech"
+    },
+    {
+      "name": "Financial Times Markets (headlines)",
+      "url": "https://www.ft.com/markets?format=rss",
+      "topic": "markets"
+    },
+    {
+      "name": "Bloomberg Markets (headlines)",
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "topic": "markets"
+    },
+    {
+      "name": "Bloomberg Technology (headlines)",
+      "url": "https://feeds.bloomberg.com/technology/news.rss",
+      "topic": "tech"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+(technology+OR+markets+OR+chips+OR+AI)+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "topic": "markets",
+      "google_news": true
+    },
+    {
+      "name": "AP",
+      "url": "https://news.google.com/rss/search?q=site:apnews.com+(business+OR+technology)+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "topic": "markets",
+      "google_news": true
+    },
+    {
+      "name": "Nikkei Asia (headlines)",
+      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "topic": "tech"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "topic": "tech"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "topic": "crypto"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml",
+      "topic": "crypto"
+    },
+    {
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/feed/",
+      "topic": "space"
+    },
+    {
+      "name": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/feed/",
+      "topic": "quantum"
+    },
+    {
+      "name": "Canary Media",
+      "url": "https://www.canarymedia.com/rss.rss",
+      "topic": "clean energy"
+    },
+    {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/feed/",
+      "topic": "gold mining"
+    }
+  ],
+  "max_items_per_feed": 15,
+  "max_items_for_ai": 160
 }

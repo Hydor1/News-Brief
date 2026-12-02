@@ -1,6 +1,8 @@
 # Your own news brief: setup guide
 
-This is your own copy of the daily news brief. It has the same page, the same sections in the same order, and the same English/Arabic button. The difference is that **you choose which AI writes it**. Paste a Claude, ChatGPT or Gemini key and that AI does the work. Nothing else changes.
+This is your own copy of the daily news brief. It has the same page, the same sections in the same order, and the same English/Arabic button. The difference is that **you choose which AI writes it**. Paste a Gemini, Claude or ChatGPT key and that AI does the work. Nothing else changes.
+
+**It can run completely free.** The app collects the news itself from free public news feeds. The AI only ranks, summarizes and translates what was collected, so a free Gemini key is enough.
 
 You don't need to know how to code. Setup takes about 30 minutes, and you only do it once.
 
@@ -10,7 +12,7 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
 
 1. **GitHub** (free) stores the files and runs the job on a timer. On US trading days it runs once an hour from 8:30 AM to 4:30 PM New York time (4:30 PM to 12:30 AM Riyadh in winter).
 2. At **8:30 AM New York**, one hour before the market opens, the AI writes the full roundup. At every hour after that it updates the page and adds new items to "Latest". On weekends and US market holidays it doesn't run.
-3. The AI searches the web, follows the rulebook in `prompt/rules.md`, and sends back the news in a fixed format. The app turns that into the page.
+3. Each run, the app first reads free news feeds and prices (see "Where the news comes from"). It then sends one short request to the AI. The AI picks the most important stories, writes the summaries and the Arabic translation, and follows the rulebook in `prompt/rules.md`. The AI does not search the web, so it can't make up sources: every link on the page comes straight from the feeds.
 4. **Cloudflare Pages** (free) puts the page online at your own link. Cloudflare Access (also free) makes sure only you can open it.
 
 **Your API key never appears on the page.** It is stored in GitHub's locked "Secrets" area. Only the timed job can read it, and even you can't view it again after saving it.
@@ -20,11 +22,8 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
 ## What it costs
 
 - GitHub, Cloudflare Pages and Cloudflare Access are free at this size.
-- **The AI is not free.** You pay your AI provider for each run. This is a rough estimate that I have not measured, and real costs depend on how much news there is:
-  - Claude Opus 5.5 (the default): about $0.50 to $1.50 per run, so roughly **$100 to $300 a month** with 9 runs per trading day.
-  - Claude Sonnet 5.5, or a mid-size ChatGPT or Gemini model: roughly half that.
-- To spend less, use a cheaper model (step 4) or run fewer hours (see "Changing things later").
-- Set a monthly spending limit in your provider's billing page. All three providers offer one.
+- **Gemini's free tier is enough.** Each run sends one request, so a full day is about 9 requests. That is well inside Google's free daily limit (my reading of the limits; Google can change them). If one Gemini model's free quota runs out, the app automatically tries another free Flash model.
+- Claude and ChatGPT keys also work, but they are paid. Because the AI no longer searches the web, they cost much less than before: roughly a few dollars a month on a mid-size model (a rough estimate I have not measured).
 
 ---
 
@@ -34,11 +33,11 @@ You only need one key, from the AI you want to use:
 
 | AI | Where to get the key | What the key starts with |
 |---|---|---|
-| Claude (Anthropic) | console.anthropic.com → API Keys | `sk-ant-` |
-| ChatGPT (OpenAI) | platform.openai.com → API keys | `sk-` |
-| Gemini (Google) | aistudio.google.com → Get API key | `AIza` |
+| **Gemini (Google), free** | aistudio.google.com → Get API key | `AIza` |
+| Claude (Anthropic), paid | console.anthropic.com → API Keys | `sk-ant-` |
+| ChatGPT (OpenAI), paid | platform.openai.com → API keys | `sk-` |
 
-Each provider asks you to add a payment card before the key works. Copy the key somewhere safe for a few minutes, because you'll paste it in step 3.
+Gemini's free key needs no payment card. Claude and ChatGPT ask for one. Copy the key somewhere safe for a few minutes, because you'll paste it in step 3.
 
 ## Step 2: Put the files on GitHub
 
@@ -62,15 +61,13 @@ That's all it needs. The app works out which AI the key belongs to from how the 
 
 ## Step 4 (optional): Choose a model
 
-The app picks a sensible model for each AI. To choose one yourself:
+**For Gemini, the best choice is to leave this empty.** The app then looks up which free Flash models your key can use and picks one that works. If a model is renamed, retired or out of free quota, it moves on to the next one. To choose a model yourself anyway:
 
 1. Stay on the same page and open the **Variables** tab. Click **New repository variable**.
 2. For Name, type `AI_MODEL`. For Value, type the model name, for example:
+   - Gemini: a Flash model name from aistudio.google.com. Pro models are usually not free.
    - Claude: `claude-opus-5-5` (default) or `claude-sonnet-5-5` (cheaper)
-   - ChatGPT: `gpt-5` (default)
-   - Gemini: `gemini-2.5-pro` (default)
-
-The ChatGPT and Gemini defaults are my best guess at what's current. If your provider's dashboard shows a newer model, put its name here.
+   - ChatGPT: `gpt-5` (default; my best guess at the current name)
 
 If the app ever guesses the wrong AI from your key, add a variable named `AI_PROVIDER` with the value `anthropic`, `openai` or `gemini`.
 
@@ -108,6 +105,22 @@ From now on, every hourly run updates the page by itself.
 | Trusted sources table | `config.json` → `trusted_sources`. |
 
 The bottom of the page shows which AI and model wrote it, for example "Written by: anthropic / claude-opus-5-5". That way you can compare the AIs.
+
+## Where the news comes from
+
+Every run reads these free sources. Each one is optional: if one is down or blocks the request, the app skips it and carries on.
+
+- **Headline feeds:** CNBC, MarketWatch, Wall Street Journal, Financial Times, Bloomberg, Nikkei Asia, TechCrunch, CoinDesk, The Block, SpaceNews, The Quantum Insider, Canary Media and Mining.com. WSJ, FT, Bloomberg and Nikkei give headlines only because of their paywalls. The page says "headline only" when a story relies on one of them.
+- **Reuters and AP:** they have no public feeds, so the app reads their headlines through Google News searches.
+- **Every watchlist stock:** Yahoo Finance headlines for that ticker. These include company press releases (Business Wire, GlobeNewswire, PR Newswire).
+- **Prices:** the market numbers and the movers chart come from Yahoo Finance prices, not from the AI, so they can't be made up.
+- **SEC filings (optional):** the SEC asks automated readers for a contact email. To turn on 8-K filings for your watchlist companies, add a GitHub variable named `SEC_CONTACT_EMAIL` with your email. It is sent only to the SEC.
+
+**How to check which sources worked:** open the Actions tab, click the latest run, then **Write the brief**. The log lists how many sources worked and names any that failed. To add or remove a feed, edit the `feeds` list in `config.json`. Any RSS feed link works.
+
+**Limits:**
+- Yahoo Finance prices and the Google News searches are free but unofficial, so they could stop working without notice. If prices fail, the page still shows the news.
+- I could not test the feeds from where I built this. One check from outside confirmed that MarketWatch, CoinDesk, The Block, The Quantum Insider and Canary Media were working on 2 December 2026. The others will be confirmed on your first run.
 
 ## Keep your watchlist in sync
 
@@ -157,13 +170,14 @@ Without this, the page updates silently. With it, you get the 3-line roundup sum
 - **GitHub's timer can run 5 to 30 minutes late** when GitHub is busy. The app allows for this.
 - **The holiday list** in `app/generate.py` covers 2026 and 2027. Check it once a year.
 - **If a run fails**, the old page stays up, and GitHub emails you about the failure.
-- **The quality depends on the AI you pick.** All three follow the same rules, but they search the web differently. Claude and ChatGPT use their own web search tools. Gemini uses Google Search.
+- **The quality depends on the AI you pick**, but every AI works from the same collected news, so the facts and links are the same whichever one you use.
 - **Nothing here is investment advice.** "Why it matters" lines are the AI's analysis.
 
 ## What's in the folder
 
 ```
 .github/workflows/brief.yml   the hourly timer
+app/collect.py                reads the free news feeds and prices
 app/generate.py               decides roundup or update, calls the AI, saves the result
 app/providers.py              talks to Claude, ChatGPT or Gemini
 app/render.py                 turns the result into the page
