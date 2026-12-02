@@ -64,13 +64,20 @@ def _gemini_candidates(client, wanted):
     except Exception as e:
         print(f"  could not list Gemini models ({str(e)[:120]})")
 
-    def rank(n):
+    def ver(n):
         m = re.search(r"(\d+(?:\.\d+)?)", n)
-        ver = float(m.group(1)) if m else 0.0
-        return ("latest" not in n, "preview" in n or "exp" in n, "lite" in n, -ver)
+        return float(m.group(1)) if m else 0.0
 
-    ordered = [wanted] + [n for n in sorted(set(names), key=rank) if n != wanted]
-    return ordered[:5]
+    names = sorted(set(names), key=ver, reverse=True)
+    prev = [n for n in names if "preview" in n or "exp" in n]
+    lite = [n for n in names if "lite" in n and n not in prev]
+    full = [n for n in names if n not in lite and n not in prev]
+    # Mix full Flash and Flash-Lite: when one family is overloaded, the other often still answers.
+    mixed = []
+    for i in range(max(len(full), len(lite))):
+        mixed += full[i:i + 1] + lite[i:i + 1]
+    ordered = [wanted] + [n for n in mixed + prev if n != wanted]
+    return ordered[:8]
 
 
 def _gemini(prompt, model, api_key):
@@ -79,9 +86,18 @@ def _gemini(prompt, model, api_key):
 
     client = genai.Client(api_key=api_key)
     config = types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=60000, temperature=0.3)
+    candidates = _gemini_candidates(client, model)
+    gone = set()  # models that don't exist for this key or have no quota left today
     last = None
-    for name in _gemini_candidates(client, model):
-        for attempt in range(2):
+    # Up to three rounds. Between rounds, wait longer: "high demand" errors usually pass in a few minutes.
+    for rnd, pause in enumerate((0, 60, 150)):
+        live = [n for n in candidates if n not in gone]
+        if not live:
+            break
+        if pause:
+            print(f"  all Gemini models busy; waiting {pause}s before trying again (round {rnd + 1} of 3)")
+            time.sleep(pause)
+        for name in live[: (8 if rnd < 2 else 3)]:
             try:
                 print(f"  asking Gemini model {name}")
                 resp = client.models.generate_content(model=name, contents=prompt, config=config)
@@ -93,20 +109,22 @@ def _gemini(prompt, model, api_key):
                 if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
                     wait = re.search(r"retry in ([\d.]+)s|retryDelay['\"]?:\s*['\"]?(\d+)", msg)
                     secs = float(next(g for g in wait.groups() if g)) if wait else 60
-                    if attempt == 0 and secs <= 90 and "PerDay" not in msg:
-                        print(f"  rate limit; waiting {secs:.0f}s")
+                    if "PerDay" in msg or secs > 90:
+                        print(f"  {name}: free quota used up for today; skipping it")
+                        gone.add(name)
+                    else:
+                        print(f"  {name}: per-minute limit; waiting {secs:.0f}s")
                         time.sleep(secs + 2)
-                        continue
-                    print("  this model's free quota is used up; trying another model")
                 elif "404" in msg or "NOT_FOUND" in msg:
-                    print(f"  model {name} not available to this key; trying another")
+                    print(f"  {name}: not available to this key")
+                    gone.add(name)
+                elif any(k in msg for k in ("503", "UNAVAILABLE", "overloaded", "500", "INTERNAL", "high demand")):
+                    print(f"  {name}: busy right now (Google says high demand)")
+                    time.sleep(8)
                 else:
-                    print(f"  error: {msg[:200]}")
-                    if attempt == 0:
-                        time.sleep(15)
-                        continue
-                break
-    raise RuntimeError(f"No Gemini model worked. Last error: {str(last)[:400]}")
+                    print(f"  {name}: error {msg[:200]}")
+                    time.sleep(8)
+    raise RuntimeError(f"No Gemini model worked. Last error: {str(last)[:300]}")
 
 
 # ---------------------------------------------------------------- Anthropic

@@ -18,7 +18,9 @@ import html
 import json
 import os
 import re
+import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -103,17 +105,47 @@ def _feed_job(feed, since, per_feed):
     return out
 
 
-def _ticker_job(ticker, since):
-    sym = YAHOO_SYMBOL.get(ticker, ticker)
-    url = "https://feeds.finance.yahoo.com/rss/2.0/headline?" + urllib.parse.urlencode({"s": sym, "region": "US", "lang": "en-US"})
-    out = []
-    for x in parse_feed(_get(url)):
-        if x["published"] and x["published"] < since:
-            continue
-        out.append({**x, "source": "Yahoo Finance", "topic": "watchlist", "ticker": ticker})
-        if len(out) >= 5:
-            break
-    return out
+def _chunks(lst, n):
+    return [lst[i:i + n] for i in range(0, len(lst), n)]
+
+
+def _ticker_news(tickers, since, log=print):
+    """Headlines for the watchlist in a few batched requests (Yahoo limits rapid requests).
+
+    Yahoo Finance accepts several symbols per feed. If Yahoo refuses, the same
+    tickers are searched on Google News instead.
+    """
+    out, ok, failed = [], [], []
+    stocks = [t for t in tickers]
+    for group in _chunks(stocks, 8):
+        syms = ",".join(YAHOO_SYMBOL.get(t, t) for t in group)
+        label = f"Watchlist headlines ({group[0]}…{group[-1]})"
+        got = None
+        try:
+            url = "https://feeds.finance.yahoo.com/rss/2.0/headline?" + urllib.parse.urlencode({"s": syms, "region": "US", "lang": "en-US"})
+            got = [{**x, "source": "Yahoo Finance", "topic": "watchlist"} for x in parse_feed(_get(url))]
+            ok.append(f"{label} via Yahoo ({len(got)})")
+        except Exception as e:
+            yerr = f"{type(e).__name__} {str(e)[:60]}"
+            try:
+                q = "(" + " OR ".join(f'"{t}"' for t in group if t not in NOT_A_COMPANY) + ") stock when:1d"
+                url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+                got = []
+                for x in parse_feed(_get(url)):
+                    x["title"] = re.sub(r"\s+-\s+[^-]{2,40}$", "", x["title"])
+                    got.append({**x, "summary": "", "source": x["outlet"] or "Google News", "topic": "watchlist"})
+                ok.append(f"{label} via Google News, Yahoo refused ({len(got)})")
+            except Exception as e2:
+                failed.append(f"{label}: Yahoo {yerr}; Google News {type(e2).__name__}")
+        for x in got or []:
+            if x["published"] and x["published"] < since:
+                continue
+            hit = [t for t in group if re.search(r"\b" + re.escape(t) + r"\b", x["title"] + " " + x["summary"])]
+            if hit:
+                x["ticker"] = hit[0]
+            out.append(x)
+        time.sleep(1.5)
+    return out, ok, failed
 
 
 def _sec_job(ticker, since, contact):
@@ -141,13 +173,15 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
     with ThreadPoolExecutor(max_workers=12) as ex:
         for f in feeds:
             jobs[ex.submit(_feed_job, f, since, per_feed)] = f["name"]
-        for t in wl:
-            jobs[ex.submit(_ticker_job, t, since_tickers)] = f"Yahoo Finance {t}"
         if contact:
             for t in wl:
                 if t not in NOT_A_COMPANY:
                     jobs[ex.submit(_sec_job, t, since_tickers, contact)] = f"SEC {t}"
         results, ok, failed = [], [], []
+        tn, tok, tfail = _ticker_news(wl, since_tickers)
+        results.extend(tn)
+        ok.extend(tok)
+        failed.extend(tfail)
         for fut, name in jobs.items():
             try:
                 got = fut.result()
@@ -185,44 +219,93 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
 
 
 # ------------------------------------------------------------ market numbers
-def _quote(sym):
+# Symbols on Stooq, the backup price source when Yahoo refuses (common from GitHub's servers).
+STOOQ = {"Nasdaq": "^ndq", "S&P 500": "^spx", "SMH": "smh.us", "QQQ": "qqq.us", "US10Y": "10usy.b",
+         "Gold": "xauusd", "BTCUSD": "btcusd", "ETHUSD": "ethusd"}
+
+
+class Refused(Exception):
+    pass
+
+
+def _yahoo(sym):
     q = urllib.parse.quote(sym)
     last_err = None
     for host in ("query1", "query2"):
         try:
-            raw = _get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=5d&interval=1d", timeout=15)
-            meta = json.loads(raw)["chart"]["result"][0]["meta"]
-            price = meta.get("regularMarketPrice")
-            prev = meta.get("chartPreviousClose") or meta.get("previousClose")
-            closes = json.loads(raw)["chart"]["result"][0].get("indicators", {}).get("quote", [{}])[0].get("close") or []
-            closes = [c for c in closes if c is not None]
-            # With range=5d, chartPreviousClose is 5 days back; use the last full close instead.
-            if len(closes) >= 2:
-                prev = closes[-2]
+            raw = json.loads(_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=5d&interval=1d", timeout=15))
+            res = raw["chart"]["result"][0]
+            price = res["meta"].get("regularMarketPrice")
+            closes = [c for c in (res.get("indicators", {}).get("quote", [{}])[0].get("close") or []) if c is not None]
+            prev = closes[-2] if len(closes) >= 2 else res["meta"].get("chartPreviousClose")
             if price is None or not prev:
                 raise ValueError("no price")
             return {"price": float(price), "prev": float(prev), "pct": (float(price) - float(prev)) / float(prev) * 100}
+        except urllib.error.HTTPError as e:
+            last_err = Refused(str(e)) if e.code == 429 else e
         except Exception as e:
             last_err = e
     raise last_err
 
 
+def _stooq(name):
+    sym = STOOQ.get(name) or (name.lower().replace("-", ".") + ".us")
+    d2 = dt.date.today()
+    d1 = d2 - dt.timedelta(days=12)
+    url = f"https://stooq.com/q/d/l/?s={urllib.parse.quote(sym)}&i=d&d1={d1:%Y%m%d}&d2={d2:%Y%m%d}"
+    rows = [r.split(",") for r in _get(url, timeout=15).decode("utf-8", "replace").strip().splitlines()[1:]]
+    closes = [float(r[4]) for r in rows if len(r) >= 5 and r[4] not in ("", "N/D")]
+    if len(closes) < 2:
+        raise ValueError("no data")
+    price, prev = closes[-1], closes[-2]
+    return {"price": price, "prev": prev, "pct": (price - prev) / prev * 100}
+
+
+def _coingecko_btc():
+    raw = json.loads(_get("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true", timeout=15))
+    p, ch = raw["bitcoin"]["usd"], raw["bitcoin"]["usd_24h_change"]
+    return {"price": float(p), "prev": float(p) / (1 + ch / 100), "pct": float(ch)}
+
+
 def collect_market(cfg, log=print):
+    """Prices, one request at a time (Yahoo blocks bursts). Backups: Stooq, then CoinGecko for Bitcoin."""
     extra = {"^IXIC": "Nasdaq", "^GSPC": "S&P 500", "SMH": "SMH", "QQQ": "QQQ", "^TNX": "US10Y", "GC=F": "Gold"}
     syms = {YAHOO_SYMBOL.get(t, t): t for t in cfg["watchlist"]}
     for s in cfg.get("market_movers_extra", []):
         syms.setdefault(s, s)
     for s, n in extra.items():
         syms.setdefault(s, n)
-    data, failed = {}, []
-    with ThreadPoolExecutor(max_workers=10) as ex:
-        futs = {ex.submit(_quote, s): (s, name) for s, name in syms.items()}
-        for fut, (s, name) in futs.items():
+    data, src = {}, {}
+    yahoo_ok, refusals = True, 0
+    for s, name in syms.items():
+        if yahoo_ok:
             try:
-                data[name] = fut.result()
+                data[name] = _yahoo(s)
+                src[name] = "Yahoo"
+                time.sleep(0.4)
+                continue
+            except Refused:
+                refusals += 1
+                if refusals >= 3:
+                    yahoo_ok = False
+                    log("  Yahoo Finance is refusing price requests; switching to the backup source (Stooq).")
             except Exception:
-                failed.append(name)
-    log(f"Prices: {len(data)} found, {len(failed)} missing{(' (' + ', '.join(failed) + ')') if failed else ''}.")
+                pass
+        try:
+            data[name] = _stooq(name)
+            src[name] = "Stooq"
+            time.sleep(0.3)
+        except Exception:
+            pass
+    if "BTCUSD" in syms.values() and "BTCUSD" not in data:
+        try:
+            data["BTCUSD"] = _coingecko_btc()
+            src["BTCUSD"] = "CoinGecko"
+        except Exception:
+            pass
+    missing = [n for n in syms.values() if n not in data]
+    used = sorted(set(src.values()))
+    log(f"Prices: {len(data)} found ({', '.join(used) or 'no source'}), {len(missing)} missing{(' (' + ', '.join(missing) + ')') if missing else ''}.")
     return data
 
 

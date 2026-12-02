@@ -261,7 +261,8 @@ def normalise(b, cfg, items, market, tz_name):
                                 "sources": [{"name": it["source"], "url": it["link"]}], "link": it["link"]})
         elif x.get("time"):  # sample data format
             n["latest"].append({"time": str(x["time"])[:5], "alert": bool(x.get("alert")), "text": bi(x.get("text")),
-                                "score": score_of(x.get("score")), "sources": sources(x.get("sources")), "link": ""})
+                                "score": score_of(x.get("score")), "sources": sources(x.get("sources")),
+                                "link": x.get("link") or next((o["url"] for o in sources(x.get("sources")) if o["url"]), "")})
     by = {str(w.get("ticker", "")).upper(): w for w in b.get("watchlist") or [] if isinstance(w, dict)}
     n["watchlist"] = []
     for t in cfg["watchlist"]:
@@ -289,6 +290,38 @@ def normalise(b, cfg, items, market, tz_name):
         n["figures"] = b.get("figures") or []
         n["movers"] = b.get("movers") or []
     return n
+
+
+def headlines_only(prev, items, cfg, now_ny):
+    """A brief built without the AI: keeps today's earlier AI work, adds the fresh headlines."""
+    today = now_ny.date().isoformat()
+    upd = prev.get("updated_at") or ""
+    same_day = bool(upd) and dt.datetime.fromisoformat(upd).astimezone(NY).date().isoformat() == today
+    known = {a.get("text", {}).get("en"): a for a in prev.get("all_news", []) if isinstance(a, dict)}
+    data = {"all_news": [{"id": x["id"], "score": (known.get(x["title"]) or {}).get("score"),
+                          "ar": (known.get(x["title"]) or {}).get("text", {}).get("ar", "")} for x in items]}
+    fresh = [{"id": x["id"], "alert": False, "text": {"en": x["title"], "ar": x["title"]}}
+             for x in items if x["title"] not in known][:12]
+    if same_day and prev.get("headline"):
+        for k in ("headline", "lede", "stories", "also_noted", "watchlist", "upcoming", "summary", "footer", "figures", "movers"):
+            data[k] = prev.get(k)
+        old_links = {s.get("url") for x in prev.get("latest", []) for s in x.get("sources", [])}
+        by_id = {x["id"]: x for x in items}
+        data["latest"] = [f for f in fresh if by_id[f["id"]]["link"] not in old_links] + prev.get("latest", [])
+        return data
+    data["headline"] = {"en": "Today's headlines", "ar": "عناوين اليوم"}
+    data["lede"] = {"en": "AI summaries are not ready yet. These are the newest headlines from your sources.",
+                    "ar": "ملخصات الذكاء الاصطناعي غير جاهزة بعد. هذه أحدث العناوين من مصادرك."}
+    data["latest"] = fresh
+    wl = []
+    for t in cfg["watchlist"]:
+        x = next((i for i in items if i.get("ticker") == t), None)
+        if x:
+            wl.append({"ticker": t, "text": {"en": x["title"], "ar": x["title"]}, "sources": [x["id"]]})
+        else:
+            wl.append({"ticker": t, "text": {"en": "No headline found yet today.", "ar": "لا توجد عناوين بعد اليوم."}, "sources": []})
+    data["watchlist"] = wl
+    return data
 
 
 def merge_latest(new, prev_latest):
@@ -365,15 +398,24 @@ def main():
     # 3. One request: the AI ranks, summarizes and translates.
     prompt = build_prompt(cfg, items, market, now_ny, now_local, tz_name)
     print(f"Prompt size: about {len(prompt) // 4:,} tokens")
-    raw, used_model = ask(provider, prompt, model, api_key)
+    ai_ok = True
     try:
-        data = extract_json(raw)
+        raw, used_model = ask(provider, prompt, model, api_key)
+        try:
+            data = extract_json(raw)
+        except Exception as e:
+            print(f"Reply was not clean JSON ({e}); asking the AI to fix its format.")
+            fix = ("Turn the following text into ONE valid JSON object with exactly these keys: "
+                   + ", ".join(SHAPE_KEYS) + ". Keep all content and ids as they are. Reply with JSON only.\n\n" + raw)
+            raw, used_model = ask(provider, fix, used_model, api_key)
+            data = extract_json(raw)
     except Exception as e:
-        print(f"Reply was not clean JSON ({e}); asking the AI to fix its format.")
-        fix = ("Turn the following text into ONE valid JSON object with exactly these keys: "
-               + ", ".join(SHAPE_KEYS) + ". Keep all content and ids as they are. Reply with JSON only.\n\n" + raw)
-        raw, used_model = ask(provider, fix, used_model, api_key)
-        data = extract_json(raw)
+        # Don't leave the page stale: publish the fresh headlines, and try the AI again next check.
+        print(f"AI unavailable ({str(e)[:200]}).")
+        print("Publishing the latest headlines without AI summaries. The next check will try the AI again.")
+        ai_ok = False
+        used_model = f"{model} (unavailable this update)"
+        data = headlines_only(prev, items, cfg, now_ny)
 
     brief = normalise(data, cfg, items, market, tz_name)
     if mode == "update":
@@ -381,10 +423,15 @@ def main():
     model = used_model
     stamp = now_local.strftime("%H:%M")
     brief["movers_note"] = {
-        "en": f"Prices from Yahoo Finance at {stamp} {tz_name.split('/')[-1]} time, against the previous close. They move during the day.",
-        "ar": f"الأسعار من Yahoo Finance عند {stamp} بتوقيت {CITY.get(tz_name, ('', tz_name))[1]}، مقارنة بالإغلاق السابق، وتتغير خلال اليوم.",
+        "en": f"Prices at {stamp} {tz_name.split('/')[-1]} time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
+        "ar": f"الأسعار عند {stamp} بتوقيت {CITY.get(tz_name, ('', tz_name))[1]}، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم.",
     }
     brief["feeds_report"] = report
+    if not ai_ok:
+        brief["notice"] = {
+            "en": "The AI was busy at the last update, so the newest headlines below are shown without summaries or scores. They'll be added at the next successful update.",
+            "ar": "كان الذكاء الاصطناعي مشغولاً عند آخر تحديث، لذلك تظهر أحدث العناوين أدناه دون ملخصات أو درجات أهمية، وستُضاف عند التحديث الناجح التالي.",
+        }
 
     city_en, city_ar = CITY.get(tz_name, (tz_name.split("/")[-1].replace("_", " "), tz_name))
     d = now_local
@@ -400,7 +447,7 @@ def main():
         },
         "made_by": f"{provider} / {model}",
         "trusted_sources": cfg.get("trusted_sources", []),
-        "roundup_date": now_ny.date().isoformat() if mode == "roundup" else prev.get("roundup_date"),
+        "roundup_date": now_ny.date().isoformat() if (mode == "roundup" and ai_ok) else prev.get("roundup_date"),
         "updated_at": now_utc.isoformat(timespec="seconds"),
         "checked_at": now_utc.isoformat(timespec="seconds"),
         "mode": mode,
@@ -412,13 +459,16 @@ def main():
     with open(brief_path, "w", encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=1)
     print("wrote", render(brief))
-    keys = [item_key(x) for x in items]
-    state = {"seen": (keys + [k for k in state.get("seen", []) if k not in set(keys)])[:3000],
-             "ai_calls": {"date": today, "count": calls_today + 1}}
-    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
-    with open(STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump(state, f)
-    print(f"AI requests today: {calls_today + 1} of {cap} allowed.")
+    if ai_ok:  # only mark headlines as handled once the AI has actually summarized them
+        keys = [item_key(x) for x in items]
+        state = {"seen": (keys + [k for k in state.get("seen", []) if k not in set(keys)])[:3000],
+                 "ai_calls": {"date": today, "count": calls_today + 1}}
+        os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+        with open(STATE_PATH, "w", encoding="utf-8") as f:
+            json.dump(state, f)
+        print(f"AI requests today: {calls_today + 1} of {cap} allowed.")
+    else:
+        return  # page published with headlines; no phone alerts without AI judgement
 
     # Phone notifications (optional): roundup summary, and alerts in US trading hours only.
     if mode == "roundup":

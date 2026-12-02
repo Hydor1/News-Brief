@@ -194,8 +194,14 @@
       "on": true
     },
     {
-      "name": "SpaceNews",
-      "url": "https://spacenews.com/feed/",
+      "name": "Space.com",
+      "url": "https://www.space.com/feeds/all",
+      "sector": "space",
+      "on": true
+    },
+    {
+      "name": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/feed/",
       "sector": "space",
       "on": true
     },

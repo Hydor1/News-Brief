@@ -37,6 +37,7 @@ section.collapsed .bar-top{margin-bottom:0}
 .bar-top.hd h2.hd{flex:1}
 .gear{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 .gear:hover{background:var(--tint)}
+.notice{background:var(--tint);border-inline-start:4px solid var(--acc);padding:10px 14px;margin:0 0 16px;font-size:15px}
 .theme select{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -120,6 +121,7 @@ th.m{text-align:end}
       <label class="theme"><span class="vh" id="th-l">Theme</span><select id="theme"></select></label>
     </div>
   </div>
+  <p class="notice" id="notice" hidden></p>
   <div class="top">
     <div>
       <h1 id="h1"></h1>
@@ -239,6 +241,7 @@ function render(lang){
   applyFilter();
   $('cal').innerHTML=(D.upcoming||[]).map(c=>`<li><span class="t">${t(c.when,i)}</span><span>${t(c.what,i)}</span></li>`).join('');
   $('set-l').textContent=L.setL[i];
+  if(D.notice){$('notice').hidden=false;$('notice').textContent=i?(D.notice.ar||D.notice.en):D.notice.en}else $('notice').hidden=true;
   paintCollapse(i);
   $('srcs').innerHTML=(D.sources_table||D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');
   $('foot').innerHTML=`${t(D.footer,i)}${D.made_by?` <br>${L.by[i]}: ${esc(D.made_by)}`:''}`;

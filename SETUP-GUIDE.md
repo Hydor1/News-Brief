@@ -136,17 +136,17 @@ Every section heading has a small **−** button. Tap it to fold that section aw
 
 Every run reads these free sources. Each one is optional: if one is down or blocks the request, the app skips it and carries on.
 
-- **Headline feeds:** CNBC, MarketWatch, Wall Street Journal, Financial Times, Bloomberg, Nikkei Asia, TechCrunch, CoinDesk, The Block, SpaceNews, The Quantum Insider, Canary Media and Mining.com. WSJ, FT, Bloomberg and Nikkei give headlines only because of their paywalls. The page says "headline only" when a story relies on one of them.
+- **Headline feeds:** CNBC, MarketWatch, Wall Street Journal, Financial Times, Bloomberg, Nikkei Asia, TechCrunch, CoinDesk, The Block, Space.com, Spaceflight Now, The Quantum Insider, Canary Media and Mining.com. WSJ, FT, Bloomberg and Nikkei give headlines only because of their paywalls. The page says "headline only" when a story relies on one of them.
 - **Reuters and AP:** they have no public feeds, so the app reads their headlines through Google News searches.
-- **Every watchlist stock:** Yahoo Finance headlines for that ticker. These include company press releases (Business Wire, GlobeNewswire, PR Newswire).
-- **Prices:** the market numbers and the movers chart come from Yahoo Finance prices, not from the AI, so they can't be made up.
+- **Every watchlist stock:** Yahoo Finance headlines, fetched a few stocks at a time. These include company press releases (Business Wire, GlobeNewswire, PR Newswire). If Yahoo refuses, the app searches Google News for those stocks instead.
+- **Prices:** the market numbers and the movers chart come from price data, not from the AI, so they can't be made up. The app tries Yahoo Finance first, then Stooq, then CoinGecko for Bitcoin.
 - **SEC filings (optional):** the SEC asks automated readers for a contact email. To turn on 8-K filings for your watchlist companies, add a GitHub variable named `SEC_CONTACT_EMAIL` with your email. It is sent only to the SEC.
 
 **How to check which sources worked:** open the Actions tab, click the latest run, then **Write the brief**. The log lists how many sources worked and names any that failed. To add or remove a feed, edit the `feeds` list in `config.json`. Any RSS feed link works.
 
 **Limits:**
 - Yahoo Finance prices and the Google News searches are free but unofficial, so they could stop working without notice. If prices fail, the page still shows the news.
-- I could not test the feeds from where I built this. One check from outside confirmed that MarketWatch, CoinDesk, The Block, The Quantum Insider and Canary Media were working on 2 December 2026. The others will be confirmed on your first run.
+- Tested on GitHub on 2 December 2026: all headline feeds worked except SpaceNews, which blocks automated readers, so it was replaced with Space.com and Spaceflight Now (not yet tested). Yahoo Finance sometimes refuses requests from GitHub's servers. When it does, watchlist headlines come from Google News instead, and prices come from Stooq (and CoinGecko for Bitcoin). The Stooq and CoinGecko backups have not been tested on GitHub yet.
 
 ## Keep your watchlist in sync
 
@@ -208,7 +208,8 @@ Without this, the page updates silently. With it, you get the 3-line roundup sum
 
 - **GitHub's timer can run 5 to 30 minutes late** when GitHub is busy, and on very busy days GitHub may skip a 10-minute check. The app allows for this. The next check catches up.
 - **The holiday list** in `app/generate.py` covers 2026 and 2027. Check it once a year.
-- **If a run fails**, the old page stays up, and GitHub emails you about the failure.
+- **If Gemini is busy** (Google sometimes says "high demand"), the app tries other Flash and Flash-Lite models and waits a few minutes between rounds. If all of them stay busy, it still publishes the newest headlines with a short note at the top, and adds the AI summaries at the next successful check.
+- **If a run fails completely**, the old page stays up, and GitHub emails you about the failure.
 - **The quality depends on the AI you pick**, but every AI works from the same collected news, so the facts and links are the same whichever one you use.
 - **Nothing here is investment advice.** "Why it matters" lines are the AI's analysis.
 
