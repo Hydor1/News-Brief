@@ -147,6 +147,19 @@ Repeat this whenever you change the list in Yahoo. If both are set up, the Tradi
 
 Crypto symbols are cleaned up so they match the brief. For example, `BITSTAMP:BTCUSD` on TradingView and `BTC-USD` on Yahoo both become `BTCUSD`. The note under the watchlist on the page says where the list came from.
 
+## Importance scores and the filter
+
+The AI gives every news item a score from 1 to 10, where 10 is the most important. This happens in the same single request, so it stays free.
+- **All news, by importance** is a section listing every item collected that day, highest score first. Nothing is thrown away.
+- The **filter** at the top, next to the language and theme buttons, has four buttons: **All**, **High 7–10**, **Medium 4–6** and **Low 1–3**.
+  - Tap one level to see only that level.
+  - Tap another level to add it.
+  - Tap **All** to see everything again.
+- The filter applies to Latest, What matters today and All news. The watchlist always shows in full.
+- Each item shows its score in a small box. Filled boxes are 7 to 10, outlined boxes are 4 to 6, and grey boxes are 1 to 3.
+- Your filter choice is remembered on each device.
+- The scoring rules are in `prompt/rules.md` under "Importance scores", in plain English. Change them there if you want the AI to score differently.
+
 ## Themes
 
 Next to the language button there is a theme menu. "Main" is the current design: white and vermilion by day, dark brown at night, following your phone's or computer's setting. You can also pick:

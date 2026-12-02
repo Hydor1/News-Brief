@@ -23,6 +23,11 @@
 :root[data-skin=midnight]{color-scheme:dark;--bg:#0b1324;--ink:#e6edf7;--mute:#9aa8c0;--rule:#22304a;--acc:#2ec4b6;--neg:#6c7a93;--tint:#111c33}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ctrls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.flt button{padding:10px 12px}
+.sc{display:inline-block;min-width:1.9em;text-align:center;font-size:13px;font-weight:700;line-height:1.5;padding:0 4px;margin-inline-end:8px;border:1.5px solid var(--rule);color:var(--mute);vertical-align:1px;font-variant-numeric:tabular-nums}
+.sc.b-h{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.sc.b-m{border-color:var(--acc);color:var(--acc)}
+[data-off]{display:none!important}
 .theme select{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -101,6 +106,7 @@ th.m{text-align:end}
     <p class="date" id="date"></p>
     <div class="ctrls">
       <div class="lang" role="group" aria-label="Language"><button id="b-en" type="button">English</button><button id="b-ar" type="button" lang="ar">العربية</button></div>
+      <div class="lang flt" role="group" id="flt"></div>
       <label class="theme"><span class="vh" id="th-l">Theme</span><select id="theme"></select></label>
     </div>
   </div>
@@ -137,6 +143,12 @@ th.m{text-align:end}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="an-h"></h2>
+  <div class="live" id="alln"></div>
+  <p class="note" id="an-n"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
   <h2 id="cal-h"></h2><ul class="cal" id="cal"></ul>
 </div></section>
 
@@ -157,7 +169,9 @@ lvN:["Newest first. Items marked Alert are the ones that also send you a notific
 chT:["Today's biggest movers","أكبر التحركات اليوم"],chS:["Percent change vs previous close","نسبة التغير مقارنة بالإغلاق السابق"],
 wlH:["Your watchlist","قائمة متابعتك"],thT:["Stock","السهم"],thW:["What happened","ما الذي حدث"],
 wlN:["When a stock has no news, the line says so plainly.","عندما لا توجد أخبار عن سهم، يذكر السطر ذلك بوضوح."],
-stH:["What matters today","أهم ما يجب معرفته اليوم"],why:["Why it matters:","لماذا يهم:"],an:["Analysis","تحليل"],
+stH:["What matters today","أهم ما يجب معرفته اليوم"],
+anH:["All news, by importance","كل الأخبار حسب الأهمية"],anN:["Every item collected today, scored 1 to 10 by the AI (10 = most important). Use the filter at the top to choose which levels you see.","كل الأخبار التي جُمعت اليوم، مع درجة أهمية من 1 إلى 10 يحددها الذكاء الاصطناعي (10 = الأهم). استخدم الفلتر في الأعلى لاختيار المستويات التي تريد رؤيتها."],
+flt:[["all","All","الكل"],["h","High 7–10","مهم \u20667–10\u2069"],["m","Medium 4–6","متوسط \u20664–6\u2069"],["l","Low 1–3","ثانوي \u20661–3\u2069"]],fltL:["Importance","الأهمية"],scT:["Importance","الأهمية"],why:["Why it matters:","لماذا يهم:"],an:["Analysis","تحليل"],
 alsoH:["Also noted","أخبار أخرى"],
 calH:["Coming up","مواعيد قادمة"],
 srcH:["Sources this brief draws on","المصادر التي يعتمد عليها الملخص"],s1:["Source","المصدر"],s2:["Why trusted","سبب الثقة"],s3:["Access","الوصول"],
@@ -171,6 +185,16 @@ const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const t=(o,i)=>esc(o?(i?(o.ar||o.en):(o.en||o.ar)):'');
 const okUrl=u=>/^https?:\/\//i.test(u||'');
 const src=a=>(a||[]).filter(s=>s&&s.name).map(s=>okUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)).join(' · ');
+const band=v=>{const n=Number(v);return !n?'u':n>=7?'h':n>=4?'m':'l'};
+const db=x=>` data-b="${band(x&&x.score)}"`;
+const sc=(x,i)=>{const n=Number(x&&x.score);return n?`<span class="sc b-${band(n)}" title="${L.scT[i]} ${n}/10">${n}</span>`:''};
+let F=new Set(['h','m','l']);try{const v=JSON.parse(localStorage.getItem('flt')||'null');if(Array.isArray(v)&&v.length)F=new Set(v)}catch(e){}
+function applyFilter(){
+  const all=F.size===3;
+  document.querySelectorAll('[data-b]').forEach(el=>{const b=el.dataset.b;if(all||F.has(b))el.removeAttribute('data-off');else el.setAttribute('data-off','')});
+  document.querySelectorAll('#flt button').forEach(bt=>bt.setAttribute('aria-pressed',bt.dataset.f==='all'?all:(!all&&F.has(bt.dataset.f))));
+  try{localStorage.setItem('flt',JSON.stringify([...F]))}catch(e){}
+}
 const num=v=>{const n=Number(v);return isFinite(n)?n:0};
 function movers(){
   const m=(D.movers||[]).map(x=>[x.ticker,num(x.pct)]);
@@ -186,7 +210,7 @@ function render(lang){
   document.documentElement.lang=lang;document.documentElement.dir=i?'rtl':'ltr';
   document.title=t(D.title,i)||'Daily Tech Brief';
   $('b-en').setAttribute('aria-pressed',!i);$('b-ar').setAttribute('aria-pressed',!!i);
-  const fixed={'ch-t':'chT','ch-s':'chS','wl-h':'wlH','th-t':'thT','th-w':'thW','wl-n':'wlN','st-h':'stH','cal-h':'calH','src-h':'srcH','th-s1':'s1','th-s2':'s2','th-s3':'s3','lv-h':'lvH','lv-n':'lvN'};
+  const fixed={'ch-t':'chT','ch-s':'chS','wl-h':'wlH','th-t':'thT','th-w':'thW','wl-n':'wlN','st-h':'stH','cal-h':'calH','src-h':'srcH','th-s1':'s1','th-s2':'s2','th-s3':'s3','lv-h':'lvH','lv-n':'lvN','an-h':'anH','an-n':'anN'};
   for(const k in fixed)$(k).textContent=L[fixed[k]][i];
   $('date').innerHTML=t(D.date_line,i);
   $('lv-u').innerHTML=t(D.last_updated,i);
@@ -194,10 +218,15 @@ function render(lang){
   $('figs').innerHTML=(D.figures||[]).map(f=>`<div><div class="fig-k">${t(f.label,i)}</div><div class="big${f.positive?' up':''}">${esc(f.value)}</div><div class="fig-n">${t(f.note,i)}</div></div>`).join('');
   $('wl').innerHTML=(D.watchlist||[]).map(r=>`<tr><td class="t">${esc(r.ticker)}</td><td class="w">${t(r.text,i)}${(r.sources||[]).length?` <span class="src">${src(r.sources)}</span>`:''}</td></tr>`).join('');
   const lab=s=>L.lab[s.label]?`<span class="tag">${L.lab[s.label][i]}</span>`:'';
-  $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"><h3>${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
-  $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"><h3>${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
+  $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
+  $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
   const lv=(D.latest||[]).slice().sort((a,b)=>String(b.time).localeCompare(String(a.time)));
-  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"><span class="tm">${esc(x.time)}</span><span>${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"${db(x)}><span class="tm">${esc(x.time)}</span><span>${sc(x,i)}${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  const an=D.all_news||[];
+  $('alln').innerHTML=an.length?an.map(x=>`<div class="li"${db(x)}><span class="tm">${esc(x.time)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('flt').setAttribute('aria-label',L.fltL[i]);
+  $('flt').innerHTML=L.flt.map(f=>`<button type="button" data-f="${f[0]}">${f[1+i]}</button>`).join('');
+  applyFilter();
   $('cal').innerHTML=(D.upcoming||[]).map(c=>`<li><span class="t">${t(c.when,i)}</span><span>${t(c.what,i)}</span></li>`).join('');
   $('srcs').innerHTML=(D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');
   $('foot').innerHTML=`${t(D.footer,i)}${D.made_by?` <br>${L.by[i]}: ${esc(D.made_by)}`:''}`;
@@ -210,6 +239,10 @@ function render(lang){
 function skin(v){if(v)document.documentElement.dataset.skin=v;else delete document.documentElement.dataset.skin;try{localStorage.setItem('skin',v)}catch(e){}}
 try{skin(localStorage.getItem('skin')||'')}catch(e){}
 $('theme').onchange=e=>skin(e.target.value);
+$('flt').onclick=e=>{const f=e.target.closest('button');if(!f)return;const k=f.dataset.f;
+  if(k==='all'||F.size===3)F=new Set(k==='all'?['h','m','l']:[k]);
+  else{F.has(k)?F.delete(k):F.add(k);if(!F.size)F=new Set(['h','m','l'])}
+  applyFilter()};
 movers();
 let start='en';try{start=localStorage.getItem('lang')||'en'}catch(e){}
 $('b-en').onclick=()=>render('en');$('b-ar').onclick=()=>render('ar');

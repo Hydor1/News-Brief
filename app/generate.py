@@ -122,7 +122,15 @@ def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
     return rules + "\n\n" + "\n".join(ctx)
 
 
-SHAPE_KEYS = ["headline", "lede", "latest", "watchlist", "stories", "also_noted", "upcoming", "summary", "footer"]
+SHAPE_KEYS = ["headline", "lede", "latest", "watchlist", "stories", "also_noted", "all_news", "upcoming", "summary", "footer"]
+
+
+def score_of(v):
+    """A whole number from 1 to 10, or None if the AI didn't give a usable score."""
+    try:
+        return max(1, min(10, int(round(float(v)))))
+    except (TypeError, ValueError):
+        return None
 
 
 def bi(o):
@@ -159,6 +167,26 @@ def normalise(b, cfg, items, market, tz_name):
     sources, by_id = make_sourcer(items)
     tz = ZoneInfo(tz_name)
     n = {k: bi(b.get(k)) for k in ("headline", "lede", "summary", "footer")}
+    # Importance score for every collected item, so nothing is dropped from the page.
+    scored = {}
+    for a in b.get("all_news") or []:
+        if isinstance(a, dict) and a.get("id") in by_id:
+            scored[a["id"]] = (score_of(a.get("score")), str(a.get("ar") or ""))
+    n["all_news"] = []
+    for x in items:
+        sc, ar = scored.get(x["id"], (None, ""))
+        when = x["published"].astimezone(tz).strftime("%H:%M") if x["published"] else ""
+        n["all_news"].append({"score": sc, "time": when, "text": {"en": x["title"], "ar": ar or x["title"]},
+                              "sources": [{"name": x["source"], "url": x["link"]}]})
+    if not items:  # sample data: items are already written out
+        for a in b.get("all_news") or []:
+            if isinstance(a, dict) and isinstance(a.get("text"), dict):
+                n["all_news"].append({"score": score_of(a.get("score")), "time": str(a.get("time", ""))[:5],
+                                      "text": bi(a.get("text")), "sources": sources(a.get("sources"))})
+    n["all_news"].sort(key=lambda a: a["time"], reverse=True)
+    n["all_news"].sort(key=lambda a: -(a["score"] or 0))
+    if items:
+        print(f"Scored {len(scored)} of {len(items)} items.")
     n["latest"] = []
     for x in b.get("latest") or []:
         if not isinstance(x, dict):
@@ -167,10 +195,11 @@ def normalise(b, cfg, items, market, tz_name):
         if it:
             when = it["published"].astimezone(tz).strftime("%H:%M") if it["published"] else ""
             n["latest"].append({"time": when, "alert": bool(x.get("alert")), "text": bi(x.get("text")),
+                                "score": scored.get(it["id"], (score_of(x.get("score")),))[0],
                                 "sources": [{"name": it["source"], "url": it["link"]}], "link": it["link"]})
         elif x.get("time"):  # sample data format
             n["latest"].append({"time": str(x["time"])[:5], "alert": bool(x.get("alert")), "text": bi(x.get("text")),
-                                "sources": sources(x.get("sources")), "link": ""})
+                                "score": score_of(x.get("score")), "sources": sources(x.get("sources")), "link": ""})
     by = {str(w.get("ticker", "")).upper(): w for w in b.get("watchlist") or [] if isinstance(w, dict)}
     n["watchlist"] = []
     for t in cfg["watchlist"]:
@@ -180,13 +209,13 @@ def normalise(b, cfg, items, market, tz_name):
         else:
             n["watchlist"].append({"ticker": t, "text": {"en": "No update in this run.", "ar": "لا يوجد تحديث في هذه الدورة."}, "sources": []})
     n["stories"] = [
-        {"title": bi(s.get("title")), "body": bi(s.get("body")), "why": bi(s.get("why")),
+        {"score": score_of(s.get("score")), "title": bi(s.get("title")), "body": bi(s.get("body")), "why": bi(s.get("why")),
          "label": s.get("label") if s.get("label") in ("single-source", "unconfirmed") else "confirmed",
          "sources": sources(s.get("sources"))}
         for s in b.get("stories") or [] if isinstance(s, dict)
     ]
     n["also_noted"] = [
-        {"title": bi(s.get("title")), "body": bi(s.get("body")), "sources": sources(s.get("sources"))}
+        {"score": score_of(s.get("score")), "title": bi(s.get("title")), "body": bi(s.get("body")), "sources": sources(s.get("sources"))}
         for s in b.get("also_noted") or [] if isinstance(s, dict)
     ]
     n["upcoming"] = [{"when": bi(c.get("when")), "what": bi(c.get("what"))} for c in b.get("upcoming") or [] if isinstance(c, dict)]

@@ -78,7 +78,7 @@ def _gemini(prompt, model, api_key):
     from google.genai import types
 
     client = genai.Client(api_key=api_key)
-    config = types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=32768, temperature=0.3)
+    config = types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=60000, temperature=0.3)
     last = None
     for name in _gemini_candidates(client, model):
         for attempt in range(2):
