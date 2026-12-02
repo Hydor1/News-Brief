@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Brief Settings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5d5753,#b3a8a2);--rule:light-dark(#e4dfdc,#332823);--acc:light-dark(#e63d12,#ff6a42);--tint:light-dark(#fff1ec,#1d1411)}
+:root[data-skin=classic],:root[data-skin=sand],:root[data-skin=ice]{color-scheme:light}
+:root[data-skin=night],:root[data-skin=graphite],:root[data-skin=midnight]{color-scheme:dark}
+:root[data-skin=sand]{--bg:#f6f1e7;--ink:#1d1a14;--mute:#665d4e;--rule:#e2d9c6;--acc:#1f6b4a;--tint:#ece4d2}
+:root[data-skin=ice]{--bg:#f7f9fc;--ink:#0f1a2a;--mute:#56637a;--rule:#dde3ee;--acc:#1d5fd1;--tint:#e8eefb}
+:root[data-skin=graphite]{--bg:#1a1a1a;--ink:#ececec;--mute:#a3a3a3;--rule:#333333;--acc:#f0a830;--tint:#242424}
+:root[data-skin=midnight]{--bg:#0b1324;--ink:#e6edf7;--mute:#9aa8c0;--rule:#22304a;--acc:#2ec4b6;--tint:#111c33}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.4vw,46px)}
+h2{font-size:26px;margin-bottom:6px}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.lede{color:var(--mute);margin:10px 0 0;max-width:62ch}
+.card{border-top:2px solid var(--ink);padding:22px 0 26px}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 12px}
+label.f{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input[type=text],input[type=url],input[type=number],select,textarea{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px/1 inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--tint)}.btn.main:hover{background:var(--acc);border-color:var(--acc)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.list{border-top:1px solid var(--rule)}
+.it{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(8em,11em) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule)}
+.it .nm{font-weight:600}.it .u{display:block;font-size:12px;color:var(--mute);word-break:break-all;font-weight:400}
+.it input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+.x{border:0;background:none;color:var(--mute);font-size:20px;cursor:pointer;width:36px;height:36px}
+.x:hover{color:var(--acc)}
+.add{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(8em,11em) auto;gap:8px;margin-top:12px}
+.secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(14em,1fr));gap:4px 16px}
+.sec{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.sec input{width:20px;height:20px;accent-color:var(--acc)}
+.sec span small{color:var(--mute);display:block;font-size:12px}
+.step{display:grid;grid-template-columns:2em minmax(0,1fr);gap:8px;margin:10px 0}
+.step b.n{display:inline-flex;align-items:center;justify-content:center;width:1.8em;height:1.8em;background:var(--ink);color:var(--bg);font-size:14px}
+code{font-size:14px;background:var(--tint);padding:1px 6px}
+.ok{color:var(--acc);font-weight:600;font-size:14px;min-height:1.4em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.it{grid-template-columns:auto minmax(0,1fr) auto}.it select{grid-column:2/3;grid-row:2}.it .x{grid-column:3;grid-row:1}.add{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="./">← Back to the brief</a></p>
+  <h1>Settings</h1>
+  <p class="lede">Change your watchlist, sectors and news sources here. When you're done, copy the result into <code>config.json</code> in your GitHub repository. Your API key is never typed on this page: it goes straight into GitHub's locked Secrets, where nobody can read it, not even visitors to this page.</p>
+
+  <section class="card">
+    <h2>1. Your GitHub repository</h2>
+    <p class="hint">The address of your copy, like <code>yourname/News-Brief</code>. The buttons below use it to open the right GitHub pages for you.</p>
+    <input type="text" id="repo" placeholder="yourname/News-Brief" autocomplete="off">
+  </section>
+
+  <section class="card">
+    <h2>2. AI and API key</h2>
+    <label class="f" for="prov">Which AI writes your brief?</label>
+    <select id="prov">
+      <option value="gemini">Google Gemini (free key, recommended)</option>
+      <option value="anthropic">Claude (paid)</option>
+      <option value="openai">ChatGPT (paid)</option>
+    </select>
+    <div class="step"><b class="n">1</b><span id="keyhelp"></span></div>
+    <div class="step"><b class="n">2</b><span>Open GitHub's secrets page with the button below. For <b>Name</b>, type <code>AI_API_KEY</code>. For <b>Secret</b>, paste your key. Click <b>Add secret</b>. To switch AI later, edit that same secret and paste the new key.</span></div>
+    <div class="row"><a class="btn main gh" data-path="settings/secrets/actions/new" target="_blank" rel="noopener">Add my key on GitHub</a><a class="btn gh" data-path="settings/variables/actions" target="_blank" rel="noopener">Optional: model setting</a></div>
+  </section>
+
+  <section class="card">
+    <h2>3. Watchlist</h2>
+    <label class="f" for="tv">TradingView shared list link (updates automatically)</label>
+    <input type="url" id="tv" placeholder="https://www.tradingview.com/watchlists/…">
+    <p class="hint">In TradingView, open your list's menu and turn on <b>Share list</b>, then paste the link. Leave empty to use the list below.</p>
+    <label class="f" for="wl">Or type your stocks (one per line, or separated by commas)</label>
+    <textarea id="wl" placeholder="TSLA, AAPL, NVDA, BTCUSD"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>4. Sectors you follow</h2>
+    <p class="hint">The AI covers these and scores news in them higher. Turning a sector off also stops its news sources.</p>
+    <div class="secs" id="secs"></div>
+    <div class="add" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto">
+      <input type="text" id="ns-en" placeholder="New sector, e.g. Biotech">
+      <input type="text" id="ns-ar" placeholder="Arabic name (optional)" dir="auto">
+      <button class="btn" id="ns-add" type="button">Add sector</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>5. News sources</h2>
+    <p class="hint">Any website's RSS feed link works. Untick a source to stop using it. "Headlines only" means the site has a paywall.</p>
+    <div class="list" id="feeds"></div>
+    <div class="add">
+      <input type="text" id="nf-name" placeholder="Name, e.g. The Verge">
+      <input type="url" id="nf-url" placeholder="RSS link, e.g. https://www.theverge.com/rss/index.xml">
+      <select id="nf-sec"></select>
+      <button class="btn" id="nf-add" type="button">Add source</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>6. Page and timing</h2>
+    <div class="two">
+      <div><label class="f" for="t-en">Page title (English)</label><input type="text" id="t-en"></div>
+      <div><label class="f" for="t-ar">Page title (Arabic)</label><input type="text" id="t-ar" dir="rtl"></div>
+    </div>
+    <label class="f" for="tz">Show times in</label>
+    <select id="tz"></select>
+    <div class="two">
+      <div><label class="f" for="every">Check for news during US trading hours every (minutes)</label><input type="number" id="every" min="5" max="60" step="5"></div>
+      <div><label class="f" for="cap">Most AI requests per day</label><input type="number" id="cap" min="5" max="500"></div>
+    </div>
+    <p class="hint">Gemini's free tier allows a limited number of requests per day. 60 is a safe ceiling. The AI is only asked when there are new headlines.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. Save</h2>
+    <div class="step"><b class="n">1</b><span>Click <b>Copy settings</b>.</span></div>
+    <div class="step"><b class="n">2</b><span>Click <b>Open config.json on GitHub</b>. Click inside the text, select all (Ctrl+A or Cmd+A), paste, then click <b>Commit changes</b>.</span></div>
+    <div class="step"><b class="n">3</b><span>Your next update uses the new settings. To see them right away, click <b>Run now</b>, then <b>Run workflow</b>.</span></div>
+    <div class="row">
+      <button class="btn main" id="copy" type="button">Copy settings</button>
+      <a class="btn gh" data-path="edit/main/config.json" target="_blank" rel="noopener">Open config.json on GitHub</a>
+      <a class="btn gh" data-path="actions/workflows/brief.yml" target="_blank" rel="noopener">Run now</a>
+      <button class="btn" id="dl" type="button">Download config.json</button>
+    </div>
+    <p class="ok" id="msg" role="status"></p>
+    <details><summary class="hint" style="cursor:pointer">Load settings from a file instead</summary><input type="file" id="file" accept=".json,application/json"></details>
+  </section>
+</div>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+try{const s=localStorage.getItem('skin');if(s)document.documentElement.dataset.skin=s}catch(e){}
+let C={};
+const KEYHELP={gemini:'Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a> → <b>Get API key</b>. It starts with <code>AIza</code> and needs no card.',
+anthropic:'Get a key at <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a> → <b>API Keys</b>. It starts with <code>sk-ant-</code>. Billing required.',
+openai:'Get a key at <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">platform.openai.com</a> → <b>API keys</b>. It starts with <code>sk-</code>. Billing required.'};
+const TZ=['Asia/Riyadh','Asia/Dubai','Asia/Kuwait','Asia/Qatar','Africa/Cairo','Europe/London','Europe/Paris','Europe/Istanbul','America/New_York','America/Chicago','America/Los_Angeles','Asia/Karachi','Asia/Kolkata','Asia/Singapore','Asia/Tokyo','Australia/Sydney','UTC'];
+const el=(tag,props={},kids=[])=>{const e=document.createElement(tag);for(const k in props){if(k==='text')e.textContent=props[k];else if(k in e)e[k]=props[k];else e.setAttribute(k,props[k])}kids.forEach(c=>e.append(c));return e};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'sector';
+function repoLinks(){const r=$('repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'');document.querySelectorAll('a.gh').forEach(a=>{if(/^[\w.-]+\/[\w.-]+$/.test(r)){a.href=`https://github.com/${r}/${a.dataset.path}`;a.removeAttribute('aria-disabled')}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}})}
+function secOptions(sel,val){sel.innerHTML='';(C.sectors||[]).forEach(s=>sel.append(el('option',{value:s.key,text:s.en,selected:s.key===val})))}
+function drawSecs(){const box=$('secs');box.innerHTML='';(C.sectors||[]).forEach((s,i)=>{const cb=el('input',{type:'checkbox',checked:s.on!==false});cb.onchange=()=>{s.on=cb.checked};const x=el('button',{type:'button',className:'x',text:'×',title:'Remove sector'});x.onclick=()=>{C.sectors.splice(i,1);drawSecs();drawFeeds()};
+ const lab=el('label',{className:'sec'},[cb,el('span',{},[document.createTextNode(s.en),el('small',{text:s.ar||''})])]);box.append(el('div',{style:'display:flex;align-items:center;justify-content:space-between'},[lab,x]))});secOptions($('nf-sec'),'')}
+function drawFeeds(){const box=$('feeds');box.innerHTML='';(C.feeds||[]).forEach((f,i)=>{const cb=el('input',{type:'checkbox',checked:f.on!==false,title:'Use this source'});cb.onchange=()=>{f.on=cb.checked};
+ const sel=el('select',{title:'Sector'});secOptions(sel,f.sector);sel.onchange=()=>{f.sector=sel.value};
+ const x=el('button',{type:'button',className:'x',text:'×',title:'Remove source'});x.onclick=()=>{C.feeds.splice(i,1);drawFeeds()};
+ box.append(el('div',{className:'it'},[cb,el('span',{className:'nm',text:f.name},[el('span',{className:'u',text:f.url})]),sel,x]))})}
+function fill(){
+ $('repo').value=C.github_repo||'';repoLinks();
+ $('tv').value=C.watchlist_source_url||'';$('wl').value=(C.watchlist||[]).join(', ');
+ $('t-en').value=(C.title||{}).en||'';$('t-ar').value=(C.title||{}).ar||'';
+ const tz=$('tz');tz.innerHTML='';const list=TZ.includes(C.display_timezone)||!C.display_timezone?TZ:[C.display_timezone,...TZ];list.forEach(z=>tz.append(el('option',{value:z,text:z.replace('_',' '),selected:z===(C.display_timezone||'Asia/Riyadh')})));
+ const s=C.schedule||{};$('every').value=s.check_every_minutes_trading||10;$('cap').value=s.max_ai_calls_per_day||60;
+ $('prov').value=C.ai_provider_hint||'gemini';$('keyhelp').innerHTML=KEYHELP[$('prov').value];
+ drawSecs();drawFeeds();
+}
+function collect(){
+ const out=JSON.parse(JSON.stringify(C));
+ out.github_repo=$('repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'');
+ out.ai_provider_hint=$('prov').value;
+ out.watchlist_source_url=$('tv').value.trim();
+ out.watchlist=$('wl').value.split(/[\s,;]+/).map(x=>x.trim().toUpperCase()).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i);
+ out.title={en:$('t-en').value.trim()||'Daily Brief',ar:$('t-ar').value.trim()||'الملخص اليومي'};
+ out.display_timezone=$('tz').value;
+ out.schedule=Object.assign({roundup_time_new_york:'08:30',trading_hours_new_york:['09:30','16:00'],check_every_minutes_other:60,min_new_headlines:1,alerts_only_between_new_york:['09:30','16:00']},out.schedule||{});
+ out.schedule.check_every_minutes_trading=Math.max(5,Math.min(60,+$('every').value||10));
+ out.schedule.max_ai_calls_per_day=Math.max(5,Math.min(500,+$('cap').value||60));
+ return JSON.stringify(out,null,2)+'\n';
+}
+function say(t){$('msg').textContent=t;setTimeout(()=>{if($('msg').textContent===t)$('msg').textContent=''},6000)}
+$('repo').oninput=repoLinks;
+$('prov').onchange=()=>{$('keyhelp').innerHTML=KEYHELP[$('prov').value]};
+$('ns-add').onclick=()=>{const en=$('ns-en').value.trim();if(!en)return;let k=slug(en);while((C.sectors||[]).some(s=>s.key===k))k+='-2';(C.sectors=C.sectors||[]).push({key:k,en,ar:$('ns-ar').value.trim()||en,on:true});$('ns-en').value=$('ns-ar').value='';drawSecs();drawFeeds()};
+$('nf-add').onclick=()=>{const name=$('nf-name').value.trim(),url=$('nf-url').value.trim();if(!name||!/^https?:\/\//i.test(url)){say('Add a name and a link that starts with https://');return}(C.feeds=C.feeds||[]).push({name,url,sector:$('nf-sec').value,on:true});$('nf-name').value=$('nf-url').value='';drawFeeds();say('Source added. Remember to save.')};
+$('copy').onclick=async()=>{const t=collect();try{await navigator.clipboard.writeText(t);say('Copied. Now open config.json on GitHub and paste.')}catch(e){const ta=el('textarea',{value:t});document.body.append(ta);ta.select();try{document.execCommand('copy');say('Copied.')}catch(x){say('Copy failed: use Download instead.')}ta.remove()}};
+$('dl').onclick=()=>{const a=el('a',{href:URL.createObjectURL(new Blob([collect()],{type:'application/json'})),download:'config.json'});document.body.append(a);a.click();a.remove()};
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{C=JSON.parse(t);fill();say('Loaded.')}).catch(()=>say('That file is not valid settings.'))};
+fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{C=j;fill()}).catch(()=>{C={sectors:[],feeds:[],watchlist:[]};fill();say('Could not load current settings. Use "Load settings from a file" or fill in the form.')});
+})();
+</script>
+</body>
+</html>
