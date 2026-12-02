@@ -6,6 +6,7 @@ Run on its own to rebuild the page without calling any AI:
 
 import json
 import os
+import shutil
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -22,6 +23,11 @@ def render(brief: dict, out_dir: str = None) -> str:
     path = os.path.join(out_dir, "index.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(page)
+    # The Settings page has no data in it; copy it next to the brief.
+    shutil.copyfile(os.path.join(ROOT, "template", "settings.html"), os.path.join(out_dir, "settings.html"))
+    cfg_src = os.path.join(ROOT, "config.json")
+    if os.path.exists(cfg_src):
+        shutil.copyfile(cfg_src, os.path.join(out_dir, "config.json"))
     return path
 
 

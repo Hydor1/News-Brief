@@ -28,6 +28,15 @@
 .sc.b-h{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .sc.b-m{border-color:var(--acc);color:var(--acc)}
 [data-off]{display:none!important}
+h2.hd{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cl{flex:none;width:40px;height:40px;font:700 22px/1 system-ui,sans-serif;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;padding:0}
+.cl:hover{background:var(--tint)}
+section.collapsed .wrap>:not(.hd){display:none!important}
+section.collapsed h2.hd{margin-bottom:0}
+section.collapsed .bar-top{margin-bottom:0}
+.bar-top.hd h2.hd{flex:1}
+.gear{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.gear:hover{background:var(--tint)}
 .theme select{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -107,6 +116,7 @@ th.m{text-align:end}
     <div class="ctrls">
       <div class="lang" role="group" aria-label="Language"><button id="b-en" type="button">English</button><button id="b-ar" type="button" lang="ar">العربية</button></div>
       <div class="lang flt" role="group" id="flt"></div>
+      <a class="gear" href="settings.html" id="set-l">Settings</a>
       <label class="theme"><span class="vh" id="th-l">Theme</span><select id="theme"></select></label>
     </div>
   </div>
@@ -126,34 +136,34 @@ th.m{text-align:end}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="bar-top"><h2 id="lv-h" style="margin:0"></h2><span class="upd" id="lv-u"></span></div>
+  <div class="bar-top hd"><h2 class="hd" style="margin:0"><span id="lv-h"></span><button type="button" class="cl" data-sec="latest" aria-expanded="true">−</button></h2><span class="upd" id="lv-u"></span></div>
   <div class="live" id="live"></div>
   <p class="note" id="lv-n"></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="wl-h"></h2>
+  <h2 class="hd"><span id="wl-h"></span><button type="button" class="cl" data-sec="watchlist" aria-expanded="true">−</button></h2>
   <div class="scroll"><table class="wl"><thead><tr><th id="th-t"></th><th id="th-w"></th></tr></thead><tbody id="wl"></tbody></table></div>
   <p class="note" id="wl-n"></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="st-h"></h2>
+  <h2 class="hd"><span id="st-h"></span><button type="button" class="cl" data-sec="stories" aria-expanded="true">−</button></h2>
   <div class="stories" id="stories"></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="an-h"></h2>
+  <h2 class="hd"><span id="an-h"></span><button type="button" class="cl" data-sec="allnews" aria-expanded="true">−</button></h2>
   <div class="live" id="alln"></div>
   <p class="note" id="an-n"></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="cal-h"></h2><ul class="cal" id="cal"></ul>
+  <h2 class="hd"><span id="cal-h"></span><button type="button" class="cl" data-sec="upcoming" aria-expanded="true">−</button></h2><ul class="cal" id="cal"></ul>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 id="src-h"></h2>
+  <h2 class="hd"><span id="src-h"></span><button type="button" class="cl" data-sec="sources" aria-expanded="true">−</button></h2>
   <div class="scroll"><table class="src-t"><thead><tr><th id="th-s1"></th><th id="th-s2"></th><th id="th-s3"></th></tr></thead><tbody id="srcs"></tbody></table></div>
 </div></section>
 
@@ -176,7 +186,7 @@ alsoH:["Also noted","أخبار أخرى"],
 calH:["Coming up","مواعيد قادمة"],
 srcH:["Sources this brief draws on","المصادر التي يعتمد عليها الملخص"],s1:["Source","المصدر"],s2:["Why trusted","سبب الثقة"],s3:["Access","الوصول"],
 lab:{"single-source":["Single source","مصدر واحد"],"unconfirmed":["Unconfirmed","غير مؤكد"]},
-by:["Written by","كتبه"],empty:["Nothing yet.","لا شيء بعد."],
+by:["Written by","كتبه"],cl:[["Collapse section","طي القسم"],["Expand section","توسيع القسم"]],setL:["Settings","الإعدادات"],empty:["Nothing yet.","لا شيء بعد."],
 thL:["Theme","المظهر"],wlS:["List synced from","القائمة متزامنة من"],
 themes:[["","Main (follows device)","الأساسي (حسب الجهاز)"],["classic","Light · Classic","فاتح · كلاسيكي"],["sand","Light · Sand","فاتح · رملي"],["ice","Light · Ice","فاتح · ثلجي"],["night","Dark · Night","داكن · ليلي"],["graphite","Dark · Graphite","داكن · رصاصي"],["midnight","Dark · Midnight","داكن · كحلي"]]
 };
@@ -228,7 +238,9 @@ function render(lang){
   $('flt').innerHTML=L.flt.map(f=>`<button type="button" data-f="${f[0]}">${f[1+i]}</button>`).join('');
   applyFilter();
   $('cal').innerHTML=(D.upcoming||[]).map(c=>`<li><span class="t">${t(c.when,i)}</span><span>${t(c.what,i)}</span></li>`).join('');
-  $('srcs').innerHTML=(D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');
+  $('set-l').textContent=L.setL[i];
+  paintCollapse(i);
+  $('srcs').innerHTML=(D.sources_table||D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');
   $('foot').innerHTML=`${t(D.footer,i)}${D.made_by?` <br>${L.by[i]}: ${esc(D.made_by)}`:''}`;
   if(D.watchlist_source)$('wl-n').textContent=L.wlN[i]+' '+L.wlS[i]+' '+D.watchlist_source+'.';
   $('th-l').textContent=L.thL[i];
@@ -236,6 +248,11 @@ function render(lang){
   $('theme').innerHTML=L.themes.map(x=>`<option value="${x[0]}"${x[0]===cur?' selected':''}>${x[1+i]}</option>`).join('');
   try{localStorage.setItem('lang',lang)}catch(e){}
 }
+let CL=new Set();try{CL=new Set(JSON.parse(localStorage.getItem('collapsed')||'[]'))}catch(e){}
+function paintCollapse(i){
+  document.querySelectorAll('.cl').forEach(b=>{const k=b.dataset.sec,c=CL.has(k);b.closest('section').classList.toggle('collapsed',c);b.textContent=c?'+':'−';b.setAttribute('aria-expanded',!c);b.setAttribute('aria-label',L.cl[c?1:0][i]);b.title=L.cl[c?1:0][i]});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const k=b.dataset.sec;CL.has(k)?CL.delete(k):CL.add(k);try{localStorage.setItem('collapsed',JSON.stringify([...CL]))}catch(x){}paintCollapse(document.documentElement.lang==='ar'?1:0)});
 function skin(v){if(v)document.documentElement.dataset.skin=v;else delete document.documentElement.dataset.skin;try{localStorage.setItem('skin',v)}catch(e){}}
 try{skin(localStorage.getItem('skin')||'')}catch(e){}
 $('theme').onchange=e=>skin(e.target.value);

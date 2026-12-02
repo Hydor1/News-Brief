@@ -10,8 +10,13 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
 
 ## How it works
 
-1. **GitHub** (free) stores the files and runs the job on a timer. On US trading days it runs once an hour from 8:30 AM to 4:30 PM New York time (4:30 PM to 12:30 AM Riyadh in winter).
-2. At **8:30 AM New York**, one hour before the market opens, the AI writes the full roundup. At every hour after that it updates the page and adds new items to "Latest". On weekends and US market holidays it doesn't run.
+1. **GitHub** (free) stores the files and runs the job on a timer, Monday to Friday.
+2. At **8:30 AM New York** (one hour before the market opens), the AI writes the full roundup. After that:
+   - **During US trading hours (9:30 AM to 4:00 PM New York):** the app checks the news feeds **every 10 minutes**.
+   - **The rest of the day:** it checks **once an hour**.
+   - **The AI is only asked when there are new headlines.** If nothing new came in, the page stays as it is and no free quota is used.
+   - **US market holidays:** it doesn't run.
+   - **Public repository:** GitHub Actions minutes are free and unlimited, so the 10-minute checks cost nothing. A private repository has a monthly limit, and the 10-minute checks would use it up. Set the check to 60 minutes in Settings if you keep it private.
 3. Each run, the app first reads free news feeds and prices (see "Where the news comes from"). It then sends one short request to the AI. The AI picks the most important stories, writes the summaries and the Arabic translation, and follows the rulebook in `prompt/rules.md`. The AI does not search the web, so it can't make up sources: every link on the page comes straight from the feeds.
 4. **Cloudflare Pages** (free) puts the page online at your own link. Cloudflare Access (also free) makes sure only you can open it.
 
@@ -22,7 +27,7 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
 ## What it costs
 
 - GitHub, Cloudflare Pages and Cloudflare Access are free at this size.
-- **Gemini's free tier is enough.** Each run sends one request, so a full day is about 9 requests. That is well inside Google's free daily limit (my reading of the limits; Google can change them). If one Gemini model's free quota runs out, the app automatically tries another free Flash model.
+- **Gemini's free tier is enough.** The AI is only asked when there are new headlines, with a safety ceiling of 60 requests a day (you can change it in Settings). A busy day is typically 30 to 55 requests, within Google's free daily limit as I read it today; Google can change its limits. If one Gemini model's free quota runs out, the app automatically tries another free Flash model.
 - Claude and ChatGPT keys also work, but they are paid. Because the AI no longer searches the web, they cost much less than before: roughly a few dollars a month on a mid-size model (a rough estimate I have not measured).
 
 ---
@@ -42,7 +47,11 @@ Gemini's free key needs no payment card. Claude and ChatGPT ask for one. Copy th
 ## Step 2: Put the files on GitHub
 
 1. Make a free account at **github.com**.
-2. Click **+** (top right) → **New repository**. Name it `news-brief` and choose **Private**. Click **Create repository**.
+2. Click **+** (top right) → **New repository**. Name it `news-brief`.
+   - Choose **Public** (recommended). Public repositories get unlimited free GitHub Actions minutes. Your API key stays secret either way.
+   - Click **Create repository**.
+
+   If someone has shared their copy as a template, it's even easier: open their repository, click **Use this template → Create a new repository**, and skip to step 3.
 3. On the new page, click **uploading an existing file**.
 4. Unzip `news-brief-app.zip` on your computer. Drag **everything inside the folder** onto the GitHub page, including the hidden `.github` folder.
    - On a Mac, press Cmd+Shift+. in Finder to see hidden folders.
@@ -100,11 +109,28 @@ From now on, every hourly run updates the page by itself.
 | **Which AI writes the brief** | Settings → Secrets and variables → Actions → `AI_API_KEY` → **Update**, and paste the new key. If you had set `AI_MODEL`, change or delete it too. |
 | The model | Change the `AI_MODEL` variable. |
 | Watchlist | Best: link your TradingView list (see "Keep your watchlist in sync" below). Otherwise edit the `watchlist` list in `config.json`. |
-| Update hours | `config.json` → `update_hours_new_york`. For example, `[10, 12, 14, 16]` gives 4 updates a day instead of 8. |
+| Watchlist, sectors, news sources, title, time zone, how often it checks | The **Settings** button on your brief page (see "The Settings page" below). |
 | The rules the AI follows | Edit `prompt/rules.md` in plain English. Leave the "Output" part as it is. |
-| Trusted sources table | `config.json` → `trusted_sources`. |
+| Descriptions in the sources table | `config.json` → `trusted_sources`. |
 
 The bottom of the page shows which AI and model wrote it, for example "Written by: anthropic / claude-opus-5-5". That way you can compare the AIs.
+
+## The Settings page
+
+Your brief page has a **Settings** button next to the language and theme buttons. It opens a form where you can:
+- **Watchlist:** paste your TradingView share link, or type your stocks.
+- **Sectors:** tick or untick the sectors you follow, or add a new one (for example "Biotech"). Turning a sector off also turns off its news sources.
+- **News sources:** tick or untick sources, set the sector of each one, or add any website's RSS feed link.
+- **Page:** change the page title, the time zone used for times, how often it checks during trading hours, and the daily AI ceiling.
+- **API key:** get help adding your key. The button opens GitHub's secrets page, where you paste the key. **The key is never typed into the Settings page.** It goes straight into GitHub's locked Secrets, so it stays private even though the page is public.
+
+**To save:** click **Copy settings**, then **Open config.json on GitHub**. Select all the text there, paste, and click **Commit changes**. The next check uses your new settings. To see them right away, click **Run now**.
+
+*Why the extra paste step?* A web page that could write to your GitHub by itself would need your GitHub password or a token stored in the page, and anyone who opened the page could misuse it. The one paste keeps everything safe.
+
+## Collapse sections
+
+Every section heading has a small **−** button. Tap it to fold that section away, and **+** to open it again. Each device remembers which sections you folded.
 
 ## Where the news comes from
 
@@ -180,7 +206,7 @@ Without this, the page updates silently. With it, you get the 3-line roundup sum
 
 ## Good to know
 
-- **GitHub's timer can run 5 to 30 minutes late** when GitHub is busy. The app allows for this.
+- **GitHub's timer can run 5 to 30 minutes late** when GitHub is busy, and on very busy days GitHub may skip a 10-minute check. The app allows for this. The next check catches up.
 - **The holiday list** in `app/generate.py` covers 2026 and 2027. Check it once a year.
 - **If a run fails**, the old page stays up, and GitHub emails you about the failure.
 - **The quality depends on the AI you pick**, but every AI works from the same collected news, so the facts and links are the same whichever one you use.
@@ -189,15 +215,17 @@ Without this, the page updates silently. With it, you get the 3-line roundup sum
 ## What's in the folder
 
 ```
-.github/workflows/brief.yml   the hourly timer
+.github/workflows/brief.yml   the timer (every 10 minutes on weekdays)
 app/collect.py                reads the free news feeds and prices
 app/generate.py               decides roundup or update, calls the AI, saves the result
 app/providers.py              talks to Claude, ChatGPT or Gemini
 app/render.py                 turns the result into the page
 app/watchlist.py              reads your TradingView link or Yahoo watchlist.csv
 template/page.html            the page design (same as your current brief)
+template/settings.html        the Settings page
 prompt/rules.md               the rulebook the AI follows
-config.json                   watchlist, hours and sources
+config.json                   your settings: watchlist, sectors, sources, timing (no keys)
+state/state.json              which headlines were already seen (created automatically)
 site/                         the finished page (updated automatically)
 sample/brief.sample.json      sample data, used for testing without a key
 ```

@@ -24,6 +24,7 @@ Run by hand:
 """
 
 import argparse
+import re
 import datetime as dt
 import json
 import os
@@ -68,8 +69,19 @@ def hm(s):
     return int(h) * 60 + int(m)
 
 
+def in_trading_hours(now_ny, cfg):
+    lo, hi = (hm(x) for x in cfg["schedule"].get("trading_hours_new_york", ["09:30", "16:00"]))
+    return lo <= now_ny.hour * 60 + now_ny.minute <= hi
+
+
 def decide_mode(now_ny, cfg, prev, requested):
-    """Return 'roundup', 'update' or None (nothing to do)."""
+    """Return 'roundup', 'update' or None (nothing to do).
+
+    GitHub starts this every 10 minutes on weekdays. It does the pre-market
+    roundup once a day, checks for new headlines every 10 minutes during US
+    trading hours, and once an hour the rest of the day. An AI request is
+    only sent when there are new headlines (checked later in main()).
+    """
     if requested in ("roundup", "update"):
         return requested
     today = now_ny.date().isoformat()
@@ -82,14 +94,60 @@ def decide_mode(now_ny, cfg, prev, requested):
     # Cron jobs on GitHub can start late, so allow from 30 min before the set time.
     if not roundup_done and minutes >= hm(sched["roundup_time_new_york"]) - 30:
         return "roundup"
-    if roundup_done and now_ny.hour in sched["update_hours_new_york"]:
-        last = prev.get("updated_at")
-        if last and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds() < 40 * 60:
-            print("Updated less than 40 minutes ago; skipping.")
+    trading = in_trading_hours(now_ny, cfg)
+    every = sched.get("check_every_minutes_trading", 10) if trading else sched.get("check_every_minutes_other", 60)
+    if not trading and every >= 60 and now_ny.minute >= 12:
+        print("Outside US trading hours: checking once an hour, at the top of the hour. Nothing to do.")
+        return None
+    last = prev.get("checked_at") or prev.get("updated_at")
+    if last:
+        age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds() / 60
+        if age < every - 3:
+            print(f"Last check {age:.0f} min ago; next check due after {every} min. Nothing to do.")
             return None
-        return "update"
-    print(f"Not a scheduled time ({now_ny:%H:%M} New York); nothing to do.")
-    return None
+    return "update"
+
+
+STATE_PATH = os.path.join(ROOT, "state", "state.json")
+
+
+def sources_table(cfg):
+    """Rows for 'Sources this brief draws on': the feeds you have switched on."""
+    known = cfg.get("trusted_sources", [])
+    sec = {x["key"]: x for x in cfg.get("sectors", [])}
+    on = {k for k, x in sec.items() if x.get("on", True)}
+    rows, done = [], set()
+    for f in cfg.get("feeds", []):
+        if not f.get("on", True) or (on and f.get("sector") not in on):
+            continue
+        base = f["name"].split(" (")[0]
+        for word in (" Top News", " Technology", " Finance", " Tech", " Markets", " Market Pulse"):
+            base = base.replace(word, "")
+        if base in done:
+            continue
+        done.add(base)
+        k = next((t for t in known if t["name"].lower().startswith(base.lower()) or base.lower() in t["name"].lower()), None)
+        s = sec.get(f.get("sector"), {})
+        why = k["why"] if k else {"en": s.get("en", ""), "ar": s.get("ar", "")}
+        if "(headlines)" in f["name"]:
+            access = {"en": "Headlines only (paywall)", "ar": "العناوين فقط (اشتراك مدفوع)"}
+        else:
+            access = {"en": "Free feed", "ar": "مصدر مجاني"}
+        rows.append({"name": base, "why": why, "access": access})
+    rows.append({"name": "Yahoo Finance", "why": {"en": "Prices, and headlines and press releases for each watchlist stock", "ar": "الأسعار، والعناوين والبيانات الصحفية لكل سهم في قائمتك"},
+                 "access": {"en": "Free", "ar": "مجاني"}})
+    if os.environ.get("SEC_CONTACT_EMAIL"):
+        rows.append({"name": "SEC EDGAR", "why": {"en": "Official company filings (8-K)", "ar": "إفصاحات الشركات الرسمية (8-K)"},
+                     "access": {"en": "Free", "ar": "مجاني"}})
+    return rows
+
+
+def sectors_on(cfg):
+    return [x for x in cfg.get("sectors", []) if x.get("on", True)]
+
+
+def item_key(x):
+    return re.sub(r"[^a-z0-9]", "", x["title"].lower())[:70]
 
 
 def fmt_clock(t, ar=False):
@@ -102,6 +160,10 @@ def fmt_clock(t, ar=False):
 def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
     with open(os.path.join(ROOT, "prompt", "rules.md"), encoding="utf-8") as f:
         rules = f.read()
+    secs = sectors_on(cfg)
+    names = [x["en"] for x in secs] or ["Technology"]
+    rules = rules.replace("{{SECTORS}}", ", ".join(names)).replace(
+        "{{SECTOR_LIST}}", ", ".join(x["en"] for x in secs if x.get("key") not in ("markets", "tech")) or "the other followed sectors")
     notes = cfg.get("watchlist_notes", {})
     tz = ZoneInfo(tz_name)
     lines = []
@@ -275,14 +337,32 @@ def main():
     model = (os.environ.get("AI_MODEL") or "").strip() or DEFAULT_MODELS[provider]
     print(f"Mode: {mode} | AI: {provider} / {model}")
 
-    # 1. Collect news and prices from free sources (no AI involved).
+    # 1. Collect news from free sources (no AI involved).
     items, report = collect_news(cfg, now_utc)
-    market = collect_market(cfg)
-    print(f"News items for the AI: {len(items)}")
+    print(f"News items collected: {len(items)}")
     if not items and provider != "mock":
         raise SystemExit("No news could be collected from any source. The old page is kept.")
 
-    # 2. One request: the AI ranks, summarizes and translates.
+    # 2. Only call the AI when there is something new (saves the free quota).
+    state = load_json(STATE_PATH, {}) or {}
+    seen = set(state.get("seen", []))
+    new = [x for x in items if item_key(x) not in seen]
+    today = now_ny.date().isoformat()
+    calls = state.get("ai_calls", {})
+    calls_today = calls.get("count", 0) if calls.get("date") == today else 0
+    cap = cfg["schedule"].get("max_ai_calls_per_day", 60)
+    forced = args.mode in ("roundup", "update")
+    if mode == "update" and not forced and provider != "mock":
+        if len(new) < cfg["schedule"].get("min_new_headlines", 1):
+            print(f"No new headlines since the last update ({len(items)} checked). No AI request needed.")
+            return
+        if calls_today >= cap:
+            print(f"Daily AI limit reached ({calls_today}/{cap}). Skipping until tomorrow; the page stays as it is.")
+            return
+    print(f"New headlines since last update: {len(new)}")
+    market = collect_market(cfg)
+
+    # 3. One request: the AI ranks, summarizes and translates.
     prompt = build_prompt(cfg, items, market, now_ny, now_local, tz_name)
     print(f"Prompt size: about {len(prompt) // 4:,} tokens")
     raw, used_model = ask(provider, prompt, model, api_key)
@@ -322,14 +402,23 @@ def main():
         "trusted_sources": cfg.get("trusted_sources", []),
         "roundup_date": now_ny.date().isoformat() if mode == "roundup" else prev.get("roundup_date"),
         "updated_at": now_utc.isoformat(timespec="seconds"),
+        "checked_at": now_utc.isoformat(timespec="seconds"),
         "mode": mode,
         "watchlist_source": wl_source,
+        "sources_table": sources_table(cfg),
     })
 
     os.makedirs(os.path.dirname(brief_path), exist_ok=True)
     with open(brief_path, "w", encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=1)
     print("wrote", render(brief))
+    keys = [item_key(x) for x in items]
+    state = {"seen": (keys + [k for k in state.get("seen", []) if k not in set(keys)])[:3000],
+             "ai_calls": {"date": today, "count": calls_today + 1}}
+    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+    with open(STATE_PATH, "w", encoding="utf-8") as f:
+        json.dump(state, f)
+    print(f"AI requests today: {calls_today + 1} of {cap} allowed.")
 
     # Phone notifications (optional): roundup summary, and alerts in US trading hours only.
     if mode == "roundup":

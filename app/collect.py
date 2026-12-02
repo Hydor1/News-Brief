@@ -97,7 +97,7 @@ def _feed_job(feed, since, per_feed):
             outlet = x["outlet"] or name
             x["title"] = re.sub(r"\s+-\s+[^-]{2,40}$", "", x["title"])
             x["summary"] = ""
-        out.append({**x, "source": outlet, "topic": feed.get("topic", "")})
+        out.append({**x, "source": outlet, "topic": feed.get("sector", "")})
         if len(out) >= per_feed:
             break
     return out
@@ -132,7 +132,8 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
     since = now_utc - dt.timedelta(hours=hours_back)
     since_tickers = now_utc - dt.timedelta(hours=48)
     per_feed = cfg.get("max_items_per_feed", 20)
-    feeds = cfg.get("feeds", [])
+    on = {x["key"] for x in cfg.get("sectors", []) if x.get("on", True)}
+    feeds = [f for f in cfg.get("feeds", []) if f.get("on", True) and (not on or f.get("sector", "markets") in on)]
     wl = cfg["watchlist"]
     contact = (os.environ.get("SEC_CONTACT_EMAIL") or "").strip()
 
