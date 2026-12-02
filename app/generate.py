@@ -8,7 +8,8 @@ request ranks, summarizes and translates them. The AI never searches the web,
 which keeps it inside Gemini's free tier.
 
 Settings come from:
-  config.json                  watchlist, schedule, news feeds, trusted sources
+  GitHub variable BRIEF_CONFIG your settings, saved by the Save button on the Settings page
+  config.json                  starter settings, used when BRIEF_CONFIG is empty (and to fill gaps)
   prompt/rules.md              the rulebook the AI follows
   GitHub secret  AI_API_KEY    your key; the provider is detected from it
   GitHub variable AI_PROVIDER  optional: anthropic / openai / gemini
@@ -53,7 +54,9 @@ HOLIDAYS = {
 
 AR_DAYS = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
-CITY = {"Asia/Riyadh": ("Riyadh", "الرياض")}
+CITY = {"Asia/Riyadh": ("Riyadh", "الرياض"), "Asia/Dubai": ("Dubai", "دبي"), "Asia/Kuwait": ("Kuwait", "الكويت"),
+        "Asia/Qatar": ("Doha", "الدوحة"), "Africa/Cairo": ("Cairo", "القاهرة"), "Europe/London": ("London", "لندن"),
+        "America/New_York": ("New York", "نيويورك"), "UTC": ("UTC", "UTC")}
 
 
 def load_json(path, default=None):
@@ -62,6 +65,41 @@ def load_json(path, default=None):
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+DEFAULT_SCHEDULE = {
+    "roundup_time_new_york": "08:30", "trading_hours_new_york": ["09:30", "16:00"],
+    "check_every_minutes_trading": 10, "check_every_minutes_other": 60, "min_new_headlines": 1,
+    "max_ai_calls_per_day": 60, "alerts_only_between_new_york": ["09:30", "16:00"],
+}
+
+
+def load_config():
+    """Your saved settings (GitHub variable BRIEF_CONFIG), with config.json filling any gaps.
+
+    BRIEF_CONFIG is written by the Save button on the Settings page. GitHub
+    variables are not copied when someone makes their own copy of a template
+    repository, so your personal settings stay yours, and config.json stays a
+    neutral starting point for everyone else.
+    """
+    base = load_json(os.path.join(ROOT, "config.json"), {}) or {}
+    raw = (os.environ.get("BRIEF_CONFIG") or "").strip()
+    cfg, src = base, "config.json (starter settings)"
+    if raw:
+        try:
+            cfg = json.loads(raw)
+            if not isinstance(cfg, dict):
+                raise ValueError("not an object")
+            src = "your saved settings (BRIEF_CONFIG)"
+        except ValueError as e:
+            print(f"WARNING: the saved settings (BRIEF_CONFIG) are not valid ({e}). Using config.json instead.")
+            cfg = base
+    for k, v in base.items():
+        cfg.setdefault(k, v)
+    cfg["schedule"] = {**DEFAULT_SCHEDULE, **(base.get("schedule") or {}), **(cfg.get("schedule") or {})}
+    cfg.setdefault("watchlist", [])
+    print(f"Settings: {src}")
+    return cfg
 
 
 def hm(s):
@@ -161,21 +199,21 @@ def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
     with open(os.path.join(ROOT, "prompt", "rules.md"), encoding="utf-8") as f:
         rules = f.read()
     secs = sectors_on(cfg)
-    names = [x["en"] for x in secs] or ["Technology"]
+    names = [x["en"] for x in secs] or ["Markets and the economy"]
     rules = rules.replace("{{SECTORS}}", ", ".join(names)).replace(
         "{{SECTOR_LIST}}", ", ".join(x["en"] for x in secs if x.get("key") not in ("markets", "tech")) or "the other followed sectors")
     notes = cfg.get("watchlist_notes", {})
     tz = ZoneInfo(tz_name)
     lines = []
     for x in items:
-        when = x["published"].astimezone(tz).strftime("%H:%M") if x["published"] else "--:--"
+        when = fmt_clock(x["published"].astimezone(tz)) if x["published"] else "--"
         tag = f" [{x['ticker']}]" if x.get("ticker") else ""
         summ = f" | {x['summary']}" if x.get("summary") else ""
         lines.append(f"{x['id']} | {when} | {x['source']}{tag} | {x['title']}{summ}")
     ctx = [
         "## Right now",
-        f"- New York time: {now_ny:%A %d %B %Y, %H:%M}",
-        f"- Times below are {tz_name} time (now {now_local:%H:%M})",
+        f"- New York time: {now_ny:%A %d %B %Y}, {fmt_clock(now_ny)}",
+        f"- Times below are {tz_name} time (now {fmt_clock(now_local)}). Write any time of day in 12-hour form (5:30 PM), never 24-hour.",
         f"- Watchlist, in this order: {', '.join(cfg['watchlist'])}",
     ]
     if notes:
@@ -285,7 +323,7 @@ def normalise(b, cfg, items, market, tz_name):
     # Numbers come from price data, not from the AI.
     if market:
         n["figures"] = build_figures(market)
-        n["movers"] = build_movers(market, cfg["watchlist"])
+        n["movers"] = build_movers(market, cfg["watchlist"], fallback=cfg.get("market_movers_extra", []))
     else:  # no prices this run (or sample data): keep whatever the sample has
         n["figures"] = b.get("figures") or []
         n["movers"] = b.get("movers") or []
@@ -348,13 +386,19 @@ def main():
     ap.add_argument("--mode", default="auto", choices=["auto", "roundup", "update"])
     args = ap.parse_args()
 
-    cfg = load_json(os.path.join(ROOT, "config.json"))
+    cfg = load_config()
     brief_path = os.path.join(ROOT, "site", "brief.json")
     prev = load_json(brief_path, {}) or {}
+    # A fresh copy of someone else's repository starts clean: don't carry over their page or history.
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    fresh_copy = bool(repo and prev.get("repo") and prev["repo"] != repo)
+    if fresh_copy:
+        print(f"This is a new copy ({repo}); starting a fresh page.")
+        prev = {}
 
     now_utc = dt.datetime.now(dt.timezone.utc)
     now_ny = now_utc.astimezone(NY)
-    tz_name = cfg.get("display_timezone", "Asia/Riyadh")
+    tz_name = cfg.get("display_timezone") or "America/New_York"
     now_local = now_utc.astimezone(ZoneInfo(tz_name))
 
     mode = decide_mode(now_ny, cfg, prev, args.mode)
@@ -377,7 +421,7 @@ def main():
         raise SystemExit("No news could be collected from any source. The old page is kept.")
 
     # 2. Only call the AI when there is something new (saves the free quota).
-    state = load_json(STATE_PATH, {}) or {}
+    state = {} if fresh_copy else (load_json(STATE_PATH, {}) or {})
     seen = set(state.get("seen", []))
     new = [x for x in items if item_key(x) not in seen]
     today = now_ny.date().isoformat()
@@ -421,10 +465,10 @@ def main():
     if mode == "update":
         brief["latest"] = merge_latest(brief["latest"], prev.get("latest"))
     model = used_model
-    stamp = now_local.strftime("%H:%M")
+    stamp = fmt_clock(now_local)
     brief["movers_note"] = {
-        "en": f"Prices at {stamp} {tz_name.split('/')[-1]} time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
-        "ar": f"الأسعار عند {stamp} بتوقيت {CITY.get(tz_name, ('', tz_name))[1]}، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم.",
+        "en": f"Prices at {stamp} {tz_name.split('/')[-1].replace('_', ' ')} time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
+        "ar": f"الأسعار عند {fmt_clock(now_local, True)} بتوقيت {CITY.get(tz_name, ('', tz_name))[1]}، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم.",
     }
     brief["feeds_report"] = report
     if not ai_ok:
@@ -453,6 +497,9 @@ def main():
         "mode": mode,
         "watchlist_source": wl_source,
         "sources_table": sources_table(cfg),
+        "setup_needed": cfg.get("setup_done") is False,
+        "repo": repo or prev.get("repo", ""),
+        "movers_from_watchlist": bool(cfg["watchlist"]),
     })
 
     os.makedirs(os.path.dirname(brief_path), exist_ok=True)
@@ -479,7 +526,9 @@ def main():
         for x in brief["latest"]:
             if x["alert"] and (x["time"], x["text"]["en"]) not in old:
                 link = x.get("link") or next((s["url"] for s in x["sources"] if s["url"]), "")
-                telegram(f"Alert {x['time']}: {x['text']['en']}\n{link}")
+                hh, mm = (int(v) for v in x["time"].split(":")) if re.fullmatch(r"\d{1,2}:\d{2}", x["time"] or "") else (None, None)
+                when = fmt_clock(dt.time(hh, mm)) if hh is not None else x["time"]
+                telegram(f"Alert {when}: {x['text']['en']}\n{link}")
 
 
 if __name__ == "__main__":

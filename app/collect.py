@@ -1,9 +1,9 @@
 """Collect today's news and market numbers from free public sources.
 
 No AI and no paid service here. Everything comes from:
-  - RSS headline feeds (CNBC, MarketWatch, WSJ, FT, Bloomberg, Nikkei Asia,
-    CoinDesk, TechCrunch, SpaceNews and others), listed in config.json
-  - Google News searches limited to Reuters and AP, which have no RSS feeds
+  - the news sources in your settings. Each can be an RSS feed or any normal
+    website address: for a website, the app follows the feed link the site
+    advertises, and if it has none, reads that site's headlines from Google News
   - Yahoo Finance headlines for each watchlist stock (this includes company
     press releases from Business Wire, GlobeNewswire and PR Newswire)
   - SEC EDGAR 8-K filings for watchlist companies (only if SEC_CONTACT_EMAIL is set)
@@ -86,15 +86,71 @@ def parse_feed(raw):
     return out
 
 
+_LINK_TAG = re.compile(r"<link\b[^>]*>", re.I)
+
+
+def _discover_feed(page_url, raw):
+    """Find the RSS/Atom link a normal web page advertises in its <head>."""
+    text = raw[:400000].decode("utf-8", "replace")
+    for tag in _LINK_TAG.findall(text):
+        t = tag.lower()
+        if "alternate" in t and ("rss+xml" in t or "atom+xml" in t):
+            m = re.search(r"href\s*=\s*[\"']([^\"']+)", tag, re.I)
+            if m:
+                return urllib.parse.urljoin(page_url, html.unescape(m.group(1)))
+    return None
+
+
+def _google_site_url(page_url):
+    host = (urllib.parse.urlparse(page_url).hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if not host:
+        raise ValueError("not a web address")
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": f"site:{host} when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+
+
+def _read_any_source(url):
+    """Accept an RSS/Atom link or any normal website address.
+
+    1. Read it as a feed.  2. If it's a web page, follow the feed link it
+    advertises.  3. Otherwise get that site's headlines from Google News.
+    Returns (items, how, via_google).
+    """
+    raw, err = None, None
+    try:
+        raw = _get(url)
+        items = parse_feed(raw)
+        if items:
+            return items, "", False
+    except Exception as e:
+        err = e
+    if raw is not None:
+        alt = _discover_feed(url, raw)
+        if alt and alt != url:
+            try:
+                items = parse_feed(_get(alt))
+                if items:
+                    return items, " via the site's RSS link", False
+            except Exception:
+                pass
+    if "news.google.com" in url:
+        raise err or ValueError("no headlines")
+    items = parse_feed(_get(_google_site_url(url)))
+    why = "site blocked the reader" if raw is None else "no RSS feed found"
+    return items, f" via Google News ({why})", True
+
+
 def _feed_job(feed, since, per_feed):
     name, url = feed["name"], feed["url"]
-    items = parse_feed(_get(url))
+    items, how, via_google = _read_any_source(url)
     out = []
     for x in items:
         if x["published"] and x["published"] < since:
             continue
         outlet = name
-        if feed.get("google_news"):
+        if feed.get("google_news") or via_google:
             # Google News titles end with " - Reuters"; keep the real outlet name.
             outlet = x["outlet"] or name
             x["title"] = re.sub(r"\s+-\s+[^-]{2,40}$", "", x["title"])
@@ -102,7 +158,7 @@ def _feed_job(feed, since, per_feed):
         out.append({**x, "source": outlet, "topic": feed.get("sector", "")})
         if len(out) >= per_feed:
             break
-    return out
+    return out, how
 
 
 def _chunks(lst, n):
@@ -170,6 +226,7 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
     contact = (os.environ.get("SEC_CONTACT_EMAIL") or "").strip()
 
     jobs = {}
+    feed_names = {f["name"] for f in feeds}
     with ThreadPoolExecutor(max_workers=12) as ex:
         for f in feeds:
             jobs[ex.submit(_feed_job, f, since, per_feed)] = f["name"]
@@ -178,15 +235,15 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
                 if t not in NOT_A_COMPANY:
                     jobs[ex.submit(_sec_job, t, since_tickers, contact)] = f"SEC {t}"
         results, ok, failed = [], [], []
-        tn, tok, tfail = _ticker_news(wl, since_tickers)
+        tn, tok, tfail = _ticker_news(wl, since_tickers) if wl else ([], [], [])
         results.extend(tn)
         ok.extend(tok)
         failed.extend(tfail)
         for fut, name in jobs.items():
             try:
-                got = fut.result()
+                got, how = fut.result() if name in feed_names else (fut.result(), "")
                 results.extend(got)
-                ok.append(f"{name} ({len(got)})")
+                ok.append(f"{name} ({len(got)}){how}")
             except Exception as e:
                 failed.append(f"{name}: {type(e).__name__} {str(e)[:80]}")
 
@@ -205,10 +262,10 @@ def collect_news(cfg, now_utc, hours_back=30, log=print):
 
     # Keep the list small enough for a free AI tier. Watchlist and filings first, then the rest.
     cap = cfg.get("max_items_for_ai", 160)
-    wl_re = re.compile(r"\b(" + "|".join(re.escape(t) for t in wl) + r")\b")
+    wl_re = re.compile(r"\b(" + "|".join(re.escape(t) for t in wl) + r")\b") if wl else None
 
     def priority(x):
-        p = 0 if x.get("ticker") or wl_re.search(x["title"]) else 1
+        p = 0 if x.get("ticker") or (wl_re and wl_re.search(x["title"])) else 1
         return (p, -(x["published"] or now_utc).timestamp())
 
     items = sorted(items, key=priority)[:cap]
@@ -271,8 +328,9 @@ def collect_market(cfg, log=print):
     """Prices, one request at a time (Yahoo blocks bursts). Backups: Stooq, then CoinGecko for Bitcoin."""
     extra = {"^IXIC": "Nasdaq", "^GSPC": "S&P 500", "SMH": "SMH", "QQQ": "QQQ", "^TNX": "US10Y", "GC=F": "Gold"}
     syms = {YAHOO_SYMBOL.get(t, t): t for t in cfg["watchlist"]}
-    for s in cfg.get("market_movers_extra", []):
-        syms.setdefault(s, s)
+    if not cfg["watchlist"]:  # no watchlist yet: price some big companies for the movers chart
+        for s in cfg.get("market_movers_extra", []):
+            syms.setdefault(s, s)
     for s, n in extra.items():
         syms.setdefault(s, n)
     data, src = {}, {}
@@ -345,8 +403,9 @@ def build_figures(m):
     return figs[:4]
 
 
-def build_movers(m, watchlist, n=10):
-    names = set(watchlist)
+def build_movers(m, watchlist, n=10, fallback=()):
+    """Biggest moves among your watchlist (or, with no watchlist, among the big caps in config)."""
+    names = set(watchlist) or set(fallback)
     rows = [(k, v["pct"]) for k, v in m.items() if k in names]
     rows = sorted(rows, key=lambda r: -abs(r[1]))[:n]
     return [{"ticker": k, "pct": round(p, 1)} for k, p in sorted(rows, key=lambda r: -r[1])]

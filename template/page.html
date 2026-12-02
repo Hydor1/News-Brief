@@ -100,7 +100,7 @@ th.m{text-align:end}
 .cal li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
 .cal .t{font-weight:600;white-space:nowrap;min-width:6.5em}
 .live{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink)}
-.li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .li .tm{font-weight:600;font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
 .li.hot .tm{color:var(--acc)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);padding:1px 8px;margin-inline-end:8px}
@@ -121,6 +121,7 @@ th.m{text-align:end}
       <label class="theme"><span class="vh" id="th-l">Theme</span><select id="theme"></select></label>
     </div>
   </div>
+  <p class="notice" id="setup" hidden></p>
   <p class="notice" id="notice" hidden></p>
   <div class="top">
     <div>
@@ -189,6 +190,10 @@ calH:["Coming up","مواعيد قادمة"],
 srcH:["Sources this brief draws on","المصادر التي يعتمد عليها الملخص"],s1:["Source","المصدر"],s2:["Why trusted","سبب الثقة"],s3:["Access","الوصول"],
 lab:{"single-source":["Single source","مصدر واحد"],"unconfirmed":["Unconfirmed","غير مؤكد"]},
 by:["Written by","كتبه"],cl:[["Collapse section","طي القسم"],["Expand section","توسيع القسم"]],setL:["Settings","الإعدادات"],empty:["Nothing yet.","لا شيء بعد."],
+setup:["This page is using the starter settings. <a href=\"settings.html\">Open Settings</a> to pick your stocks, sectors and news sources.","هذه الصفحة تستخدم الإعدادات الأولية. <a href=\"settings.html\">افتح الإعدادات</a> لاختيار أسهمك وقطاعاتك ومصادر أخبارك."],
+noWl:["No stocks yet. Add yours in <a href=\"settings.html\">Settings</a>.","لا توجد أسهم بعد. أضف أسهمك من <a href=\"settings.html\">الإعدادات</a>."],
+chBig:["Big companies' moves today","تحركات الشركات الكبرى اليوم"],
+ampm:[["AM","PM"],["ص","م"]],
 thL:["Theme","المظهر"],wlS:["List synced from","القائمة متزامنة من"],
 themes:[["","Main (follows device)","الأساسي (حسب الجهاز)"],["classic","Light · Classic","فاتح · كلاسيكي"],["sand","Light · Sand","فاتح · رملي"],["ice","Light · Ice","فاتح · ثلجي"],["night","Dark · Night","داكن · ليلي"],["graphite","Dark · Graphite","داكن · رصاصي"],["midnight","Dark · Midnight","داكن · كحلي"]]
 };
@@ -208,6 +213,8 @@ function applyFilter(){
   try{localStorage.setItem('flt',JSON.stringify([...F]))}catch(e){}
 }
 const num=v=>{const n=Number(v);return isFinite(n)?n:0};
+// Times are stored as 24-hour "HH:MM" (so they sort); shown as 12-hour AM/PM.
+function clk(s,i){const m=/^(\d{1,2}):(\d{2})$/.exec(String(s||''));if(!m)return esc(s||'');const h=+m[1];return `${h%12||12}:${m[2]} ${L.ampm[i][h<12?0:1]}`}
 function movers(){
   const m=(D.movers||[]).map(x=>[x.ticker,num(x.pct)]);
   if(!m.length){$('movers').innerHTML='';return}
@@ -233,14 +240,17 @@ function render(lang){
   $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
   $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
   const lv=(D.latest||[]).slice().sort((a,b)=>String(b.time).localeCompare(String(a.time)));
-  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"${db(x)}><span class="tm">${esc(x.time)}</span><span>${sc(x,i)}${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"${db(x)}><span class="tm">${clk(x.time,i)}</span><span>${sc(x,i)}${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
   const an=D.all_news||[];
-  $('alln').innerHTML=an.length?an.map(x=>`<div class="li"${db(x)}><span class="tm">${esc(x.time)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('alln').innerHTML=an.length?an.map(x=>`<div class="li"${db(x)}><span class="tm">${clk(x.time,i)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
   $('flt').setAttribute('aria-label',L.fltL[i]);
   $('flt').innerHTML=L.flt.map(f=>`<button type="button" data-f="${f[0]}">${f[1+i]}</button>`).join('');
   applyFilter();
   $('cal').innerHTML=(D.upcoming||[]).map(c=>`<li><span class="t">${t(c.when,i)}</span><span>${t(c.what,i)}</span></li>`).join('');
   $('set-l').textContent=L.setL[i];
+  $('setup').hidden=!D.setup_needed;if(D.setup_needed)$('setup').innerHTML=L.setup[i];
+  if(D.movers_from_watchlist===false)$('ch-t').textContent=L.chBig[i];
+  if(!(D.watchlist||[]).length)$('wl').innerHTML=`<tr><td class="w" colspan="2">${L.noWl[i]}</td></tr>`;
   if(D.notice){$('notice').hidden=false;$('notice').textContent=i?(D.notice.ar||D.notice.en):D.notice.en}else $('notice').hidden=true;
   paintCollapse(i);
   $('srcs').innerHTML=(D.sources_table||D.trusted_sources||[]).map(r=>`<tr><td><b>${esc(r.name)}</b></td><td>${t(r.why,i)}</td><td>${t(r.access,i)}</td></tr>`).join('');

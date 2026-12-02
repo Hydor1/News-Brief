@@ -10,8 +10,11 @@ A daily market news brief in English and Arabic, written by the AI of your choic
 2. **Get a free AI key** at [aistudio.google.com/apikey](https://aistudio.google.com/apikey). It starts with `AIza`. Claude (`sk-ant-…`) and ChatGPT (`sk-…`) keys work too, but they are paid.
 3. **Save the key in your copy:** **Settings → Secrets and variables → Actions → New repository secret**. For Name, type `AI_API_KEY`. For Secret, paste the key.
 4. **Turn on the timer:** open the **Actions** tab and enable workflows. Then click **News brief → Run workflow**.
-5. **Put the page online:** connect your copy to Cloudflare Pages or Workers (free) and set the output folder to `site`. See `SETUP-GUIDE.md`, step 6.
-6. **Make it yours:** open your page and click **Settings**. There you can pick your watchlist (or paste a TradingView share link), your sectors and your news sources. Copy the result into `config.json`.
+5. **Put the page online:** connect your copy to a free Cloudflare Worker with the deploy command `npx wrangler deploy`. See `SETUP-GUIDE.md`, step 6.
+6. **Lock it and turn on the Save button:** add a password and a GitHub token in Cloudflare. See `SETUP-GUIDE.md`, step 7.
+7. **Make it yours:** sign in, open **Settings**, pick your watchlist (or paste a TradingView share link), your sectors and any news websites you like, and press **Save**. Your page updates a few minutes later.
+
+Your copy starts with neutral starter settings. Nothing from the original owner's watchlist or choices comes with it.
 
 Full plain-language instructions are in **SETUP-GUIDE.md**.
 

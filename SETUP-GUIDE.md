@@ -18,7 +18,7 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
    - **US market holidays:** it doesn't run.
    - **Public repository:** GitHub Actions minutes are free and unlimited, so the 10-minute checks cost nothing. A private repository has a monthly limit, and the 10-minute checks would use it up. Set the check to 60 minutes in Settings if you keep it private.
 3. Each run, the app first reads free news feeds and prices (see "Where the news comes from"). It then sends one short request to the AI. The AI picks the most important stories, writes the summaries and the Arabic translation, and follows the rulebook in `prompt/rules.md`. The AI does not search the web, so it can't make up sources: every link on the page comes straight from the feeds.
-4. **Cloudflare Pages** (free) puts the page online at your own link. Cloudflare Access (also free) makes sure only you can open it.
+4. **A free Cloudflare Worker** puts the page online at your own link, with a password so only you see your brief.
 
 **Your API key never appears on the page.** It is stored in GitHub's locked "Secrets" area. Only the timed job can read it, and even you can't view it again after saving it.
 
@@ -26,7 +26,7 @@ You don't need to know how to code. Setup takes about 30 minutes, and you only d
 
 ## What it costs
 
-- GitHub, Cloudflare Pages and Cloudflare Access are free at this size.
+- GitHub and Cloudflare Workers are free at this size.
 - **Gemini's free tier is enough.** The AI is only asked when there are new headlines, with a safety ceiling of 60 requests a day (you can change it in Settings). A busy day is typically 30 to 55 requests, within Google's free daily limit as I read it today; Google can change its limits. If one Gemini model's free quota runs out, the app automatically tries another free Flash model.
 - Claude and ChatGPT keys also work, but they are paid. Because the AI no longer searches the web, they cost much less than before: roughly a few dollars a month on a mid-size model (a rough estimate I have not measured).
 
@@ -87,18 +87,50 @@ If the app ever guesses the wrong AI from your key, add a variable named `AI_PRO
 3. Wait 3 to 10 minutes. A green tick means it worked. A red cross means something failed: click it to read the error. The most common cause is a key without credit.
 4. Once it succeeds, the `site` folder holds your new page (`index.html`).
 
-## Step 6: Put the page online, privately
+## Step 6: Put the page online (Cloudflare, free)
 
 1. Make a free account at **dash.cloudflare.com**.
-2. Go to **Workers & Pages** → **Create** → **Pages** → **Connect to Git**. Sign in to GitHub and choose your `news-brief` repository.
-3. Use these build settings:
-   - Framework preset: **None**
+2. Go to **Workers & Pages** → **Create** → **Workers** → **Import a repository** (it may say **Connect to Git**). Sign in to GitHub and choose your repository.
+3. When it asks for the commands:
    - Build command: *(leave empty)*
-   - Build output directory: `site`
-4. Click **Save and Deploy**. You'll get a link like `news-brief-xxx.pages.dev`.
-5. Make it private. In Cloudflare, go to **Zero Trust** → **Access** → **Applications** → **Add an application** → **Self-hosted**. Enter your `pages.dev` address, and add a policy that allows only your email address. Now when you open the link, Cloudflare emails you a one-time code first.
+   - Deploy command: `npx wrangler deploy`
+4. Click **Deploy**. You get a link like `news-brief.yourname.workers.dev`. Every time the brief updates, Cloudflare publishes the new page by itself.
 
-From now on, every hourly run updates the page by itself.
+## Step 7: Password and Save button
+
+This step does two things. Only you (after typing a password) see your brief and Settings. Visitors see a short page that shows them how to make their own copy. And the **Save** button on the Settings page starts working, so changes apply by themselves in a few minutes.
+
+### 7a. Make a GitHub token (lets the Save button store your settings)
+1. On github.com, click your profile photo (top right) → **Settings**.
+2. At the bottom of the left menu, click **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+3. Fill in:
+   - **Token name:** `news-brief-save`
+   - **Expiration:** the longest offered (for example 1 year). Put a reminder in your calendar to make a new one before then.
+   - **Repository access:** **Only select repositories** → pick your brief repository.
+4. Under **Permissions** → **Repository permissions**, set:
+   - **Actions:** Read and write
+   - **Variables:** Read and write
+   - **Contents:** Read-only
+   - (Metadata turns on by itself as Read-only. Leave everything else as "No access".)
+5. Click **Generate token**, then copy it. It starts with `github_pat_`. GitHub shows it only once, so paste it somewhere safe for the next step.
+
+### 7b. Add three secrets in Cloudflare
+1. In Cloudflare, open **Workers & Pages** → your worker → **Settings** → **Variables and Secrets** → **Add**.
+2. Add these three, each with **Type: Secret**:
+
+| Variable name | Value |
+|---|---|
+| `ADMIN_PASSWORD` | a password you choose (long is better) |
+| `GITHUB_TOKEN` | the token from 7a |
+| `GITHUB_REPO` | your repository, like `yourname/News-Brief` |
+
+3. Click **Deploy** (or **Save**) after adding them.
+
+### 7c. Sign in
+1. Open your page. You now see the welcome page that visitors see.
+2. Click **Owner sign-in** and type your password. Your browser remembers you for 60 days on that device. To sign out, open Settings → **Sign out**.
+
+If you skip step 7, the page stays public and the Settings page shows copy-and-paste steps instead of the Save button.
 
 ---
 
@@ -108,10 +140,9 @@ From now on, every hourly run updates the page by itself.
 |---|---|
 | **Which AI writes the brief** | Settings → Secrets and variables → Actions → `AI_API_KEY` → **Update**, and paste the new key. If you had set `AI_MODEL`, change or delete it too. |
 | The model | Change the `AI_MODEL` variable. |
-| Watchlist | Best: link your TradingView list (see "Keep your watchlist in sync" below). Otherwise edit the `watchlist` list in `config.json`. |
-| Watchlist, sectors, news sources, title, time zone, how often it checks | The **Settings** button on your brief page (see "The Settings page" below). |
+| Watchlist, sectors, news sources, title, time zone, how often it checks | The **Settings** button on your brief page, then **Save** (see "The Settings page" below). |
 | The rules the AI follows | Edit `prompt/rules.md` in plain English. Leave the "Output" part as it is. |
-| Descriptions in the sources table | `config.json` → `trusted_sources`. |
+| Descriptions in the sources table | `trusted_sources` in your settings (download them from the Settings page, edit, load and Save). |
 
 The bottom of the page shows which AI and model wrote it, for example "Written by: anthropic / claude-opus-5-5". That way you can compare the AIs.
 
@@ -120,13 +151,15 @@ The bottom of the page shows which AI and model wrote it, for example "Written b
 Your brief page has a **Settings** button next to the language and theme buttons. It opens a form where you can:
 - **Watchlist:** paste your TradingView share link, or type your stocks.
 - **Sectors:** tick or untick the sectors you follow, or add a new one (for example "Biotech"). Turning a sector off also turns off its news sources.
-- **News sources:** tick or untick sources, set the sector of each one, or add any website's RSS feed link.
+- **News sources:** tick or untick sources, or add any news website. Paste its RSS link, or simply its address (like `theverge.com`): the app finds the site's feed itself, and if there is none, reads that site's headlines through Google News. For the category, pick one from the list or type a new one, and a new sector is made for it.
 - **Page:** change the page title, the time zone used for times, how often it checks during trading hours, and the daily AI ceiling.
 - **API key:** get help adding your key. The button opens GitHub's secrets page, where you paste the key. **The key is never typed into the Settings page.** It goes straight into GitHub's locked Secrets, so it stays private even though the page is public.
 
-**To save:** click **Copy settings**, then **Open config.json on GitHub**. Select all the text there, paste, and click **Commit changes**. The next check uses your new settings. To see them right away, click **Run now**.
+**To save:** press **Save** at the bottom. Your page updates with the new settings about 3 to 5 minutes later. (This needs step 7. Without it, the page shows copy-and-paste steps instead.)
 
-*Why the extra paste step?* A web page that could write to your GitHub by itself would need your GitHub password or a token stored in the page, and anyone who opened the page could misuse it. The one paste keeps everything safe.
+*Where are my settings kept?* In your GitHub repository as a variable called `BRIEF_CONFIG` (Settings → Secrets and variables → Actions → Variables). Variables aren't shown on the public code page and aren't copied when someone makes their own copy, so your watchlist and choices stay yours. `config.json` holds only neutral starter settings for new copies.
+
+All times on the page are shown in 12-hour form (for example 4:30 PM).
 
 ## Collapse sections
 
@@ -224,8 +257,11 @@ app/render.py                 turns the result into the page
 app/watchlist.py              reads your TradingView link or Yahoo watchlist.csv
 template/page.html            the page design (same as your current brief)
 template/settings.html        the Settings page
+template/welcome.html         the page visitors see when the brief is password-locked
+worker/index.js               the password lock and the Save button (runs on Cloudflare)
+wrangler.jsonc                Cloudflare settings for the worker
 prompt/rules.md               the rulebook the AI follows
-config.json                   your settings: watchlist, sectors, sources, timing (no keys)
+config.json                   neutral starter settings for new copies (your own are saved by the Save button)
 state/state.json              which headlines were already seen (created automatically)
 site/                         the finished page (updated automatically)
 sample/brief.sample.json      sample data, used for testing without a key

@@ -1,15 +1,17 @@
 """Get the watchlist from wherever you keep it.
 
 Checked in this order at the start of every run:
-  1. TradingView: a shared watchlist link, set as the GitHub variable
-     WATCHLIST_URL, or as "watchlist_source_url" in config.json.
+  1. TradingView: a shared watchlist link typed on the Settings page
+     ("watchlist_source_url").
      Change the list in TradingView and the next run picks it up.
-  2. Yahoo Finance: a CSV file you exported from Yahoo, saved in the
+  2. The stocks typed on the Settings page ("watchlist").
+  3. Yahoo Finance: a CSV file you exported from Yahoo, saved in the
      repository as watchlist.csv. Upload a fresh export to change it.
-  3. The "watchlist" list in config.json.
+  (Older setups: the GitHub variable WATCHLIST_URL is used when the
+  settings have neither a link nor typed stocks.)
 
 If the link or file can't be read, the app uses the last list that worked
-(saved in site/watchlist.json), then config.json. A broken link never
+(saved in site/watchlist.json), then the typed stocks. A broken link never
 leaves the page empty.
 """
 
@@ -77,21 +79,26 @@ def parse_yahoo_csv(text: str):
 
 def get_watchlist(cfg: dict):
     """Return (list_of_tickers, where_it_came_from)."""
-    url = (os.environ.get("WATCHLIST_URL") or cfg.get("watchlist_source_url") or "").strip()
+    typed = list(cfg.get("watchlist") or [])
+    url = (cfg.get("watchlist_source_url") or "").strip()
+    if not url and not typed:
+        url = (os.environ.get("WATCHLIST_URL") or "").strip()
     csv_path = os.path.join(ROOT, "watchlist.csv")
     try:
         if url:
             syms, src = fetch_tradingview(url), "TradingView"
+        elif typed:
+            return typed, "settings"
         elif os.path.exists(csv_path):
             with open(csv_path, encoding="utf-8") as f:
                 syms, src = parse_yahoo_csv(f.read()), "Yahoo Finance export"
         else:
-            return list(cfg["watchlist"]), "config.json"
+            return [], "settings"
         if len(syms) > 100:
             syms = syms[:100]
         os.makedirs(os.path.dirname(LAST_GOOD), exist_ok=True)
         with open(LAST_GOOD, "w", encoding="utf-8") as f:
-            json.dump({"source": src, "watchlist": syms}, f, indent=1)
+            json.dump({"source": src, "watchlist": syms, "repo": os.environ.get("GITHUB_REPOSITORY", "")}, f, indent=1)
         print(f"Watchlist from {src}: {', '.join(syms)}")
         return syms, src
     except Exception as e:
@@ -99,6 +106,9 @@ def get_watchlist(cfg: dict):
         try:
             with open(LAST_GOOD, encoding="utf-8") as f:
                 saved = json.load(f)
+            here = os.environ.get("GITHUB_REPOSITORY", "")
+            if here and saved.get("repo") and saved["repo"] != here:
+                raise ValueError("saved list belongs to another copy")
             return saved["watchlist"], saved["source"] + " (last good copy)"
         except Exception:
-            return list(cfg["watchlist"]), "config.json"
+            return list(cfg.get("watchlist") or []), "settings"

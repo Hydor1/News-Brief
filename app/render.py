@@ -23,11 +23,21 @@ def render(brief: dict, out_dir: str = None) -> str:
     path = os.path.join(out_dir, "index.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(page)
-    # The Settings page has no data in it; copy it next to the brief.
-    shutil.copyfile(os.path.join(ROOT, "template", "settings.html"), os.path.join(out_dir, "settings.html"))
-    cfg_src = os.path.join(ROOT, "config.json")
-    if os.path.exists(cfg_src):
-        shutil.copyfile(cfg_src, os.path.join(out_dir, "config.json"))
+    # The Settings and welcome pages have no data in them; copy them next to the brief.
+    for name in ("settings.html", "welcome.html"):
+        src = os.path.join(ROOT, "template", name)
+        if os.path.exists(src):
+            shutil.copyfile(src, os.path.join(out_dir, name))
+    # The starter config.json is published so the Settings page works even
+    # without the Cloudflare sign-in. Your own saved settings (BRIEF_CONFIG)
+    # are never written into the site: the Settings page reads them through
+    # the signed-in Worker instead.
+    cfg_src, cfg_out = os.path.join(ROOT, "config.json"), os.path.join(out_dir, "config.json")
+    if os.environ.get("BRIEF_CONFIG", "").strip():
+        if os.path.exists(cfg_out):
+            os.remove(cfg_out)
+    elif os.path.exists(cfg_src):
+        shutil.copyfile(cfg_src, cfg_out)
     return path
 
 

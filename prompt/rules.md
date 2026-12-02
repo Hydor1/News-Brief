@@ -52,6 +52,7 @@ Reply with ONE JSON object only, in exactly this shape:
 Rules for the fields:
 - "latest": the 8 to 15 most important items of the day, by id. Set "alert": true only for news important enough to message the investor about (big watchlist moves, major deals, major policy changes).
 - "watchlist": one entry for EVERY watchlist ticker, in the order given. If no item mentions it, write "No company news found today." and give its price move if available.
+- Times of day: always 12-hour form with AM/PM (for example 4:30 PM, in Arabic ٤:٣٠ م or 4:30 م), never 24-hour.
 - "upcoming": only events that the items mention (earnings dates, Fed meetings, launches). Use an empty list if there are none.
 - "all_news": one entry for EVERY item in the news list, using its id, with its score and a short Arabic translation of its headline. Do not skip any item.
 - "sources": ids only, from the list. Never invent an id.

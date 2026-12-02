@@ -1,0 +1,15 @@
+// Cloudflare settings for the page. Your Cloudflare deploy command should be
+// just:  npx wrangler deploy
+// Secrets (ADMIN_PASSWORD, GITHUB_TOKEN, GITHUB_REPO) are added in the
+// Cloudflare dashboard, never in this file.
+{
+  "name": "news-brief",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "keep_vars": true
+}
