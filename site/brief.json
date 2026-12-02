@@ -1,28 +1,2271 @@
 {
  "headline": {
-  "en": "Tech Stocks Wobble as Huang Testifies on Diverted Chips and Congress Clears Energy Bill",
-  "ar": "أسهم التكنولوجيا تتذبذب مع إدلاء هوانغ بشهادته بشأن تهريب الرقائق والكونغرس يقر مشروع قانون الطاقة"
+  "en": "Nvidia Scrutiny Spurs AI Stock Wobble as Congress Passes Energy Permitting Bill",
+  "ar": "تدقيق نيفيديا يثير تذبذب أسهم الذكاء الاصطناعي مع إقرار الكونغرس لقانون تصاريح الطاقة"
  },
  "lede": {
-  "en": "AI and semiconductor stocks wavered as Nvidia CEO Jensen Huang admitted to lawmakers that AI chips were diverted to China, while Congress passed landmark energy permitting reforms to support infrastructure. Cryptocurrencies slid near 52-week lows amid record monthly ETF outflows. The primary risk remains escalating regulatory and geopolitical scrutiny over advanced AI hardware and power constraints.",
-  "ar": "تذبذبت أسهم الذكاء الاصطناعي وأشباه الموصلات إثر اعتراف الرئيس التنفيذي لشركة Nvidia جينسن هوانغ أمام المشرعين بتحويل مسار رقائق الذكاء الاصطناعي إلى الصين، في حين أقر الكونغرس إصلاحات تاريخية لتصاريح الطاقة لدعم البنية التحتية. وتراجعت العملات المشفرة قرب أدنى مستوياتها في 52 أسبوعاً وسط تدفقات خارجة قياسية من الصناديق المتداولة في نوفمبر. ويظل الخطر الأكبر متمثلاً في تصاعد التدقيق التنظيمي والجيوسياسي على عتاد الذكاء الاصطناعي المتقدم وقيود إمدادات الطاقة."
+  "en": "Tech and AI stocks faced renewed volatility following Nvidia CEO Jensen Huang's testimony before US lawmakers regarding chip export controls. Meanwhile, US Congress passed a major energy permitting reform bill aimed at boosting tech and energy infrastructure. Investors remain focused on semiconductor supply chains and regulatory risks.",
+  "ar": "واجهت أسهم التكنولوجيا والذكاء الاصطناعي تقلبات جديدة في أعقاب شهادة الرئيس التنفيذي لشركة نيفيديا جينسن هوانغ أمام المشرعين الأمريكيين بشأن قيود تصدير الرقائق. في غضون ذلك، أقر الكونغرس الأمريكي قانوناً رئيسياً لإصلاح تصاريح الطاقة يهدف إلى تعزيز البنية التحتية للتكنولوجيا والطاقة. ويظل المستثمرون مركزين على سلاسل توريد أشباه الموصلات والمخاطر التنظيمية."
  },
  "summary": {
-  "en": "Nvidia faces intense political and legal scrutiny as CEO Jensen Huang admits AI chips were diverted to China.\nUS Congress cleared major energy permitting reforms, easing infrastructure hurdles for AI data centers.\nCrypto total capitalization fell to 52-week lows after record November spot ETF outflows.",
-  "ar": "تواجه Nvidia تدقيقاً سياسياً وقضائياً حاداً إثر اعتراف جينسن هوانغ بتحويل مسار رقائق الذكاء الاصطناعي إلى الصين.\nأقر الكونغرس الأمريكي إصلاحات شاملة لتصاريح الطاقة لتخفيف عقبات البنية التحتية أمام مراكز بيانات الذكاء الاصطناعي.\nتراجعت القيمة السوقية الإجمالية للعملات المشفرة إلى أدنى مستوى في 52 أسبوعاً بعد تدفقات خارجية قياسية من الصناديق في نوفمبر."
+  "en": "Nvidia CEO testimony and chip smuggling probes sparked tech market volatility.\nUS Congress passed major energy permitting reforms to support AI data infrastructure.\nAmazon and SpaceX unveiled massive new proprietary hardware and satellite chip plans.",
+  "ar": "أثارت شهادة رئيس نيفيديا وتحقيقات تهريب الرقائق تقلبات في أسواق التكنولوجيا.\nأقر الكونغرس الأمريكي إصلاحات كبيرة لتصاريح الطاقة لدعم البنية التحتية للذكاء الاصطناعي.\nكشفت أمازون وسبيس إكس عن خطط ضخمة جديدة للعتاد ونشر الرقائق الفضائية."
  },
  "footer": {
-  "en": "This brief drew mainly on reporting from Bloomberg, Reuters, CNBC, Financial Times, TechCrunch, and The Block. 'Why it matters' lines are analysis; nothing here is investment advice.",
-  "ar": "اعتمد هذا الموجز بشكل رئيسي على تقارير من Bloomberg وReuters وCNBC وFinancial Times وTechCrunch وThe Block. فقرات 'سبب الأهمية' تمثل تحليلاً؛ ولا يُعد أي شيء هنا مشورة استثمارية."
+  "en": "This brief drew mainly on reporting from Bloomberg, Reuters, Financial Times, CNBC, and TechCrunch. 'Why it matters' lines are analysis; nothing here is investment advice.",
+  "ar": "اعتمد هذا الموجز بشكل رئيسي على تغطيات بلومبرغ، ورويترز، وفاينانشال تايمز، وسي إن بي سي، وتيك كرنش. تحليلات 'سبب الأهمية' هي آراء تحليلية؛ ولا يعتد بأي شيء هنا كنصيحة استثمارية."
  },
+ "all_news": [
+  {
+   "score": 10,
+   "time": "06:57",
+   "text": {
+    "en": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
+    "ar": "هوانغ يعترف تحت القسم بتحويل رقائق الذكاء الاصطناعي للصين"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "08:14",
+   "text": {
+    "en": "Jensen Huang admits Nvidia chips were smuggled into China",
+    "ar": "جينسن هوانغ يعترف بتهريب رقائق نيفيديا إلى الصين"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "04:58",
+   "text": {
+    "en": "DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling Probes",
+    "ar": "وزارة العدل ترسل مذكرات استدعاء لنيفيديا بشأن تهريب الرقائق"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "02:20",
+   "text": {
+    "en": "Major energy permitting reform bill clears Congress",
+    "ar": "الكونغرس يقر قانون إصلاح تصاريح الطاقة الكبير"
+   },
+   "sources": [
+    {
+     "name": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "02:15",
+   "text": {
+    "en": "US approves sweeping overhaul of energy infrastructure development",
+    "ar": "أمريكا تقر تعديلاً شاملاً لتطوير البنية التحتية للطاقة"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "02:04",
+   "text": {
+    "en": "House passes BAAJA permitting bill sought by energy, tech sectors",
+    "ar": "مجلس النواب يقر مشروع قانون تصاريح الطاقة لقطاعي التكنولوجيا والطاقة"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "01:03",
+   "text": {
+    "en": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+    "ar": "هوانغ يؤكد للمشرعين أن نيفيديا لم تكن تعلم بتهريب الرقائق"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 9,
+   "time": "",
+   "text": {
+    "en": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
+    "ar": "رئيس نيفيديا ينهي شهادته أمام المشرعين الأمريكيين بعد استجواب استمر 12 ساعة"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "20:45",
+   "text": {
+    "en": "Amazon releases open-weight AI model as potential China crackdown looms",
+    "ar": "أمازون تطلق نموذج ذكاء اصطناعي مفتوح وسط مخاوف قيود الصين"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "20:45",
+   "text": {
+    "en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "ar": "أمازون تطلق أول نموذج مفتوح الوزن Ergo لحماية بيانات الشركات"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "10:51",
+   "text": {
+    "en": "Stocks Falter Following Huang Testimony",
+    "ar": "الأسهم تتراجع بعد شهادة هوانغ والتشكيك في تعافي القطاع"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/stocks-falter-following-huang-testimony-video"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "07:20",
+   "text": {
+    "en": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "ar": "رئيس لجنة المصارف يتجه لإجبار لوتنيك على الشهادة بشأن نيفيديا"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "07:12",
+   "text": {
+    "en": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "ar": "هوانغ يقول إنه لم يعتقد أن أليس هوانغ جاسوسة صينية"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "06:32",
+   "text": {
+    "en": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "ar": "نواب أمريكيون يتهمون هوانغ بـ 'العمى التعمدي' بشأن الرقائق"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "03:44",
+   "text": {
+    "en": "Nvidia Pitches Its Economic Might While Huang Faces Congress",
+    "ar": "مسؤولو نيفيديا يستعرضون ثقلهم الاقتصادي واشنطن وسط التحقيقات"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "03:40",
+   "text": {
+    "en": "Huang says he did not give sensitive information to suspected Chinese spy",
+    "ar": "هوانغ ينفي تقديم معلومات حساسة لجاسوسة صينية مفترضة"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "02:37",
+   "text": {
+    "en": "Nvidia Chip Probe Puts Export-Control Oversight in Focus",
+    "ar": "تحقيق رقائق نيفيديا يضع رقابة التصدير تحت المجهر"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-chip-probe-puts-export-control-oversight-in-focus-video"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "00:31",
+   "text": {
+    "en": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "ar": "سبيس إكس تخطط لإطلاق رقائق بقيمة 19 مليار دولار سنوياً في الفضاء"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "00:01",
+   "text": {
+    "en": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+    "ar": "أمازون تكشف عن نموذج ذكاء اصطناعي مفتوح ورقاقة جديدة"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "20:46",
+   "text": {
+    "en": "Jensen Huang is back. But for how long?",
+    "ar": "جينسن هوانغ يعود للمشهد لكنه يواجه كونغرس غاضب"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/ffbc7a2b-c91e-4c79-b33c-f5593ea294f9?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "08:00",
+   "text": {
+    "en": "Warren Buffett dies at 96",
+    "ar": "وفاة وارن بافيت عن عمر 96 عاماً يمثل نهاية حقبة بيركشاير"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "07:19",
+   "text": {
+    "en": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+    "ar": "تينسنت وأليبابا وبايدانس تحول ميزانياتها للرقائق المحلية الصينية"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "04:10",
+   "text": {
+    "en": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "ar": "وفاة وارن بافيت حكيم الاستثمار الملياردير عن 96 عاماً"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "04:07",
+   "text": {
+    "en": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+    "ar": "رحيل وارن بافيت أشهر مستثمر في العالم عن 96 عاماً"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "03:42",
+   "text": {
+    "en": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+    "ar": "انقطاع أوتلوك قد يكلف مايكروسوفت 500 مليون دولار إيرادات مفقودة"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "03:05",
+   "text": {
+    "en": "Warren Buffett, America’s legendary investor, dies at 96",
+    "ar": "وفاة وارن بافيت مستثمر أمريكا الأسطوري عن 96 عاماً"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "02:53",
+   "text": {
+    "en": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+    "ar": "ارتفاع سهم سيريبراس 17% بعد شراكة استدلال مع نيفيديا"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "02:45",
+   "text": {
+    "en": "The unfolding Jensen Huang scandal: a timeline",
+    "ar": "تسلسل زمني لأحداث فضيحة جينسن هوانغ مع نيفيديا"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "02:19",
+   "text": {
+    "en": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+    "ar": "مارفيل ترفع توقعات الإيرادات وتتراجع بسبب مخاوف الصفقة"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExVaGRFQXc3dFNhUHd1MlY0NDFHdm1ldzQtQ2dZdlZyQnhRUU5jcVloX1MxakR0OHZRY19BdTFoeVFuLXBVREtIMGVGRm83VlhLZmJ5cHpZaWtlWm5obUF1WHBMSG81Y1pSa29ZYTlSVTNIUE5TUkNmWmdoMGo4dzNPLTNoTWt4MzN4aXk4T1lSOXAxUDVHdy1QVDNMd0k?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "01:05",
+   "text": {
+    "en": "Stocks Decline After Huang Testimony, Oil Climbs: Markets Wrap",
+    "ar": "تراجع الأسهم العالمية بعد شهادة هوانغ وصعود النفط"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "01:02",
+   "text": {
+    "en": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+    "ar": "أسهم نيفيديا والذكاء الاصطناعي تستعيد بعض خسائرها"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "00:17",
+   "text": {
+    "en": "Marvell Gives Sales Forecast That Disappoints Investors",
+    "ar": "مارفيل تقدم توقعات مبيعات تخيب آمال المستثمرين"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "",
+   "text": {
+    "en": "Warren Buffett, investing legend, dies at 96",
+    "ar": "وفاة أسسطورة الاستثمار وارن بافيت عن عمر يناهز 96 عاماً"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "23:16",
+   "text": {
+    "en": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "ar": "سبيس إكس تسعى لتزويد مركز بيانات بالخلايا لتفادي لوائح التلوث"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "22:16",
+   "text": {
+    "en": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+    "ar": "توقعات بأن يصل حرق السيولة في أوبن إيه آي إلى 45 مليار دولار"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "21:37",
+   "text": {
+    "en": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+    "ar": "سبيس إكس وكور ويف تلجآن لصفقات هيكلية لتمويل الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "10:00",
+   "text": {
+    "en": "Asian stocks pick up as AI demand resumes",
+    "ar": "الأسهم الآسيوية ترتفع مع استئناف الطلب على الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "09:36",
+   "text": {
+    "en": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
+    "ar": "جولد فيلدز تزيد العرض النقدي لشراء نورثرن ستار الاسترالية"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "09:18",
+   "text": {
+    "en": "China restricts exports of humanoid robots — and underlying tech",
+    "ar": "الصين تفرض قيوداً على تصدير الروبوتات البشرية وتقنياتها"
+   },
+   "sources": [
+    {
+     "name": "CNBC Finance",
+     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "08:11",
+   "text": {
+    "en": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+    "ar": "صناديق البيتكوين تسجل تدفقات خارجية قياسية في نوفمبر"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "08:03",
+   "text": {
+    "en": "AI debt selloff exposes growing divide in financing its growth",
+    "ar": "مبيعات ديون الذكاء الاصطناعي تكشف انقساماً في تمويل نموه"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "07:49",
+   "text": {
+    "en": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "ar": "تذبذب البيتكوين حول 60 ألف دولار وسط تدقيق نيفيديا"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "04:09",
+   "text": {
+    "en": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports",
+    "ar": "أوبن إيه آي تدرس استخدام مركز بيانات طاقة لإطلاق رقائقها"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "03:39",
+   "text": {
+    "en": "What's Next for AI Regulation After Jensen Huang Hearing",
+    "ar": "مستقبل تنظيم الذكاء الاصطناعي بعد جلسة استماع جينسن هوانغ"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/what-s-next-for-ai-regulation-after-jensen-huang-hearing-video"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "02:31",
+   "text": {
+    "en": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
+    "ar": "المخاطر السياسية لنيفيديا تهدد صعود أسهم الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-close-12-1-2026-video"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "01:13",
+   "text": {
+    "en": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+    "ar": "نماذج أوبن إيه آي تحقق خطوة كبيرة في القدرات السيبرانية"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "00:58",
+   "text": {
+    "en": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+    "ar": "ارتفاع أسهم شركات السحابة الجدد بفضل أخبار البنية التحتية"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "time": "",
+   "text": {
+    "en": "SpaceX challenger Rocket Lab expands beyond launches into satellites",
+    "ar": "روكيت لاب تتوسع من الإطلاق إلى صناعة الأقمار الصناعية"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "23:32",
+   "text": {
+    "en": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+    "ar": "لجنة الشيوخ تحيل مرشحي هيئة الأوراق المالية للتصويت العام"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "22:38",
+   "text": {
+    "en": "AI data startup Eon raises $250M at $7B valuation",
+    "ar": "شركة إيون لبيانات الذكاء الاصطناعي تجمع 250 مليون دولار"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "22:38",
+   "text": {
+    "en": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+    "ar": "شركات التشفير تتفاعل مع أبحاث أنثروبيك حول التشفير الكمومي"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "22:11",
+   "text": {
+    "en": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+    "ar": "جهاز ميتا الذكي القابل للارتداء سيباع بسعر 299 دولاراً"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "22:00",
+   "text": {
+    "en": "Gold price rebound faces a test of investor faith",
+    "ar": "تعافي أسعار الذهب يواجه اختبار ثقة المستثمرين"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "21:59",
+   "text": {
+    "en": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "ar": "وكلاء أوبن إيه آي وأنثروبيك أقل غشاً من المنافسين في الاختبارات"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "21:50",
+   "text": {
+    "en": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+    "ar": "بينانس تسلم إشعارات قضائية عبر السلسلة لعنوانين مرتبطة بالسرقة"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "20:09",
+   "text": {
+    "en": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+    "ar": "كوانتايزد تكنولوجيز تجمع 5.5 مليون دولار لشبكات الحوسبة الكمومية"
+   },
+   "sources": [
+    {
+     "name": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "10:17",
+   "text": {
+    "en": "Stock Bulls Look Wary of Betting 2026 Gains on Year-End Rally",
+    "ar": "المستثمرون حذرون بشأن مراهنات مكاسب نهاية العام"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/bulls-look-wary-of-betting-gains-on-year-end-rally-taking-stock"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "10:05",
+   "text": {
+    "en": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+    "ar": "مكتب المراقب المالي يفحص عملة USD1 لشركة ورلد ليبرتي"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "10:03",
+   "text": {
+    "en": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+    "ar": "بينانس ترسل إشعارات قانونية لمخترقين كوريين شماليين عبر معاملات بيتكوين"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "09:53",
+   "text": {
+    "en": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
+    "ar": "عقود إس آند بي 500 تتراجع قليلاً بعد بداية إيجابية لشهر ديسمبر"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "09:07",
+   "text": {
+    "en": "Google faces lawsuit from parents over AI in schools",
+    "ar": "جوجل تواجه دعوى قضائية من أولياء أمور بسبب أدوات الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVKNjRRSGdPTzI1bVJqUjM0Q1lsZDEtOTFfVE5FT3dxZmc0ajByaXRYajZWOVhuMjMxclR0SmxHOWNZNmtpV0x4U1Z4TExkcnFnNFp6M3FOakRMV015bDlpaFBMU1ZzS190UVZXMjJkVXRtN3A2RWd4QjhESkRvU29GM3d5OE1fMFA1bzdVcENVV2ZmaFE?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "08:16",
+   "text": {
+    "en": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+    "ar": "صناديق التحوط تتخلى عن مراكز البيع الآجل للبيتكوين"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "07:39",
+   "text": {
+    "en": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+    "ar": "ريبل توقف إطلاق خدمة الإقراض مؤقتاً لمراجعات رياضية"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "05:19",
+   "text": {
+    "en": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+    "ar": "باولو أردوينو يتحدث عن محفظة استثمارات تيثر والذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "02:20",
+   "text": {
+    "en": "Alondra Nelson on Jensen Huang Testimony, AI Regulation",
+    "ar": "خبيرة تتحدث عن شهادة هوانغ وتنظيم الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "02:14",
+   "text": {
+    "en": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+    "ar": "معارضة لمسعى ماسك للحصول على نطاق تردد ستارلينك"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "02:00",
+   "text": {
+    "en": "Tariffs and taxes push battery prices up, but maybe not for long",
+    "ar": "ارتفاع أسعار بطاريات الليثيوم 5% هذا العام بسبب الضرائب"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "01:29",
+   "text": {
+    "en": "Parents sue Google to bar Gemini AI tools from classrooms",
+    "ar": "أولياء أمور يقاضون جوجل لمنع أدوات جيميناي في المدارس"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "01:21",
+   "text": {
+    "en": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+    "ar": "لجنة الشيوخ تقر مرشحي ترامب لهيئة الأوراق المالية والبورصات"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "01:06",
+   "text": {
+    "en": "BlackRock turns bullish on US stocks following tech sell-off",
+    "ar": "بلاك روك تتفاءل مجدداً بالأسهم الأمريكية بعد تراجع التكنولوجيا"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "00:49",
+   "text": {
+    "en": "AI stocks rebound, yields rise",
+    "ar": "انتعاش أسهم الذكاء الاصطناعي وارتفاع عوائد السندات"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "00:39",
+   "text": {
+    "en": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+    "ar": "أمازون تتعاون مع ليلى ساينسز لاكتشاف مواد جديدة بالذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "00:33",
+   "text": {
+    "en": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+    "ar": "انخفاض أوكتا 8% رغم تجاوز الأرباح بسبب التوجيهات الضعيفة"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "23:40",
+   "text": {
+    "en": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
+    "ar": "إينرجي فيولز تحقق إنجازاً في مغناطيسات العناصر الترابية النادرة"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "23:11",
+   "text": {
+    "en": "Meta’s Muse Charm is officially on sale",
+    "ar": "طرح جهاز ميتا ميوز تشارم الذكي القابل للارتداء للبيع رسمياً"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "22:20",
+   "text": {
+    "en": "Banyan puts $2.3 billion value on Yukon gold project",
+    "ar": "بنيان تقيم مشروع الذهب في يوكون بـ 2.3 مليار دولار"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/banyan-puts-2-3-billion-value-on-yukon-gold-project/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "21:04",
+   "text": {
+    "en": "The ‘intelligence explosion’ must be contained",
+    "ar": "دعوات لاحتواء 'الانفجار الذكائي' وخطر التحسين الذاتي"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "20:51",
+   "text": {
+    "en": "US Department of Energy boosts LNG exports from Texas",
+    "ar": "وزارة الطاقة الأمريكية ترفع صادرات الغاز المسيل من تكساس"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/us-department-of-energy-boosts-lng-exports-from-texas/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "20:18",
+   "text": {
+    "en": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+    "ar": "رقابة بريطانيا تحث البنوك على الاستعداد لمخاطر تشفير الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "20:15",
+   "text": {
+    "en": "Meta’s next social app, IRL, is designed to get people offline",
+    "ar": "ميتا تخطط لإطلاق تطبيق IRL لمساعدة المستخدمين على التواصل المباشر"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "19:54",
+   "text": {
+    "en": "52 Week Lows; Last Bidder Standing",
+    "ar": "القيمة السوقية للمشفرات تهبط لادنى مستوى في 52 أسبوعاً"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "19:50",
+   "text": {
+    "en": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+    "ar": "ارتفاع WLFI بعد إنهاء ورلد ليبرتي لروابطها مع مجمع دولوميت"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "19:45",
+   "text": {
+    "en": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+    "ar": "ورلد ليبرتي تسدد ديون دولوميت وسهم WLFI يقفز 33%"
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:40",
+   "text": {
+    "en": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
+    "ar": "سوفت بنك تصدر صفقات أسهم بقيمة 1.5 مليار دولار في الهند"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:37",
+   "text": {
+    "en": "Europe’s Gas Buffers Are Plunging at Fastest Pace in a Decade",
+    "ar": "مخزونات الغاز الأوروبية تنخفض بأسرع معدل في دهور"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:26",
+   "text": {
+    "en": "What Set Warren Buffett Apart as an Investor?",
+    "ar": "ما الذي ميز وارن بافيت كمستثمر عن غيره؟"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/what-set-warren-buffett-apart-as-an-investor-video"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:24",
+   "text": {
+    "en": "How Warren Buffett Influenced Chinese Investing",
+    "ar": "كيف أثر وارن بافيت على الاستثمار في الصين؟"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:01",
+   "text": {
+    "en": "Canada Taking Greater Focus on Malign Cyber Activity After Attack",
+    "ar": "كندا تزيد تركيزها على الأنشطة السيبرانية الخبيثة بعد هجوم"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/canada-taking-greater-focus-on-malign-cyber-activity-video"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "10:00",
+   "text": {
+    "en": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+    "ar": "بلانيت إيه الأوروبية تتوسع بعيداً عن تكنولوجيا المناخ بصندوق جديد"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "09:55",
+   "text": {
+    "en": "FTSE 100 Poised to Rise as AI Trade Wobbles",
+    "ar": "مؤشر فاينانشال تايمز 100 يتهيأ للارتفاع وسط تذبذب التداول"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/live-blog/2026-12-02/ftse-100-live-pound-gilts-ai-trade-what-s-moving-uk-markets-right-now-markets-today-mx5rtye0"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "09:30",
+   "text": {
+    "en": "Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bond Market",
+    "ar": "صناديق التحوط تظهر كمتعاملين ظل في سوق السندات الحكومية"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-funds-emerge-as-shadow-dealers-in-government-bond-market"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "09:16",
+   "text": {
+    "en": "Japanese Investors Mourn Buffett, See Stock Bets Enduring",
+    "ar": "المستثمرون اليابانيون ينعون بافيت ويتوقعون استمرار إرثه"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/japanese-investors-mourn-buffett-see-stock-bets-enduring"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "09:00",
+   "text": {
+    "en": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+    "ar": "أليجانت إير تثبت إنترنت أمازون ليو على طائراتها"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "07:21",
+   "text": {
+    "en": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "ar": "رهان بافيت على اليابان يحقق أرباحاً استثنائية بقيمة 20 مليار دولار"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "05:29",
+   "text": {
+    "en": "Remembering the life and legacy of billionaire investor Warren Buffett",
+    "ar": "تذكر حياة وإرث المستثمر الملياردير وارن بافيت"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/video/2026/12/01/remembering-the-life-and-legacy-of-billionaire-investor-warren-buffett.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "04:08",
+   "text": {
+    "en": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+    "ar": "جيم كرامر يحيي إرث وارن بافيت في تعليم استثمار الأسهم"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "04:00",
+   "text": {
+    "en": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+    "ar": "التنفيذيون يشترون الأسهم عند الهبوط في إشارة إيجابية للأسواق"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "03:08",
+   "text": {
+    "en": "Pentagon says China recently tested a space weapon",
+    "ar": "البنتاغون يعلن تجربة الصين لسلاح فضائي مؤخراً"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGUxQURiSTIzZlZzTEZIZk9YQS1HbThQakFBNjRGUUhsSktPbVZYaWdRaHZjTmJqNDVyWDhaVk9rQ0R3LWVqZml5V28xQ2hVQzctWEFkU0pycmZNbFRUeXdZQmtwOGZvOXVzZkdrR2dPeWU4bm9Kc2h0YW1tT2dfclFCbDZEN1dyZFpZSGRIdUREU0JkZExDRU1ZQzZhV2M?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "02:33",
+   "text": {
+    "en": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
+    "ar": "محلل يتوقع مطالبة المستثمرين بإثبات عوائد الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "02:25",
+   "text": {
+    "en": "You can now use Claude by talking to your Apple Watch",
+    "ar": "تطبيق جديد يسمح باستخدام كلود عبر ساعة أبل بالصوت"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "02:23",
+   "text": {
+    "en": "Ex-Anthropic Staffer Criticizes Company for Accelerating AI Race",
+    "ar": "موظف سابق في أنثروبيك ينتقد الشركة لتسريع سباق الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "01:08",
+   "text": {
+    "en": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+    "ar": "تراجعات عملات ترامب تظهر المخاطر المستمرة في سوق المشفرات"
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "00:21",
+   "text": {
+    "en": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "ar": "كاركتر إيه آي المفلسة تتجه لبيع بيانات المستخدمين بـ 10 ملايين دولار"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "",
+   "text": {
+    "en": "Warren Buffett's US-built investing culture leaves Japan legacy",
+    "ar": "ثقافة الاستثمار لوارن بافيت تترك إرثاً كبيراً في اليابان"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-s-us-built-investing-culture-leaves-japan-legacy"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "",
+   "text": {
+    "en": "El Nino highlights India's lagging battery storage as hydropower takes hit",
+    "ar": "ظاهرة إل نينيو تسلط الضوء على تراجع تخزين البطاريات في الهند"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/energy/el-nino-highlights-india-s-lagging-battery-storage-as-hydropower-takes-hit"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "23:50",
+   "text": {
+    "en": "There’s a lot of open-source robotics data all of a sudden",
+    "ar": "ارتفاع كبير في البيانات المفتوحة لروبوتات الحوسبة"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "22:05",
+   "text": {
+    "en": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
+    "ar": "ريجينيرون تملك محركات نمو وسيولة بقيمة 17 مليار دولار"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "21:41",
+   "text": {
+    "en": "US borrowing costs rise to highest level in two weeks",
+    "ar": "تكاليف الاقتراض الأمريكية ترتفع لأعلى مستوى في أسبوعين"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "10:38",
+   "text": {
+    "en": "Sterling Under Pressure Against Strong US Dollar",
+    "ar": "الجنيه الإسترليني تحت الضغط أمام الدولار الأمريكي القوي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "10:13",
+   "text": {
+    "en": "Kalshi to stop taking sports bets from New Yorkers under 21",
+    "ar": "كالشي تتوقف عن قبول رهانات الرياضة لمن هم دون 21 عاماً نيويورك"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "09:43",
+   "text": {
+    "en": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "ar": "الديمقراطيون في مجلس الشيوخ يتحركون للحد من أموال حرب إيران"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "09:30",
+   "text": {
+    "en": "How tight are US financial conditions, actually?",
+    "ar": "ما مدى شدة الظروف المالية الأمريكية في الوقت الحالي؟"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "09:15",
+   "text": {
+    "en": "Mideast Looks to Oil Storage Near Consumers, Energy Aspects Says",
+    "ar": "الشركات النفطية في الشرق الأوسط تبحث التخزين قرب المستهلكين"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/mideast-looks-to-oil-storage-near-consumers-energy-aspects-says"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "09:08",
+   "text": {
+    "en": "Palm Oil Rises as Chinese and Indian Buying Boost Sentiment",
+    "ar": "ارتفاع زيت النخيل بفضل المشتريات الهندية والصينية"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/palm-oil-rises-as-chinese-and-indian-buying-boost-sentiment"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "08:00",
+   "text": {
+    "en": "The equity bears have it wrong — a collapse is not on the cards",
+    "ar": "المحللون يستبعدون انهيار أسواق الأسهم ويرونها جاذبة"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "08:00",
+   "text": {
+    "en": "How to stop the scam surge",
+    "ar": "طرق إيقاف تصاعد الاحتيال عبر التعاون بين البنوك والتواصل"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "08:00",
+   "text": {
+    "en": "God’s whispers, delivered by unicycle",
+    "ar": "الذكاء الاصطناعي يحل مسائل رياضية لم يستطع البشر حلها"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "06:03",
+   "text": {
+    "en": "Paytm Founder Sharma Hails Buffett as Teacher of Capitalism",
+    "ar": "مؤسس بايتيم ينعي بافيت كمعلم رئيسي للرأسمالية"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/paytm-founder-sharma-hails-buffett-as-teacher-of-capitalism"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "03:30",
+   "text": {
+    "en": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+    "ar": "ارتفاع عوائد السندات والنفط قد يكون مؤشراً إيجابياً للاقتصاد"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "03:25",
+   "text": {
+    "en": "Pizzas Arrive at Huang’s Marathon Interview With US Lawmakers",
+    "ar": "وصول وجبات البيتزا خلال استجواب هوانغ المطول بالكونغرس"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "02:00",
+   "text": {
+    "en": "Goldman adds bank bet to its key global stock picks, as analysts see 272% upside for an alt-energy name",
+    "ar": "جولدمان ساكس يضيف بنكاً إيطالياً لقائمة الأسهم المختارة"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/goldman-sachs-key-stock-picks-december.html"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "01:43",
+   "text": {
+    "en": "Cortizo to build $42 million aluminum plant in Georgia",
+    "ar": "كورتيزو تبني مصنع ألومنيوم بقيمة 42 مليون دولار في جورجيا"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/cortizo-to-build-42-million-aluminum-plant-in-georgia/"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "00:59",
+   "text": {
+    "en": "Investors see geopolitics moving markets in 2027",
+    "ar": "المستثمرون يتوقعون تحريك الجيوسياسة للأسواق في 2027"
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGVCZGVZX0JJTmg0Z2Nac2dwUnl4R2FMVjI1RnJkenNGRlhBN21iM2ZicU42REhleUJlbzh3UVVldnBOQWdFcXR6bUtUSWxuTC10R2VPNWdQcTZMdERqa3RQZkNWbkNBRG13NG5QWHV2aV9Bbllad1gtMHFINzNvN0JZRVZUaE1XNGxYWDRmU3Y3QU5FQndnZFJCX2lGV2hXVW9r?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "00:10",
+   "text": {
+    "en": "California accuses Berkshire truck stop unit of inflating petrol prices",
+    "ar": "كاليفورنيا تتهم وحدة بيركشاير برفع أسعار البنزين صورياً"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "00:00",
+   "text": {
+    "en": "Cash crunch keeps Northern Graphite’s Quebec mine idle",
+    "ar": "نقص السيولة يبقي مناجم نورثرن جرافيت في كيبيك متوقفة"
+   },
+   "sources": [
+    {
+     "name": "Mining.com",
+     "url": "https://www.mining.com/cash-crunch-keeps-northern-graphites-quebec-mine-idle/"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "",
+   "text": {
+    "en": "Singapore Airlines backs struggling Air India with fresh funding",
+    "ar": "الخطوط الجوية سنغافورة تدعم طيران الهند بحزمة تمويل جديدة"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/transportation/singapore-airlines-backs-struggling-air-india-with-fresh-funding"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "",
+   "text": {
+    "en": "Japan is 'positively changing' for drugmakers, industry chief says",
+    "ar": "اليابان تتغير بشكل إيجابي لشركات الأدوية حسب رئيس القطاع"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "",
+   "text": {
+    "en": "Vietnam asserts greater role in internet cables with new projects",
+    "ar": "فيتنام تعزز دورها في كابلات الإنترنت بمشاريع جديدة"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/telecommunication/vietnam-asserts-greater-role-in-internet-cables-with-new-projects"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "",
+   "text": {
+    "en": "Australia GDP expands 0.3% in third quarter as wage growth slows",
+    "ar": "نمو الناتج المحلي الأسترالي بنسبة 0.3% في الربع الثالث"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/economy/australia-gdp-expands-0.3-in-third-quarter-as-wage-growth-slows"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "",
+   "text": {
+    "en": "Japan's NTT East doubles Indonesia fiber-optic customers in a year",
+    "ar": "إن تي تي إيست اليابانية تضاعف عملاء الألياف الضوئية في إندونيسيا"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-east-doubles-indonesia-fiber-optic-customers-in-a-year"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "20:15",
+   "text": {
+    "en": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "ar": "قاضٍ أمريكي يوبخ محامياً اعتمد على الذكاء الاصطناعي في المحكمة"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "19:35",
+   "text": {
+    "en": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
+    "ar": "مشروع كاريبي للمشفرات يحصل على سلطات قضائية وإعفاءات ضريبية"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "09:01",
+   "text": {
+    "en": "Modi Wins Key Vote on Parliament Expansion",
+    "ar": "مودي يفوز بتصويت رئيسي لتوسيع البرلمان الهندي"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/india-s-modi-wins-key-vote-on-parliament-expansion-video"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "08:01",
+   "text": {
+    "en": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+    "ar": "صفقة الديزل بين ترامب وبوتين تتعثر بعد تغيير مسار الناقلة"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "02:03",
+   "text": {
+    "en": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US",
+    "ar": "مدير الطيران الفيدرالي يوضح سبب خلل تقني أربك حركة الطيران"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "00:34",
+   "text": {
+    "en": "Bolt moves in as Bird pulls scooters from dozens of cities",
+    "ar": "بولت تستحوذ على تصاريح بيرد لإنقاذ الدراجات الكهربائية"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "00:00",
+   "text": {
+    "en": "Will Kevin Warsh ruin Christmas?",
+    "ar": "تساؤلات حول تأثير رفع الفيدرالي للفائدة على أسواق الأسهم"
+   },
+   "sources": [
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "",
+   "text": {
+    "en": "Papua New Guinea rejects Bougainville's push for independence",
+    "ar": "بابوا غينيا الجديدة ترفض مسعى بوغانفيل للاستقلال"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "",
+   "text": {
+    "en": "North Korea leader Kim praises Xi for China's rising global clout",
+    "ar": "زعيم كوريا الشمالية يشيد بنفوذ الصين العالمي المتزايد"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "",
+   "text": {
+    "en": "South Korea's Amorepacific returns to Japan luxury skincare market",
+    "ar": "أموربارك الكورية تعود لسوق العناية بالبشرة الفاخرة في اليابان"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "",
+   "text": {
+    "en": "Sumitomo-led group to operate Dhaka airport terminal in 15-year deal",
+    "ar": "مجموعة سوميتومو تشغل مبنى مطار دكا في عقد مدته 15 عاماً"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/transportation/sumitomo-led-group-to-operate-dhaka-airport-terminal-in-15-year-deal"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "",
+   "text": {
+    "en": "South Korea sifts through remnants of martial law crisis 2 years on",
+    "ar": "كوريا الجنوبية تراجع بقايا أزمة الأحكام العرفية بعد عامين"
+   },
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/politics/south-korea-sifts-through-remnants-of-martial-law-crisis-2-years-on2"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "20:17",
+   "text": {
+    "en": "France seeks answers over 15 French nationals detained in Congo",
+    "ar": "فرنسا تطلب إيضاحات بشأن احتجاز 15 فرنسياً في الكونغو"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHFZX1RvZTRsdGxROVUxaVFUWllBNWlJbEtGQnFBQkotYTZuYmxfMnZUX3pEbkdYLXFBTkliQ2Q5Qmc2Ql9wLXU3cTREN3VvdEZvTnJqRkdzX2lGVWVxaUFBTGhUYXVmbUFfQTdRVjRXNkhhQzNHdFdFeURUNVJ5TnloRUNiZXJQaEwxUlpMQXdVN1dRdGRzZDlXV1c0RkJoYzRqNG5YZTA5TmlxUUZB?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "20:09",
+   "text": {
+    "en": "Gen Z is more likely to bet on sports than invest, poll finds",
+    "ar": "استطلاع يظهر أن الجيل Z يفضل الرهان الرياضي على الاستثمار"
+   },
+   "sources": [
+    {
+     "name": "CNBC Finance",
+     "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "10:34",
+   "text": {
+    "en": "Horizons Middle East & Africa 12/2/2026 (Video)",
+    "ar": "برنامج آفاق الشرق الأوسط وإفريقيا بلومبرغ"
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "08:34",
+   "text": {
+    "en": "MLB begins player lockout after failing to reach new labor deal",
+    "ar": "دوري البيسبول يبدأ إغلاق اللاعبين بعد عدم التوصل لاتفاق"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "08:17",
+   "text": {
+    "en": "A royal look for the perfect shot at Thailand’s Buddhist temples",
+    "ar": "إطلالة ملكية لالتقاط الصور في المعابد البوذية في تايلاند"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZW1Ob2czc3JKTnJHUXFsZjFPLW9JcUtkSEtyckJ1NEpNMElMSXQwcXUwV2t1VVFCd0ppZ3ktdUs4S3lqNXAwLVUzRU1uSlo3b2QzdUl1bHA0WXJUU1V5eEtqWkJBWERUcC1RSjBaaDJKem1IN2kya0VnQzdlS3VYSmFtS1JmU2ZpUjFxLVN5QWhZLVp5SF9BNS1RVzNfUEZpdmxQRG40V0FzRXBTZkdfdlk2bw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "08:09",
+   "text": {
+    "en": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
+    "ar": "المحكمة العليا تدرس حظر الأسلحة الهجومية في مواجهة جديدة"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "08:07",
+   "text": {
+    "en": "Rep. Ayanna Pressley hospitalized after ‘debilitating’ head pain during House votes",
+    "ar": "نقل النائبة أيانا بريسلي للمستشفى بعد آلام شديدة في الرأس"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmxHcmRqZ3pja1J3NkhpVkRGS0JQa1ZIYWdwdlVkZjZYQkx1NTBPczk2Zm9mRHQ3MTI0NjlQSVRZMk1LSHJ1NEZGN2xnZlBNc0VZSF9JOXh3eUxyWDhDNS1KTnFnbVY3YzlZSTNfSEZLd2RzOXB6M0xJb1BqM2xkTmxhY3NJN1h5eTlMWUpobDE2YVdkYTgtWHQwSFBtc2tVLThwNklvbm1BVmZGLWc?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "07:58",
+   "text": {
+    "en": "Massive Southern California storm unleashes mudslides and widespread flooding",
+    "ar": "عاصفة جنوب كاليفورنيا تسبب انهيارات طينية وفيضانات"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "06:20",
+   "text": {
+    "en": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+    "ar": "سينمائيون يكرمون مايكل كين بعد وفاته عن 93 عاماً"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGNWaWU0amVwTHd0cmNyUHJfZ3AzWkNoOHY1QUplcFJxQldyVFB4US1NajZIQnJvMXRva3NmbmZPUXhzZlJ6ZHU1MGFtd3ZZNWVvV0hHWFdEVFlqRHlDWThYcGVGRElGMnhwcno2OHM0U3J3RXhCRlFyVF9nYkUwSE1HSG1UUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "06:15",
+   "text": {
+    "en": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "ar": "استشارة مالية حول تكاليف السكن العائلي والإخلاء"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "03:54",
+   "text": {
+    "en": "Immigration judge says she was fired after photo with folk singer and activist Joan Baez",
+    "ar": "قاضية هجرة تقول إنها أقيلت بعد صورة مع فنانة ناشطة"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVJVc2d4VW5uQ2ZJUzBUTzlQa2JMdW9tc3NWbU5ZdG12Y3VHTElyYU1VTjNRRDN5dm5DX0xrQWQ1QjU4VFZlMWZqMnpUOWJUVzRyUVlLNmJpU1RBblJ2eVAwdmZlMURMQWdOUVhaUXBuWkR5dEc2YS1JbHZmLWQtSjJnSm5ia3BJa0ppbHg2YTdVYVBsMUE2Wk0tRlFSQldrNUtLUWNxU3ZCTXQ0?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "03:30",
+   "text": {
+    "en": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "ar": "سؤال عن تقسيم فواتير رحلات العائلة بين الأشقاء"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "03:00",
+   "text": {
+    "en": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "ar": "استفسار حول تقسيم تكاليف الرحلة عند استخدام أميال الطيران"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "02:45",
+   "text": {
+    "en": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "ar": "قصة استيلاء شقيقة على تركة الوالدين والنزاع العائلي"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "01:55",
+   "text": {
+    "en": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+    "ar": "استشارة شخصية حول طلب الهدايا النقدية دون إحراج"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "01:35",
+   "text": {
+    "en": "UN migration agency ends assistance to US deportees sent to Cameroon, citing rights safeguards unmet",
+    "ar": "منظمة الهجرة تنهي مساعدات المرحلين من أمريكا للكاميرون"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHB6TGg5MFlIWHk2aXYwX1RiQ0hvMDRTbjFGOXE0VjhSd0E4bzVETUJELXJYdEtMMUk4MjVIQk5EX04wMkM0SmpZZ191Rk5nQUZxZ0NBdGpudWRITEJiMlc4OV9HcUdFNVRxalJoUUQ2VjJZalo3SWUtQVZGNktfaXRpV0xjUkVxZk41Vy1lcFR0UjR0RlNsb1Q4Ri0zSnhNZHhz?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "01:18",
+   "text": {
+    "en": "Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack",
+    "ar": "غرق سفينة بضائع روسية معاقبة قبالة سواحل مصر بعد هجوم"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb3ZqZmZodGhRVUgzZ3M1RHlrNzdTeWJwSGVHc2hZaTd4cUFlTnJYeFVPRXMyZUtuR0MxVjAwbExwT2tFdU5teDZhQXd4dGtOOHNhNE91Ti1UdEJrQXR4M2ZKdHpra3F6VkRZOXNPYUlrWURhLUhZa2JDeEwyd2tKMXhzVXhZNmRkY05JNFFBdWpRVEx6endVb01ieE5MaTk4?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "00:04",
+   "text": {
+    "en": "Broncos' Jamar Cain was found unresponsive by another Denver assistant coach, report says",
+    "ar": "العثور على مدرب برونكوز جامار كين غير فاقد للوعي"
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHRGa1d3TEJVVDQ5NUozMUlsUUpqT2RPM3lxU3gxU3dpVW90MnhfbFdXblhRWVkxbzlKUGpmdGVEX1paTll6Y0hMaU1QRE1EZGh5S0RMcm5wMmQ0eDdtZWVmV2JWWFNkejZuZUQ0XzdrdTI0TEQ3aHEtSF9rbGNseC0xQTlUcWJ2aERQYXBtLWFocFB3SkE?oc=5"
+    }
+   ]
+  }
+ ],
  "latest": [
   {
    "time": "06:57",
    "alert": true,
    "text": {
-    "en": "Nvidia CEO Jensen Huang stated under oath to Congress that the company's AI chips were diverted to China.",
-    "ar": "أفاد الرئيس التنفيذي لشركة Nvidia جينسن هوانغ تحت القسم أمام الكونغرس بأنه تم تحويل مسار رقائق الذكاء الاصطناعي الخاصة بالشركة إلى الصين."
+    "en": "Nvidia CEO Jensen Huang admits under oath that advanced AI chips were diverted into China.",
+    "ar": "الرئيس التنفيذي لشركة نيفيديا جينسن هوانغ يعترف تحت القسم بتحويل رقائق ذكاء اصطناعي متطورة إلى الصين."
    },
+   "score": 10,
    "sources": [
     {
      "name": "Bloomberg Technology (headlines)",
@@ -33,11 +2276,12 @@
   },
   {
    "time": "04:58",
-   "alert": false,
+   "alert": true,
    "text": {
-    "en": "The US Department of Justice issued subpoenas to Nvidia seeking assistance in ongoing criminal chip smuggling probes.",
-    "ar": "أصدرت وزارة العدل الأمريكية مذكرات استدعاء لشركة Nvidia لطلب المساعدة في تحقيقات جنائية جارية بشأن تهريب الرقائق."
+    "en": "US DOJ sends subpoenas to Nvidia as part of criminal investigations into chip smuggling.",
+    "ar": "وزارة العدل الأمريكية ترسل مذكرات استدعاء لشركة نيفيديا كجزء من تحقيقات جنائية في تهريب الرقائق."
    },
+   "score": 9,
    "sources": [
     {
      "name": "Bloomberg Technology (headlines)",
@@ -50,9 +2294,10 @@
    "time": "02:20",
    "alert": true,
    "text": {
-    "en": "A sweeping energy permitting reform bill cleared both chambers of the US Congress and awaits the president's signature.",
-    "ar": "أقر مجلسا الكونغرس الأمريكي مشروع قانون شامل لإصلاح تصاريح الطاقة وهو بانتظار توقيع الرئيس ليصبح نافذاً."
+    "en": "Major energy permitting reform bill clears Congress, heading to President Trump for signature.",
+    "ar": "مشروع قانون جديد لإصلاح تصاريح الطاقة يقر من الكونغرس ويتجه للرئيس ترامب للتوقيع."
    },
+   "score": 9,
    "sources": [
     {
      "name": "Canary Media",
@@ -65,9 +2310,10 @@
    "time": "20:45",
    "alert": false,
    "text": {
-    "en": "Amazon unveiled its first internally developed open-weight AI model, Ergo, alongside a faster processor.",
-    "ar": "كشفت شركة Amazon عن أول نموذج ذكاء اصطناعي مفتوح الأوزان تم تطويره داخلياً تحت اسم Ergo، إلى جانب معالج أسرع."
+    "en": "Amazon unveils its first internal open-weight AI model, Ergo, alongside a new faster chip.",
+    "ar": "أمازون تكشف عن أول نموذج ذكاء اصطناعي مفتوح الوزن مصمم داخلياً باسم Ergo إلى جانب رقاقة جديدة أسرع."
    },
+   "score": 8,
    "sources": [
     {
      "name": "TechCrunch",
@@ -77,27 +2323,45 @@
    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
   },
   {
-   "time": "02:19",
+   "time": "00:31",
    "alert": false,
    "text": {
-    "en": "Marvell lifted its full-year revenue outlook, though its quarterly guidance disappointed investors.",
-    "ar": "رفعت شركة Marvell توقعاتها لإيرادات العام بأكمله، غير أن توجيهاتها الفصلية جاءت مخيبة لآمال المستثمرين."
+    "en": "SpaceX plans to deploy $19 billion of Nvidia chips into space annually for its Starmind network.",
+    "ar": "سبيس إكس تخطط لنشر رقائق بقيمة 19 مليار دولار سنوياً من نيفيديا في الفضاء لشبكة Starmind."
    },
+   "score": 8,
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExVaGRFQXc3dFNhUHd1MlY0NDFHdm1ldzQtQ2dZdlZyQnhRUU5jcVloX1MxakR0OHZRY19BdTFoeVFuLXBVREtIMGVGRm83VlhLZmJ5cHpZaWtlWm5obUF1WHBMSG81Y1pSa29ZYTlSVTNIUE5TUkNmWmdoMGo4dzNPLTNoTWt4MzN4aXk4T1lSOXAxUDVHdy1QVDNMd0k?oc=5"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
     }
    ],
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExVaGRFQXc3dFNhUHd1MlY0NDFHdm1ldzQtQ2dZdlZyQnhRUU5jcVloX1MxakR0OHZRY19BdTFoeVFuLXBVREtIMGVGRm83VlhLZmJ5cHpZaWtlWm5obUF1WHBMSG81Y1pSa29ZYTlSVTNIUE5TUkNmWmdoMGo4dzNPLTNoTWt4MzN4aXk4T1lSOXAxUDVHdy1QVDNMd0k?oc=5"
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+  },
+  {
+   "time": "00:17",
+   "alert": false,
+   "text": {
+    "en": "Marvell shares slip as current-quarter revenue forecast falls short of top analyst estimates.",
+    "ar": "تراجع أسهم مارفيل مع مجيء توقعات إيرادات الربع الحالي دون أعلى تقديرات المحللين."
+   },
+   "score": 7,
+   "sources": [
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations"
+    }
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations"
   },
   {
    "time": "03:42",
    "alert": false,
    "text": {
-    "en": "Microsoft faced a daylong Outlook outage that could cost the company nearly $500 million in customer credits.",
-    "ar": "واجهت Microsoft انقطاعاً استمر يوماً كاملاً في خدمة Outlook قد يكلف الشركة ما يقرب من 500 مليون دولار في شكل تعويضات للعملاء."
+    "en": "Microsoft Outlook outage could cost nearly $500 million in lost revenue and customer credits.",
+    "ar": "انقطاع خدمة مايكروسوفت أوتلوك قد يكلف ما يقرب من 500 مليون دولار من الإيرادات المفقودة ورصيد التعويضات."
    },
+   "score": 7,
    "sources": [
     {
      "name": "CNBC Technology",
@@ -107,42 +2371,13 @@
    "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
   },
   {
-   "time": "09:18",
-   "alert": true,
-   "text": {
-    "en": "China imposed export controls on high-powered humanoid robots and related core technologies.",
-    "ar": "فرضت الصين قيوداً على تصدير الروبوتات الشبيهة بالبشر عالية القدرة والتقنيات الأساسية المرتبطة بها."
-   },
-   "sources": [
-    {
-     "name": "CNBC Finance",
-     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-    }
-   ],
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-  },
-  {
-   "time": "22:16",
-   "alert": false,
-   "text": {
-    "en": "OpenAI reportedly anticipates its annual cash burn to accelerate to $45 billion in 2026.",
-    "ar": "أفادت تقارير بأن OpenAI تتوقع ارتفاع معدل حرق السيولة النقدية السنوي لديها إلى 45 مليار دولار في عام 2026."
-   },
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5"
-  },
-  {
    "time": "08:11",
    "alert": false,
    "text": {
-    "en": "Spot Bitcoin ETFs recorded a record $6.2 billion in net outflows during November.",
-    "ar": "سجلت صناديق Bitcoin المتداولة في البورصة تدفقات خارجية صافية قياسية بلغت 6.2 مليار دولار خلال شهر نوفمبر."
+    "en": "Bitcoin ETFs record a massive $6.2 billion net outflow during November.",
+    "ar": "صناديق بيتكوين الاستثمارية تسجل تدفقات خارجية قياسية بقيمة 6.2 مليار دولار خلال نوفمبر."
    },
+   "score": 6,
    "sources": [
     {
      "name": "The Block",
@@ -150,52 +2385,22 @@
     }
    ],
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
-  },
-  {
-   "time": "09:36",
-   "alert": false,
-   "text": {
-    "en": "Gold Fields sweetened its takeover bid for Australia's top miner Northern Star Resources with more cash.",
-    "ar": "حسّنت شركة Gold Fields عرض الاستحواذ المقدم لأكبر شركة تعدين في أستراليا Northern Star Resources عبر رفع المكون النقدي."
-   },
-   "sources": [
-    {
-     "name": "Bloomberg Markets (headlines)",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
-    }
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
-  },
-  {
-   "time": "",
-   "alert": false,
-   "text": {
-    "en": "Rocket Lab is expanding its business footprint beyond space launches into satellite manufacturing and operations.",
-    "ar": "تعمل شركة Rocket Lab على توسيع نطاق أعمالها إلى ما بعد إطلاق الصواريخ لتدخل مجال تصنيع الأقمار الصناعية وتشغيلها."
-   },
-   "sources": [
-    {
-     "name": "Nikkei Asia (headlines)",
-     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
-    }
-   ],
-   "link": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
   }
  ],
  "watchlist": [
   {
    "ticker": "TSLA",
    "text": {
-    "en": "No company news found today. TSLA closed at 424.46 (+2.6% vs previous close).",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم. أغلق سهم TSLA عند 424.46 (+2.6% مقارنة بالإغلاق السابق)."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AAPL",
    "text": {
-    "en": "Anthropic launched a dedicated Claude application for the Apple Watch, enabling users to interact with the AI via voice commands.",
-    "ar": "أطلقت شركة Anthropic تطبيقاً مخصصاً لنموذج Claude على ساعة Apple Watch، مما يتيح للمستخدمين التفاعل مع الذكاء الاصطناعي عبر الأوامر الصوتية."
+    "en": "Anthropic launched a dedicated Claude app for the Apple Watch allowing voice-based interaction.",
+    "ar": "أطلقت أنثروبيك تطبيق Claude مخصصاً لساعة أبل يتيح التفاعل الصوتي."
    },
    "sources": [
     {
@@ -207,8 +2412,8 @@
   {
    "ticker": "META",
    "text": {
-    "en": "Meta officially launched its Muse Charm AI wearable device priced at $299 with a Verizon plan, and introduced a new offline event social app named IRL.",
-    "ar": "أطلقت Meta رسمياً جهازها القابل للارتداء بالذكاء الاصطناعي Muse Charm بسعر 299 دولاراً بالاشتراك مع Verizon، وطرحت تطبيقاً اجتماعياً جديداً للفعاليات الواقعية باسم IRL."
+    "en": "Meta officially put its Muse Charm AI wearable on sale for $299 bundled with a Verizon 5G plan.",
+    "ar": "طرحت ميتا رسمياً جهاز Muse Charm القابل للارتداء والمدعوم بالذكاء الاصطناعي للبيع بسعر 299 دولاراً."
    },
    "sources": [
     {
@@ -218,27 +2423,19 @@
     {
      "name": "CNBC Technology",
      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"
     }
    ]
   },
   {
    "ticker": "AMZN",
    "text": {
-    "en": "Amazon unveiled its new open-weight AI model Ergo alongside custom chips, agreed to an AI materials discovery partnership with Lila Sciences for up to $100 million, and secured Allegiant Air as an Amazon Leo Wi-Fi client.",
-    "ar": "كشفت Amazon عن نموذج الذكاء الاصطناعي مفتوح الأوزان الجديد Ergo ومعالجات مخصصة، وأبرمت شراكة لاكتشاف المواد مع Lila Sciences بقيمة تصل إلى 100 مليون دولار، واعتمدت طيران Allegiant خدمة إنترنت Amazon Leo."
+    "en": "Amazon released its Ergo open-weight AI model and a new custom chip, while Allegiant Air selected Amazon Leo for in-flight Wi-Fi.",
+    "ar": "أطلقت أمازون نموذج Ergo مفتوح الوزن ورقاقة مخصصة جديدة، بينما اختارت أليجانت إير خدمة أمازون ليو للإنترنت الجوي."
    },
    "sources": [
     {
      "name": "CNBC Top News",
      "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5"
     },
     {
      "name": "Reuters",
@@ -257,17 +2454,13 @@
   {
    "ticker": "NVDA",
    "text": {
-    "en": "CEO Jensen Huang testified before US lawmakers, admitting restricted AI processors were diverted to China, while authorities served subpoenas regarding chip smuggling investigations.",
-    "ar": "أدلى الرئيس التنفيذي جينسن هوانغ بشهادته أمام المشرعين الأمريكيين، معترفاً بتحويل مسار معالجات الذكاء الاصطناعي المحظورة إلى الصين، بينما سلمت السلطات مذكرات استدعاء بخصوص تحقيقات تهريب الرقائق."
+    "en": "CEO Jensen Huang testified before US lawmakers amidst DOJ subpoenas regarding the diversion of restricted AI chips to China.",
+    "ar": "أدلى الرئيس التنفيذي جينسن هوانغ بشهادته أمام المشرعين الأمريكيين وسط مذكرات استدعاء من وزارة العدل بشأن تحويل رقائق الذكاء الاصطناعي إلى الصين."
    },
    "sources": [
     {
      "name": "Financial Times Tech (headlines)",
      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
-    },
-    {
-     "name": "CNBC Top News",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
     },
     {
      "name": "Bloomberg Technology (headlines)",
@@ -286,8 +2479,8 @@
   {
    "ticker": "MSFT",
    "text": {
-    "en": "Microsoft suffered an extensive Outlook outage that an executive noted could cause nearly $500 million in lost revenue from customer service credits.",
-    "ar": "تعرضت Microsoft لانقطاع واسع النطاق في خدمة Outlook، وأشار مسؤول تنفيذي إلى أنه قد يتسبب في خسائر إيرادات تقارب 500 مليون دولار في شكل تعويضات للعملاء."
+    "en": "MSFT dropped 2.4% to 475.46 as executives warned a major daylong Outlook outage could cost up to $500 million in revenue.",
+    "ar": "انخفض سهم مايكروسوفت بنسبة 2.4% إلى 475.46 دولار حيث حذر التنفيذيون من أن انقطاع أوتلوك قد يكلف إيرادات تصل إلى 500 مليون دولار."
    },
    "sources": [
     {
@@ -299,8 +2492,8 @@
   {
    "ticker": "GOOG",
    "text": {
-    "en": "Google is facing a parent lawsuit seeking to block its Gemini AI tools from educational classrooms.",
-    "ar": "تواجه Google دعوى قضائية رفعها أولياء أمور بهدف منع أدوات الذكاء الاصطناعي Gemini التابعة لها من الفصول الدراسية."
+    "en": "Parents filed a lawsuit against Google aiming to block Gemini AI tools from public school classrooms.",
+    "ar": "رفع أولياء أمور دعوى قضائية ضد جوجل بهدف حظر أدوات الذكاء الاصطناعي جيميناي في الفصول الدراسية."
    },
    "sources": [
     {
@@ -317,7 +2510,7 @@
    "ticker": "PLTR",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -325,17 +2518,21 @@
    "ticker": "AMD",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "SPCX",
    "text": {
-    "en": "No fund-specific news found today, though commercial space leader SpaceX is advancing structured financing for Starmind AI data center operations.",
-    "ar": "لم يتم العثور على أخبار تخص الصندوق اليوم، على الرغم من أن شركة SpaceX تتقدم في إبرام صفقات تمويل مهيكلة لتشغيل مراكز بيانات الذكاء الاصطناعي Starmind."
+    "en": "SpaceX partnered with Nvidia to put $19B worth of chips into space annually for its Starmind constellation while facing spectrum challenges.",
+    "ar": "تعاونت سبيس إكس مع نيفيديا لنشر رقائق بقيمة 19 مليار دولار سنوياً في الفضاء لكوكبة Starmind وسط تحديات متعلقة بالتطبيقات الطيفية."
    },
    "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+    },
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
@@ -343,18 +2540,14 @@
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
-    },
-    {
-     "name": "CNBC Technology",
-     "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
     }
    ]
   },
   {
    "ticker": "RKLB",
    "text": {
-    "en": "Rocket Lab is broadening operations beyond launch services into satellite production (headline only).",
-    "ar": "تعمل Rocket Lab على توسيع عملياتها إلى ما وراء خدمات الإطلاق لتشمل إنتاج الأقمار الصناعية (عنوان فقط)."
+    "en": "Rocket Lab is expanding beyond rocket launches into satellite manufacturing to compete more directly in space infrastructure.",
+    "ar": "تتوسع روكيت لاب إلى ما هو أبعد من إطلاق الصواريخ لتدخل مجال تصنيع الأقمار الصناعية للتنافس في البنية التحتية الفضائية."
    },
    "sources": [
     {
@@ -367,15 +2560,15 @@
    "ticker": "TSM",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AGLT",
    "text": {
-    "en": "Ticker is probably Agility Robotics, though not yet confirmed by the owner; no company news found today.",
-    "ar": "الرمز يشير على الأرجح إلى Agility Robotics، رغم عدم تأكيد ذلك من المالك بعد؛ ولم يتم العثور على أخبار تخص الشركة اليوم."
+    "en": "No company news found today. Note: Ticker is likely Agility Robotics, unconfirmed by owner.",
+    "ar": "لم يتم العثور على أخبار للشركة اليوم. ملاحظة: من المرجح أن الرمز يشير إلى أجيلتي روبوتكس، وهو غير مؤكد بعد."
    },
    "sources": []
   },
@@ -383,7 +2576,7 @@
    "ticker": "MARA",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -391,7 +2584,7 @@
    "ticker": "HYMC",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -399,7 +2592,7 @@
    "ticker": "ARM",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -407,7 +2600,7 @@
    "ticker": "IONQ",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -415,7 +2608,7 @@
    "ticker": "SOFI",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -423,7 +2616,7 @@
    "ticker": "ENPH",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -431,7 +2624,7 @@
    "ticker": "ASML",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -439,36 +2632,15 @@
    "ticker": "AVGO",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
-  },
-  {
-   "ticker": "BTCUSD",
-   "text": {
-    "en": "Bitcoin fluctuated near $60,000 as monthly spot ETF net outflows reached a record $6.2 billion in November, dragging total crypto market cap to a 52-week low.",
-    "ar": "تأرجح سعر Bitcoin قرب 60,000 دولار مع وصول صافي التدفقات الخارجة الشهرية لصناديق المؤشرات الفورية إلى مستوى قياسي بلغ 6.2 مليار دولار في نوفمبر، مما هبط بالقيمة السوقية الإجمالية للعملات المشفرة إلى أدنى مستوى في 52 أسبوعاً."
-   },
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193"
-    }
-   ]
   },
   {
    "ticker": "MU",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
@@ -476,15 +2648,15 @@
    "ticker": "QCOM",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "MRVL",
    "text": {
-    "en": "Marvell increased its full-year revenue forecast, but shares faced downward pressure over softer quarterly guidance and concerns surrounding its Lumentum transaction.",
-    "ar": "رفعت Marvell توقعاتها لإيرادات العام بالكامل، لكن السهم واجه ضغوطاً هبوطية بسبب توجيهات فصلية مخيبة ومخاوف تتعلق بصفقتها مع Lumentum."
+    "en": "Marvell shares dipped after giving a current-quarter revenue forecast that failed to meet the top of Wall Street estimates.",
+    "ar": "انخفضت أسهم مارفيل بعد تقديم توقعات لإيرادات الربع الحالي لم تصل إلى الحد الأقصى لتوقعات وال ستريت."
    },
    "sources": [
     {
@@ -501,46 +2673,35 @@
    "ticker": "SMCI",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم يتم العثور على أخبار تخص الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
    "sources": []
   }
  ],
  "stories": [
   {
+   "score": 10,
    "title": {
-    "en": "Nvidia CEO Grilled by US Lawmakers as Smuggled Chips Reach China",
-    "ar": "المشرعون الأمريكيون يستجوبون الرئيس التنفيذي لـ Nvidia بعد وصول رقائق مهربة إلى الصين"
+    "en": "Nvidia Under Fire in Congress Over AI Chip Diversion to China",
+    "ar": "نيفيديا تحت المجهر في الكونغرس بسبب تحويل رقائق الذكاء الاصطناعي إلى الصين"
    },
    "body": {
-    "en": "Nvidia CEO Jensen Huang underwent hours of questioning by House committee leaders, testifying under oath that the company's restricted AI chips were diverted into China. Lawmakers accused the company of willful blindness regarding export control compliance, while the US Department of Justice issued subpoenas to Nvidia to assist in criminal smuggling inquiries. The developments dampened sentiment across semiconductor and AI equities.",
-    "ar": "خضع الرئيس التنفيذي لشركة Nvidia جينسن هوانغ لساعات من الاستجواب من قبل قادة لجان مجلس النواب، حيث شهد تحت القسم بأن رقائق الذكاء الاصطناعي المقيدة تم تحويل مسارها إلى الصين. واتهم نواب الشركة بالتغافل المتعمد بشأن الامتثال لضوابط التصدير، بينما أصدرت وزارة العدل الأمريكية مذكرات استدعاء لـ Nvidia للمساعدة في تحقيقات جنائية تخص التهريب. وألقت هذه التطورات بظلال سلبية على معنويات أسهم أشباه الموصلات والذكاء الاصطناعي."
+    "en": "Nvidia CEO Jensen Huang faced extensive questioning in closed-door Congressional hearings regarding how restricted AI hardware reached Chinese buyers. The US Department of Justice has sent subpoenas to Nvidia to assist in active criminal investigations into chip smuggling network operations. Lawmakers expressed strong concerns over national security and oversight compliance.",
+    "ar": "واجه جينسن هوانغ، الرئيس التنفيذي لشركة نيفيديا، جلسات استجواب مغلقة ومكثفة في الكونغرس حول كيفية وصول أجهزة الذكاء الاصطناعي المحظورة إلى المشترين الصينيين. وأصدرت وزارة العدل الأمريكية مذكرات استدعاء لشركة نيفيديا للمساعدة في تحقيقات جنائية جارية بشأن شبكات تهريب الرقائق. وأبدى المشرعون قلقاً بالغاً بشأن الأمن القومي والامتثال للرقابة."
    },
    "why": {
-    "en": "Regulatory clampdowns and potential criminal investigations threaten Nvidia's distribution channels and could force harsher restrictions on chip exports across the sector.",
-    "ar": "تهدد القيود التنظيمية الصارمة والتحقيقات الجنائية المحتملة قنوات توزيع Nvidia، وقد تفرض قيوداً تصديرية أكثر تشدداً على قطاع الرقائق بأكمله."
+    "en": "Strict trade enforcement could disrupt Nvidia's revenue from international markets and force tighter export compliance across the entire semiconductor industry.",
+    "ar": "قد يؤدي إنفاذ القيود التجارية الصارمة إلى تعطيل إيرادات نيفيديا من الأسواق الدولية وفرض امتثال أشد لضوابط التصدير عبر قطاع أشباه الموصلات بأكمله."
    },
    "label": "confirmed",
    "sources": [
-    {
-     "name": "Nikkei Asia (headlines)",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
-    },
     {
      "name": "Financial Times Tech (headlines)",
      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
     },
     {
-     "name": "CNBC Top News",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-    },
-    {
      "name": "Bloomberg Technology (headlines)",
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-    },
-    {
-     "name": "CNBC Top News",
-     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
     },
     {
      "name": "Bloomberg Technology (headlines)",
@@ -553,17 +2714,18 @@
    ]
   },
   {
+   "score": 9,
    "title": {
-    "en": "US Congress Clears BAAJA Energy Permitting Reform to Power AI Infrastructure",
-    "ar": "الكونغرس الأمريكي يقر إصلاح تصاريح الطاقة لدعم البنية التحتية للذكاء الاصطناعي"
+    "en": "US Congress Passes Landmark Energy Permitting Reform Bill",
+    "ar": "الكونغرس الأمريكي يقر قانوناً بارزاً لإصلاح تصاريح الطاقة"
    },
    "body": {
-    "en": "Both the House and Senate passed a comprehensive energy permitting overhaul bill designed to accelerate infrastructure development. Backed by technology and energy firms, the bill aims to streamline project approvals required to meet burgeoning power demand from AI data centers. The legislation heads to the desk of President Donald Trump, who is expected to sign it.",
-    "ar": "أقر مجلسا النواب والشيوخ مشروع قانون شاملاً لإصلاح تصاريح الطاقة يهدف إلى تسريع تطوير البنية التحتية. ويستهدف المشروع، المدعوم من قطاعي التكنولوجيا والطاقة، تبسيط الموافقات على المشاريع اللازمة لتلبية الطلب الهائل والمتزايد على الكهرباء من مراكز بيانات الذكاء الاصطناعي. وسيحال القانون إلى الرئيس دونالد ترامب المتوقع أن يوقعه."
+    "en": "Both houses of the US Congress approved major energy permitting reform legislation aimed at accelerating power infrastructure buildouts. The bill directly addresses expanding energy capacity needed for data centers and artificial intelligence workloads. President Trump is expected to sign the measure into law shortly.",
+    "ar": "أقر مجلسا الكونغرس الأمريكي تشريعاً بارزاً لإصلاح تصاريح الطاقة بهدف تسريع تطوير البنية التحتية للكهرباء. ويعالج القانون بشكل مباشر توسيع طاقة الكهرباء المطلوبة لمراكز البيانات وأحمال الذكاء الاصطناعي. ومن المتوقع أن يوقع الرئيس ترامب الإجراء ليصبح قانوناً نفاذاً قريباً."
    },
    "why": {
-    "en": "Grid capacity and permitting bottlenecks have emerged as the primary operational constraint for scaling next-generation AI data clusters.",
-    "ar": "أصبحت قيود شبكات الكهرباء وعقبات إصدار التصاريح العائق التشغيلي الأساسي أمام توسيع مراكز بيانات الذكاء الاصطناعي من الجيل القادم."
+    "en": "Faster permitting reduces deployment bottlenecks for renewable and traditional energy projects critical to meeting AI data center power demand.",
+    "ar": "يقلل التراخيص الأسرع من اختناقات النشر لمشاريع الطاقة التجديدية والتقليدية الضرورية لتلبية الطلب الهائل على الطاقة من مراكز بيانات الذكاء الاصطناعي."
    },
    "label": "confirmed",
    "sources": [
@@ -582,24 +2744,21 @@
    ]
   },
   {
+   "score": 8,
    "title": {
-    "en": "Amazon Releases Ergo Open-Weight AI Model and Faster Custom Processor",
-    "ar": "Amazon تطلق نموذج Ergo مفتوح الأوزان ومعالجاً مخصصاً أسرع"
+    "en": "Amazon Releases 'Ergo' Open-Weight AI Model and Faster Chip",
+    "ar": "أمازون تطلق نموذج الذكاء الاصطناعي 'Ergo' مفتوح الوزن ورقاقة جديدة أسرع"
    },
    "body": {
-    "en": "Amazon introduced its first in-house open-weight artificial intelligence model, dubbed Ergo, along with a faster proprietary computing chip during its annual conference. AWS designed the open model to give enterprise clients an American-developed alternative that keeps internal data from proprietary model vendors amid prospective federal restrictions on Chinese models. Amazon also sealed a partnership with startup Lila Sciences worth up to $100 million for AI materials research.",
-    "ar": "طرحت Amazon أول نموذج ذكاء اصطناعي مفتوح الأوزان تم تطويره داخلياً تحت اسم Ergo، إلى جانب شريحة حوسبة مخصصة وأسرع خلال مؤتمرها السنوي. وصممت AWS النموذج المفتوح لمنح عملاء المؤسسات بديلاً أمريكي التطوير يحمي بياناتهم الداخلية من مطوري النماذج الاحتكارية وسط قيود فيدرالية مرتقبة على النماذج الصينية. كما أبرمت الشركة صفقة شراكة مع شركة Lila Sciences الناشئة تصل قيمتها إلى 100 مليون دولار لأبحاث المواد بالذكاء الاصطناعي."
+    "en": "Amazon Web Services launched its first internally developed open-weight AI model named Ergo alongside a new faster processing chip. The launch aims to provide enterprise customers with options to keep data private while avoiding reliance on third-party proprietary systems. The move comes as potential regulatory limits on foreign AI models loom.",
+    "ar": "أطلقت أمازون ويب سيرفيسز أول نموذج ذكاء اصطناعي مفتوح الوزن طورته داخلياً باسم Ergo إلى جانب رقاقة معالجة جديدة أسرع. ويهدف الإطلاق إلى تقديم خيارات لعملاء المؤسسات للحفاظ على خصوصية البيانات وتجنب الاعتماد على الأنظمة المملوكة لجهات خارجية. وتأتي هذه الخطوة مع تزايد احتمال فرض قيود تنظيمية على النماذج الخارجية."
    },
    "why": {
-    "en": "Hyperscalers are pushing deeper into custom silicon and open-weight models to cut server running costs and insulate cloud customers from geopolitical compliance risks.",
-    "ar": "يعزز مزودو السحابة الكبار استثماراتهم في الرقائق المخصصة والنماذج مفتوحة الأوزان لخفض تكاليف تشغيل الخوادم وحماية عملاء السحابة من مخاطر الامتثال الجيوسياسي."
+    "en": "Amazon is positioning AWS to retain corporate AI market share by providing self-hosted open models that reduce data privacy risks.",
+    "ar": "تسعى أمازون لتعزيز موقع AWS للسيطرة على حصة سوق الذكاء الاصطناعي للمؤسسات عبر توفير نماذج مفتوحة تستضيفها الشركات ذاتياً للحد من مخاطر خصوصية البيانات."
    },
    "label": "confirmed",
    "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5"
-    },
     {
      "name": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
@@ -615,42 +2774,44 @@
    ]
   },
   {
+   "score": 8,
    "title": {
-    "en": "OpenAI Projects $45 Billion Cash Burn in 2026 Amid Infrastructure Expansion",
-    "ar": "OpenAI تتوقع حرق 45 مليار دولار من السيولة النقدية في 2026 وسط توسع البنية التحتية"
+    "en": "SpaceX Plans $19 Billion Annual Satellite Chip Deployment",
+    "ar": "سبيس إكس تخطط لنشر رقائق أقمار صناعية بقيمة 19 مليار دولار سنوياً"
    },
    "body": {
-    "en": "OpenAI forecasts that its cash burn will climb to $45 billion in 2026, according to a report from The Information. The artificial intelligence lab is concurrently evaluating an SB Energy data center to run its upcoming 'Jalapeno' AI processors. The soaring spending underscores the enormous capital required to maintain frontier model training and deployment.",
-    "ar": "تتوقع شركة OpenAI أن يرتفع معدل استنزاف السيولة النقدية لديها ليصل إلى 45 مليار دولار في عام 2026، وفقاً لتقرير صادر عن The Information. وتدرس شركة الذكاء الاصطناعي بالتزامن الاستعانة بمركز بيانات تابع لشركة SB Energy لتشغيل معالجاتها المرتقبة 'Jalapeno'. ويسلط هذا الإنفاق الضخم الضوء على حجم رأس المال الهائل المطلوب للحفاظ على تدريب ونشر النماذج الرائدة."
+    "en": "SpaceX unveiled plans to launch up to $19 billion worth of Nvidia chips into space every year for its Starmind constellation. To meet power requirements, the company plans to purchase over 13,000 Bloom fuel cells for its ground and orbital infrastructure. However, local environmental air pollution rules could present regulatory hurdles.",
+    "ar": "كشفت سبيس إكس عن خطط لإطلاق رقائق من نيفيديا بقيمة تصل إلى 19 مليار دولار في الفضاء سنوياً لكوكبتها Starmind. ولمعالجة متطلبات الطاقة، تخطط الشركة لشراء أكثر من 13,000 خلية وقود من بلوم لبنيتها التحتية الأرضية والفضائية. ومع ذلك، قد تشكل لوائح تلوث الهواء المحلية عقبات تنظيمية."
    },
    "why": {
-    "en": "Accelerating cash burn rates raise questions about commercial sustainability and could force AI labs to seek alternative debt and structured financing vehicles.",
-    "ar": "يثير الارتفاع المتسارع في معدل حرق السيولة تساؤلات حول الاستدامة التجارية وقد يجبر مختبرات الذكاء الاصطناعي على اللجوء لأدوات تمويل مهيكلة وقروض بديلة."
+    "en": "Combining orbital satellite compute with top-tier hardware represents a massive new market segment for space infrastructure and high-performance chips.",
+    "ar": "يمثل دمج الحوسبة الفضائية مع العتاد المتقدم قطاعاً سوقياً جديداً وضخماً للبنية التحتية الفضائية ورقائق الحوسبة عالية الأداء."
    },
-   "label": "unconfirmed",
+   "label": "confirmed",
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
     },
     {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
     }
    ]
   },
   {
+   "score": 7,
    "title": {
-    "en": "Marvell Lifts Annual Guidance but Quarterly Revenue Target Leaves Investors Cautious",
-    "ar": "Marvell ترفع توقعاتها السنوية وتوجيهات الربع الحالي تثير حذر المستثمرين"
+    "en": "Marvell Shares Soften Following Weak Revenue Guidance",
+    "ar": "أسهم مارفيل تتراجع في أعقاب توجيهات إيرادات ضعيفة"
    },
    "body": {
-    "en": "Marvell Technology raised its full-year revenue outlook but issued current-quarter sales projections that fell short of the most optimistic Wall Street targets. Shares slipped following the release as traders evaluated whether artificial intelligence networking demand could be cooling. Market participants also monitored investor apprehension regarding Marvell's ongoing deal with Lumentum.",
-    "ar": "رفعت شركة Marvell Technology توقعات إيراداتها للعام بأكمله، لكنها قدمت أرقام مبيعات مستهدفة للربع الحالي جاءت دون أعلى تقديرات وول ستريت. وتراجعت الأسهم عقب الإعلان مع تقييم المتداولين لما إذا كان الطلب على شبكات الذكاء الاصطناعي بدأ يشهد تباطؤاً. كما راقب المتعاملون في السوق حذر المستثمرين بشأن صفقة Marvell الجارية مع Lumentum."
+    "en": "Marvell Technology raised its full-year outlook but issued current-quarter revenue guidance that fell below optimistic Wall Street expectations. The lower-than-anticipated forecast spurred investor concerns that custom AI hardware growth might experience short-term pacing issues. Shares pulled back slightly following the announcement.",
+    "ar": "رفعت شركة مارفيل تكنولوجي توقعاتها للعام كاملة لكنها أصدرت توجيهات إيرادات للربع الحالي جاءت أقل من التوقعات المتفائلة لوال ستريت. وأثارت هذه التوقعات الأقل من المتوقع مخاوف المستثمرين من احتمال تراجع وتيرة نمو عتاد الذكاء الاصطناعي المخصص على المدى القريب."
    },
    "why": {
-    "en": "Marvell's conservative quarterly forecast suggests market expectations for AI networking and custom chip sales are running ahead of actual quarterly execution.",
-    "ar": "تشير توقعات Marvell الفصلية الحذرة إلى أن تقديرات السوق لمبيعات رقائق وشبكات الذكاء الاصطناعي قد تكون متقدمة على وتيرة التنفيذ الفعلي."
+    "en": "Mixed guidance highlights that investor scrutiny on chipmaker revenue growth remains extremely high across the tech ecosystem.",
+    "ar": "تسلط التوجيهات المختلطة الضوء على أن تدقيق المستثمرين في نمو إيرادات شركات أشباه الموصلات يظل مرتفعاً للغاية عبر القطاع."
    },
    "label": "confirmed",
    "sources": [
@@ -663,97 +2824,61 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations"
     }
    ]
+  },
+  {
+   "score": 7,
+   "title": {
+    "en": "Microsoft Faces Potential $500 Million Revenue Impact From Outage",
+    "ar": "مايكروسوفت تواجه تأثيراً محتملاً على الإيرادات بقيمة 500 مليون دولار بسبب انقطاع الخدمة"
+   },
+   "body": {
+    "en": "A daylong outage affecting Microsoft Outlook could cost the company nearly $500 million in lost revenue and service credit compensations. Executives acknowledged that customer credits and service disruptions come amidst growing competition in workplace software. MSFT stock traded lower by 2.4% following the news.",
+    "ar": "قد يكلف انقطاع الخدمة الذي طال مايكروسوفت أوتلوك لمدة يوم كامل الشركة ما يقرب من 500 مليون دولار في شكل إيرادات مفقودة وتعويضات. واعتراف التنفيذيين بتعويضات العملاء وانقطاع الخدمة يأتي وسط منافسة متزايدة في برامج إنتاجية بيئة العمل. وانخفض سهم MSFT بنسبة 2.4% بعد هذه الأخبار."
+   },
+   "why": {
+    "en": "Cloud reliability disruptions create direct financial penalties and risk pushing corporate customers toward alternative productivity platforms.",
+    "ar": "تتسبب اضطرابات موثوقية السحابة في عقوبات مالية مباشرة وتخاطر بدفع عملاء المؤسسات نحو منصات إنتاجية بديلة."
+   },
+   "label": "single-source",
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+    }
+   ]
   }
  ],
  "also_noted": [
   {
+   "score": 6,
    "title": {
     "en": "Crypto",
     "ar": "العملات المشفرة"
    },
    "body": {
-    "en": "Total crypto market capitalization sank to a 52-week low of $2.19 trillion, down 31% from a year ago, as Bitcoin swung near $60,000 following record monthly spot ETF outflows of $6.2 billion in November. Separately, World Liberty Financial repaid all debt backed by its WLFI token to clear its Dolomite loan as the OCC prepares to examine its USD1 stablecoin.",
-    "ar": "هبطت القيمة السوقية الإجمالية للعملات المشفرة إلى أدنى مستوى في 52 أسبوعاً عند 2.19 تريليون دولار، بانخفاض 31% عن العام الماضي، بالتزامن مع تأرجح Bitcoin قرب 60,000 دولار إثر تدفقات خارجية صافية قياسية من صناديق المؤشرات بلغت 6.2 مليار دولار في نوفمبر. وفي سياق منفصل، سددت World Liberty Financial ديونها المدعومة برمز WLFI لتصفية قرض Dolomite وسط استعداد مكتب مراقب العملة لفحص عملتها المستقرة USD1."
+    "en": "Bitcoin spot ETFs recorded a monthly record net outflow of $6.2 billion in November. Separately, Binance used micro-transactions to deliver legal notices to hacker-linked addresses holding over $1.1 billion in stolen Bitcoin.",
+    "ar": "سجلت صناديق بيتكوين الاستثمارية التدفقات الخارجية الشهرية القياسية بقيمة 6.2 مليار دولار في نوفمبر. وعلى صعيد منفصل، استخدمت بينانس معاملات دقيقة لتسليم إشعارات قانونية لرقاع مرتبطة بقراصنة تحتفظ بأكثر من 1.1 مليار دولار من البيتكوين المسروق."
    },
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
     },
     {
      "name": "The Block",
      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
     }
    ]
   },
   {
-   "title": {
-    "en": "Space",
-    "ar": "الفضاء"
-   },
-   "body": {
-    "en": "SpaceX plans to launch $19 billion worth of chips into orbit annually for its Starmind constellation while deploying Bloom fuel cells for related data centers, as challenger Rocket Lab expands into satellite production.",
-    "ar": "تخطط SpaceX لإطلاق ما قيمته 19 مليار دولار من الرقائق إلى الفضاء سنوياً لكوكبة Starmind مع استخدام خلايا وقود Bloom لمراكز البيانات التابعة لها، بينما توسع منافستها Rocket Lab عملياتها لتشمل تصنيع الأقمار الصناعية."
-   },
-   "sources": [
-    {
-     "name": "Nikkei Asia (headlines)",
-     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Clean Energy",
-    "ar": "الطاقة النظيفة"
-   },
-   "body": {
-    "en": "Lithium-ion battery prices increased 5% this year due to tariffs and taxes, though costs remain down 92% since 2010. Separately, European venture fund Planet A launched a new $215 million fund to invest in early-stage societal and planet-friendly tech.",
-    "ar": "ارتفعت أسعار بطاريات أيونات الليثيوم بنسبة 5% هذا العام بسبب الرسوم الجمركية والضرائب، رغم أنها لا تزال منخفضة بنسبة 92% مقارنة بعام 2010. وفي سياق منفصل، أطلق صندوق رأس المال الجريء الأوروبي Planet A صندوقاً جديداً بقيمة 215 مليون دولار للاستثمار في التقنيات الناشئة الصديقة للمجتمع والبيئة."
-   },
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
-    }
-   ]
-  },
-  {
+   "score": 6,
    "title": {
     "en": "Gold Mining",
     "ar": "تعدين الذهب"
    },
    "body": {
-    "en": "Gold Fields sweetened its takeover offer for Australia's Northern Star Resources by lifting the cash portion, while Banyan placed a $2.3 billion valuation on its Yukon gold project ahead of planned 2027 assessment filings.",
-    "ar": "حسنت شركة Gold Fields عرض الاستحواذ المقدم لشركة Northern Star Resources الأسترالية عبر رفع الجزء النقدي، في حين قدرت Banyan مشروع الذهب التابع لها في إقليم يوكون بقيمة 2.3 مليار دولار قبل بدء إجراءات التقييم في 2027."
+    "en": "Gold Fields sweetened its takeover offer for Australia's Northern Star Resources by increasing the cash portion of its bid. In Canada, Banyan Gold released a $2.3 billion valuation assessment for its Yukon gold development project.",
+    "ar": "حسّنت جولد فيلدز عرض استحواذها على شركة نورثرن ستار ريسورسز الأسترالية من خلال زيادة المكون النقدي لعرضها. وفي كندا، نشرت بنيان جولد تقييماً بقيمة 2.3 مليار دولار لمشروع الذهب في يوكون."
    },
    "sources": [
     {
@@ -767,13 +2892,56 @@
    ]
   },
   {
+   "score": 5,
    "title": {
-    "en": "Quantum Computing",
-    "ar": "الحوسبة الكمية"
+    "en": "Clean Energy",
+    "ar": "الطاقة النظيفة"
    },
    "body": {
-    "en": "Quantized Technologies raised $5.5 million in seed financing for quantum networking infrastructure, while crypto exchanges assessed Anthropic's lattice cryptography research on cryptographic defenses.",
-    "ar": "جمعت شركة Quantized Technologies تمويلاً أولياً بقيمة 5.5 مليون دولار للبنية التحتية لشبكات الحوسبة الكمية، في حين قيّمت منصات العملات المشفرة أبحاث Anthropic حول التشفير الشبكي لتعزيز الدفاعات التشفيرية."
+    "en": "Lithium-ion battery prices increased 5% this year due to tariffs and taxation pressure, though prices remain down 92% since 2010. Separately, European gas reserves are declining at their fastest pace in a decade.",
+    "ar": "ارتفعت أسعار بطاريات الليثيوم أيون بنسبة 5% هذا العام بسبب التعريفات والضغوط الضريبية، رغم أنها تظل منخفضة بنسبة 92% منذ عام 2010. وفي الوقت نفسه، تتراجع احتياطيات الغاز الأوروبية بأسرع معدل منذ عقد."
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "title": {
+    "en": "Fintech",
+    "ar": "التكنولوجيا المالية"
+   },
+   "body": {
+    "en": "The US Senate Banking Committee advanced political nominees for the Securities and Exchange Commission to a full Senate vote, paving the way for regulatory policy changes.",
+    "ar": "وافقت لجنة المصارف في مجلس الشيوخ الأمريكي على إحالة المرشحين لهيئة الأوراق المالية والبورصات إلى تصويت المجلس بأكمله، مما يمهد الطريق لتغييرات في السياسات التنظيمية."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "title": {
+    "en": "Quantum Computing",
+    "ar": "الحوسبة الكمومية"
+   },
+   "body": {
+    "en": "Quantized Technologies raised $5.5 million in seed funding to expand quantum networking infrastructure. Meanwhile, major crypto firms responded to Anthropic's post-quantum lattice cryptography research, reassuring users that Bitcoin remains secure.",
+    "ar": "جمعت كوانتايزد تكنولوجيز 5.5 مليون دولار في تمويل أولي لتوسيع البنية التحتية للشبكات الكمومية. وفي الوقت نفسه، استجابت شركات مشفرة رئيسية لأبحاث أنثروبيك حول التشفير الكمومي مؤكدة أن بيتكوين تظل آمنة."
    },
    "sources": [
     {
@@ -787,18 +2955,19 @@
    ]
   },
   {
+   "score": 6,
    "title": {
-    "en": "Robotics",
-    "ar": "الروبوتات"
+    "en": "Space",
+    "ar": "الفضاء"
    },
    "body": {
-    "en": "China imposed export controls targeting its most advanced humanoid robots and underlying technologies to prevent overseas transfers.",
-    "ar": "فرضت الصين قيوداً على التصدير استهدفت الروبوتات الشبيهة بالبشر الأكثر تقدماً وتقنياتها الأساسية لمنع نقل التكنولوجيا إلى الخارج."
+    "en": "Rocket Lab announced an expansion from launch services into full satellite manufacturing capabilities, positioning itself to capture broader commercial and military space hardware supply contracts.",
+    "ar": "أعلنت روكيت لاب توسيع خدماتها من الإطلاق إلى قدرات تصنيع الأقمار الصناعية الكاملة، مما يضعها في موقع متميز للفوز بعقود توريد العتاد الفضائي التجاري والعسكري."
    },
    "sources": [
     {
-     "name": "CNBC Finance",
-     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
     }
    ]
   }
@@ -807,13 +2976,13 @@
  "figures": [],
  "movers": [
   {
-   "ticker": "TSLA",
-   "pct": 2.6
+   "ticker": "MSFT",
+   "pct": -2.4
   }
  ],
  "movers_note": {
-  "en": "Prices from Yahoo Finance at 10:49 Riyadh time, against the previous close. They move during the day.",
-  "ar": "الأسعار من Yahoo Finance عند 10:49 بتوقيت الرياض، مقارنة بالإغلاق السابق، وتتغير خلال اليوم."
+  "en": "Prices from Yahoo Finance at 10:58 Riyadh time, against the previous close. They move during the day.",
+  "ar": "الأسعار من Yahoo Finance عند 10:58 بتوقيت الرياض، مقارنة بالإغلاق السابق، وتتغير خلال اليوم."
  },
  "feeds_report": {
   "worked": [
@@ -861,7 +3030,6 @@
    "Yahoo Finance ENPH: HTTPError HTTP Error 429: Too Many Requests",
    "Yahoo Finance ASML: HTTPError HTTP Error 429: Too Many Requests",
    "Yahoo Finance AVGO: HTTPError HTTP Error 429: Too Many Requests",
-   "Yahoo Finance BTCUSD: HTTPError HTTP Error 429: Too Many Requests",
    "Yahoo Finance MU: HTTPError HTTP Error 429: Too Many Requests",
    "Yahoo Finance QCOM: HTTPError HTTP Error 429: Too Many Requests",
    "Yahoo Finance MRVL: HTTPError HTTP Error 429: Too Many Requests",
@@ -877,10 +3045,10 @@
   "ar": "الأربعاء 2 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"
  },
  "last_updated": {
-  "en": "Last updated 10:49 AM Riyadh",
-  "ar": "آخر تحديث 10:49 صباحاً بتوقيت الرياض"
+  "en": "Last updated 10:58 AM Riyadh",
+  "ar": "آخر تحديث 10:58 صباحاً بتوقيت الرياض"
  },
- "made_by": "gemini / gemini-3.8-flash",
+ "made_by": "gemini / gemini-3.6-flash",
  "trusted_sources": [
   {
    "name": "Reuters",
@@ -1093,7 +3261,7 @@
   }
  ],
  "roundup_date": "2026-12-02",
- "updated_at": "2026-12-02T07:49:26+00:00",
+ "updated_at": "2026-12-02T07:58:23+00:00",
  "mode": "roundup",
  "watchlist_source": "TradingView"
 }
