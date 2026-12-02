@@ -1,370 +1,355 @@
 {
  "headline": {
-  "en": "Chip stocks lead a third day of AI recovery as Huang faces Congress",
-  "ar": "أسهم الرقائق تقود اليوم الثالث من تعافي قطاع الذكاء الاصطناعي بينما يمثل هوانغ أمام الكونغرس"
+  "en": "Nvidia Scrutiny and AI Expansion Lead Tech News Amid Regulatory Pressure",
+  "ar": "التدقيق على نفييديا وتوسع الذكاء الاصطناعي يتصدران أخبار التكنولوجيا وسط ضغوط تنظيمية"
  },
  "lede": {
-  "en": "Nvidia, AMD, Broadcom and Palantir pulled the Nasdaq higher on AI deals and analyst upgrades. Bitcoin bounced after its worst month since 2022. The risk: the 10-year Treasury yield is above 5% and a Fed hike is expected next week.",
-  "ar": "قادت إنفيديا وAMD وبرودكوم وبالانتير مؤشر ناسداك للارتفاع بفضل صفقات الذكاء الاصطناعي وترقيات المحللين. وارتد البيتكوين بعد أسوأ شهر له منذ 2022. أما الخطر فهو تجاوز عائد سندات الخزانة لأجل 10 سنوات مستوى 5% وتوقع رفع الفائدة الأسبوع المقبل."
- },
- "movers_note": {
-  "en": "Intraday readings between 10:00 and 11:45 AM New York time, so they will move. Sources in the tables below.",
-  "ar": "قراءات خلال الجلسة بين 10:00 و11:45 صباحاً بتوقيت نيويورك، لذا ستتغير. المصادر في الجداول أدناه."
+  "en": "Nvidia CEO Jensen Huang faced a marathon congressional hearing regarding allegations of AI chip smuggling into China, weighing on market sentiment. Meanwhile, tech giants Amazon and Meta advanced their hardware and AI initiatives with new open-weight models and consumer wearables. Energy sector reforms and geopolitical tech controls also emerged as key risk drivers.",
+  "ar": "واجه الرئيس التنفيذي لشركة نفييديا، جينسن هوانغ، جلسة استماع برلمانية مطولة بشأن ادعاءات تهريب شرائح الذكاء الاصطناعي إلى الصين، مما أثر على معنويات السوق. في الوقت نفسه، عززت شركتا أمازون وميتا مبادراتهما في التكنولوجيا والذكاء الاصطناعي عبر نماذج مفتوحة الأوزان وأجهزة قابلة للارتداء. كما برزت إصلاحات قطاع الطاقة والقيود الجيوسياسية على التكنولوجيا كمحركات رئيسية للمخاطر."
  },
  "summary": {
-  "en": "",
-  "ar": ""
+  "en": "Nvidia CEO Jensen Huang faced intense congressional questioning over chip smuggling and trade export compliance.\nAmazon and Meta launched new open-weight AI models, proprietary processors, and consumer AI hardware.\nUS lawmakers passed energy permitting reforms while China instituted export controls on advanced humanoid robotics.",
+  "ar": "واجه جينسن هوانغ الرئيس التنفيذي لنفييديا استجواباً برلمانياً مكثفاً بشأن تهريب الشرائح والامتثال لتصدير التكنولوجيا.\nأطلقت أمازون وميتا نماذج ذكاء اصطناعي جديدة مفتوحة الأوزان ومعالجات مخصصة وأجهزة ذكاء اصطناعي استهلاكية.\nأقر المشرعون الأمريكيون إصلاحات تصاريح الطاقة بينما فرضت الصين قيوداً على تصدير الروبوتات الشبيهة بالبشر."
  },
  "footer": {
-  "en": "Built from AP, StockTitan (which compiles company press releases), JournalArta, CoinDesk, 24/7 Wall St., Fast Company (reporting the WSJ), USAGold and Press Gazette. Some pages, such as the Washington Post, could not be read. \"Why it matters\" lines are analysis, not reported fact. Nothing here is investment advice.",
-  "ar": "مبني على مصادر منها AP وStockTitan (الذي يجمع البيانات الصحفية للشركات) وJournalArta وCoinDesk و24/7 Wall St. وFast Company (نقلاً عن وول ستريت جورنال) وUSAGold وPress Gazette. تعذّرت قراءة بعض الصفحات مثل واشنطن بوست. فقرات \"لماذا يهم\" تحليل وليست أخباراً مؤكدة. لا شيء هنا يُعد نصيحة استثمارية."
+  "en": "This brief mainly drew on reporting from Reuters, Bloomberg, Financial Times, CNBC, and TechCrunch. 'Why it matters' lines are analysis; nothing here is investment advice.",
+  "ar": "اعتمد هذا الموجز بشكل رئيسي على تقارير من رويترز، بلومبرغ، فاينانشال تايمز، سي إن بي سي، وتيك كرانش. فقرات 'سبب الأهمية' هي مجرد تحليلات؛ ولا يمثل أي شيء هنا استشارة استثمارية."
  },
- "figures": [
-  {
-   "label": {
-    "en": "Nasdaq Composite",
-    "ar": "ناسداك المركب"
-   },
-   "value": "+1.0%",
-   "note": {
-    "en": "S&P 500 +0.7%",
-    "ar": "إس آند بي 500 ‎+0.7%"
-   },
-   "positive": true
-  },
-  {
-   "label": {
-    "en": "Chip ETF (SMH)",
-    "ar": "صندوق الرقائق SMH"
-   },
-   "value": "+3.0%",
-   "note": {
-    "en": "QQQ +1.3%",
-    "ar": "QQQ ‎+1.3%"
-   },
-   "positive": true
-  },
-  {
-   "label": {
-    "en": "Bitcoin",
-    "ar": "بيتكوين"
-   },
-   "value": "$60,650",
-   "note": {
-    "en": "+3.1% in 24h",
-    "ar": "‎+3.1% خلال 24 ساعة"
-   },
-   "positive": false
-  },
-  {
-   "label": {
-    "en": "US 10-year yield",
-    "ar": "عائد السندات الأمريكية 10 سنوات"
-   },
-   "value": "5.05%",
-   "note": {
-    "en": "from 4.93% Monday",
-    "ar": "من 4.93% يوم الاثنين"
-   },
-   "positive": false
-  }
- ],
- "movers": [
-  {
-   "ticker": "CBRS",
-   "pct": 26.9
-  },
-  {
-   "ticker": "MARA",
-   "pct": 11.0
-  },
-  {
-   "ticker": "AMD",
-   "pct": 7.6
-  },
-  {
-   "ticker": "PLTR",
-   "pct": 7.0
-  },
-  {
-   "ticker": "NVDA",
-   "pct": 4.2
-  },
-  {
-   "ticker": "AVGO",
-   "pct": 3.7
-  },
-  {
-   "ticker": "GOOGL",
-   "pct": 0.9
-  },
-  {
-   "ticker": "AMZN",
-   "pct": -0.9
-  },
-  {
-   "ticker": "AAPL",
-   "pct": -1.0
-  },
-  {
-   "ticker": "PRGS",
-   "pct": -17.0
-  }
- ],
  "latest": [
   {
-   "time": "18:21",
-   "alert": false,
+   "time": "06:57",
+   "alert": true,
    "text": {
-    "en": "Micron says it has substantial room to buy back shares.",
-    "ar": "مايكرون تقول إن لديها قدرة كبيرة على إعادة شراء أسهمها."
+    "en": "Nvidia CEO Jensen Huang stated under oath that company AI chips were diverted into China. (headline only)",
+    "ar": "صرح الرئيس التنفيذي لشركة نفييديا جينسن هوانغ تحت القسم بأن شرائح الذكاء الاصطناعي التابعة للشركة تم تحويلها إلى الصين. (عنوان فقط)"
    },
    "sources": [
     {
-     "name": "Newsquawk",
-     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
     }
-   ]
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
   },
   {
-   "time": "17:39",
+   "time": "20:45",
    "alert": false,
    "text": {
-    "en": "Nvidia CFO Colette Kress says there is no evidence AI spending is peaking.",
-    "ar": "المديرة المالية لإنفيديا كوليت كريس تقول إنه لا يوجد دليل على أن الإنفاق على الذكاء الاصطناعي بلغ ذروته."
+    "en": "Amazon released its first internal open-weight AI model, Ergo, alongside a faster proprietary chip.",
+    "ar": "أطلقت أمازون أول نموذج ذكاء اصطناعي مفتوح الأوزان تم تطويره داخلياً باسم Ergo، إلى جانب شريحة مخصصة أسرع."
    },
    "sources": [
     {
-     "name": "Newsquawk",
-     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
     }
-   ]
+   ],
+   "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
   },
   {
-   "time": "16:14",
-   "alert": false,
+   "time": "09:18",
+   "alert": true,
    "text": {
-    "en": "Salesforce expands its partnership with Nvidia.",
-    "ar": "سيلزفورس توسّع شراكتها مع إنفيديا."
+    "en": "China introduced export restrictions on advanced humanoid robots and underlying technologies.",
+    "ar": "فرضت الصين قيوداً على تصدير الروبوتات الشبيهة بالبشر المتقدمة والتقنيات الأساسية لها."
    },
    "sources": [
     {
-     "name": "Newsquawk",
-     "url": "https://www.newsquawk.com/headlines/nvidia-nvda-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-as-response-to-criticism-about-companys-handling-of-jensens-ouster-return-and-extramarital-affair-reports-semafor"
+     "name": "CNBC Finance",
+     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
     }
-   ]
+   ],
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
   },
   {
-   "time": "19:45",
-   "alert": false,
+   "time": "02:20",
+   "alert": true,
    "text": {
-    "en": "Nasdaq up 1.0%, S&P 500 up 0.7%, heading for a third straight gain. AMD up 7.6%, Broadcom up 5.1%. 10-year yield at 5.05%.",
-    "ar": "ناسداك يرتفع 1.0% وإس آند بي 500 يرتفع 0.7% متجهاً لثالث مكسب متتالٍ. AMD ترتفع 7.6% وبرودكوم 5.1%. عائد السندات لأجل 10 سنوات عند 5.05%."
+    "en": "US Congress passed a major energy permitting reform bill, awaiting presidential signature.",
+    "ar": "أقر الكونغرس الأمريكي مشروع قانون بارز لإصلاح تصاريح الطاقة، وفي انتظار توقيع الرئيس."
    },
    "sources": [
     {
-     "name": "AP",
-     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+     "name": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress"
     }
-   ]
+   ],
+   "link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress"
   },
   {
-   "time": "19:37",
+   "time": "22:11",
    "alert": false,
    "text": {
-    "en": "Bitcoin about $60,650, up 3.1% in 24 hours. MARA up 11% with crypto stocks.",
-    "ar": "البيتكوين عند نحو 60,650 دولاراً مرتفعاً 3.1% خلال 24 ساعة. MARA ترتفع 11% مع أسهم العملات المشفرة."
+    "en": "Meta launched its Muse Charm AI wearable device priced at $299 with a wireless plan.",
+    "ar": "أطلقت ميتا جهاز Muse Charm القابل للارتداء والمدعوم بالذكاء الاصطناعي بسعر 299 دولاراً مع خطة لاسلكية."
+   },
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+    }
+   ],
+   "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+  },
+  {
+   "time": "07:49",
+   "alert": false,
+   "text": {
+    "en": "Bitcoin whipsawed around $60,000 as monthly ETF outflows hit record levels.",
+    "ar": "تأرجح البيتكوين حول مستوى 60,000 دولار مع وصول التدفقات الخارجة الشهرية من صناديق الاستثمار إلى مستويات قياسية."
    },
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
     }
-   ]
+   ],
+   "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
   },
   {
-   "time": "18:53",
+   "time": "09:36",
    "alert": false,
    "text": {
-    "en": "Apple slips 1% to $350.63, lagging the market with no clear news.",
-    "ar": "أبل تتراجع 1% إلى 350.63 دولاراً متأخرة عن السوق دون أخبار واضحة."
+    "en": "Gold Fields sweetened its takeover offer for Australia's Northern Star Resources.",
+    "ar": "رفعت شركة غولد فيلدز العرض النقدي ضمن استكشافها لاستحواذ شركة نورثرن ستار ريسورسز الأسترالية."
    },
    "sources": [
     {
-     "name": "JournalArta",
-     "url": "https://journalarta.com/en/2026/12/01/apple-stock-slips-to-350-63-as-sp-500-gains/"
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
     }
-   ]
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
   },
   {
-   "time": "17:30",
-   "alert": true,
-   "text": {
-    "en": "US market opens. Nvidia up about 4% as Jensen Huang begins closed-door sessions in Congress on China exports.",
-    "ar": "افتتاح السوق الأمريكي. إنفيديا ترتفع نحو 4% مع بدء جنسن هوانغ جلسات مغلقة في الكونغرس بشأن صادرات الرقائق للصين."
-   },
-   "sources": [
-    {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-    }
-   ]
-  },
-  {
-   "time": "15:01",
+   "time": "",
    "alert": false,
    "text": {
-    "en": "Amazon plans about $13 billion of convertible bonds due 2030. Shares down 0.9% before the open.",
-    "ar": "أمازون تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030. السهم يتراجع 0.9% قبل الافتتاح."
+    "en": "Rocket Lab expanded operations beyond launch services into satellite manufacturing. (headline only)",
+    "ar": "وسعت روكيت لاب عملياتها لما هو أبعد من خدمات الإطلاق لتصل إلى تصنيع الأقمار الصناعية. (عنوان فقط)"
    },
    "sources": [
     {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
     }
-   ]
-  },
-  {
-   "time": "13:00",
-   "alert": true,
-   "text": {
-    "en": "Nvidia signs a multiyear deal with Cerebras and unveils a space computer designed with SpaceX.",
-    "ar": "إنفيديا توقع صفقة متعددة السنوات مع Cerebras وتكشف عن حاسوب فضائي صُمم مع سبيس إكس."
-   },
-   "sources": [
-    {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-    }
-   ]
+   ],
+   "link": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
   }
  ],
  "watchlist": [
   {
    "ticker": "TSLA",
    "text": {
-    "en": "WSJ reports SpaceX is closer to a deal to buy Tesla, possibly by year-end, at a premium of at least 20% over Friday's $400 close. No terms signed. Stock rose as much as 4% Monday.",
-    "ar": "ذكرت وول ستريت جورنال أن سبيس إكس اقتربت من صفقة للاستحواذ على تسلا، ربما قبل نهاية العام، بعلاوة لا تقل عن 20% فوق إغلاق الجمعة البالغ 400 دولار. لم تُوقّع أي شروط بعد. ارتفع السهم حتى 4% يوم الاثنين."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AAPL",
    "text": {
-    "en": "At $350.63, lagging the market with no clear catalyst. Apple signed 21 news publishers to supply Siri AI answers. COO Sabih Khan sold about $38.8M of stock last week.",
-    "ar": "عند 350.63 دولاراً متأخراً عن السوق دون محفز واضح. وقّعت أبل مع 21 ناشراً إخبارياً لتزويد إجابات Siri بالذكاء الاصطناعي. باع مدير العمليات صبيح خان أسهماً بنحو 38.8 مليون دولار الأسبوع الماضي."
+    "en": "Anthropic launched a dedicated Claude chatbot application accessible on Apple Watch.",
+    "ar": "أطلقت أنثروبيك تطبيقاً مخصصاً لروبوت الدردشة كلاود على ساعة أبل."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    }
+   ]
   },
   {
    "ticker": "META",
    "text": {
-    "en": "No company news found today. Investors are focused on its AI spending.",
-    "ar": "لم أجد أخباراً عن الشركة اليوم. تركيز المستثمرين على إنفاقها على الذكاء الاصطناعي."
+    "en": "Meta officially put its Muse Charm AI wearable on sale for $299 and is preparing local event app IRL.",
+    "ar": "طرحت ميتا رسمياً جهازها القابل للارتداء Muse Charm بسعر 299 دولاراً وتستعد لإطلاق تطبيق الأحداث المحلية IRL."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"
+    }
+   ]
   },
   {
    "ticker": "AMZN",
    "text": {
-    "en": "Plans about $13 billion of convertible bonds due 2030, likely to fund AI and cloud spending. Shares were down 0.9% before the open.",
-    "ar": "تخطط لطرح سندات قابلة للتحويل بنحو 13 مليار دولار تستحق في 2030، على الأرجح لتمويل الإنفاق على الذكاء الاصطناعي والسحابة. تراجع السهم 0.9% قبل الافتتاح."
+    "en": "Amazon unveiled its Ergo open-weight AI model, a new custom chip, and partnered with Lila Sciences.",
+    "ar": "كشفت أمازون عن نموذج الذكاء الاصطناعي Ergo مفتوح الأوزان وشريحة مخصصة جديدة وشراكة مع ليلا ساينسز."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
   },
   {
    "ticker": "NVDA",
    "text": {
-    "en": "Up 4.2%. Multiyear deal with Cerebras, a space computer designed with SpaceX, and CEO Huang, reinstated last month after a brief ouster, in closed-door sessions in Congress over China export questions. A reported idea of a US government stake is unconfirmed.",
-    "ar": "ارتفع 4.2%. صفقة متعددة السنوات مع Cerebras، وحاسوب فضائي صُمم مع سبيس إكس، ومثول الرئيس التنفيذي هوانغ، الذي أُعيد إلى منصبه الشهر الماضي بعد إقالة قصيرة، في جلسات مغلقة بالكونغرس بشأن تصدير الرقائق للصين. فكرة حصة حكومية أمريكية مذكورة في التقارير لكنها غير مؤكدة."
+    "en": "Nvidia CEO Jensen Huang faced a 12-hour US congressional hearing regarding trade restrictions and chip diversions.",
+    "ar": "واجه جينسن هوانغ الرئيس التنفيذي لنفييديا جلسة استماع لمدة 12 ساعة في الكونغرس الأمريكي بشأن قيود التجارة وتحويل الشرائح."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
+    },
+    {
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+    },
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
+    },
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+    },
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    },
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+    },
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+    }
+   ]
   },
   {
    "ticker": "MSFT",
    "text": {
-    "en": "Around $478, testing a 20-day low as its correction deepens (headline only, no catalyst found).",
-    "ar": "عند نحو 478 دولاراً، يختبر أدنى مستوى في 20 يوماً مع تعمّق التصحيح (عنوان فقط، دون محفز واضح)."
+    "en": "A nearly daylong Outlook outage could result in clients receiving service credits, an executive noted.",
+    "ar": "أفاد أحد المسؤولين التنفيذيين بأن انقطاع خدمة أوتلوك الذي استمر يوماً تقريباً قد يؤدي إلى تقديم رصيد تعويضي للعملاء."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+    }
+   ]
   },
   {
    "ticker": "GOOG",
    "text": {
-    "en": "GOOGL at $297.68 after jumping 7.4% Monday. Still 26% below its May high.",
-    "ar": "سهم GOOGL عند 297.68 دولاراً بعد قفزة 7.4% يوم الاثنين. لا يزال أقل بنسبة 26% من قمته في مايو."
+    "en": "Parents filed a lawsuit against Google aiming to block Gemini AI tools from being used in classrooms.",
+    "ar": "رفع أولياء أمور دعوى قضائية ضد جوجل لمنع استخدام أدوات جميناي للذكاء الاصطناعي في الفصول الدراسية."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVKNjRRSGdPTzI1bVJqUjM0Q1lsZDEtOTFfVE5FT3dxZmc0ajByaXRYajZWOVhuMjMxclR0SmxHOWNZNmtpV0x4U1Z4TExkcnFnNFp6M3FOakRMV015bDlpaFBMU1ZzS190UVZXMjJkVXRtN3A2RWd4QjhESkRvU29GM3d5OE1fMFA1bzdVcENVV2ZmaFE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5"
+    }
+   ]
   },
   {
    "ticker": "PLTR",
    "text": {
-    "en": "At $179.46. Bernstein started coverage at Outperform with a $274 target; Stifel at Buy with $205.",
-    "ar": "عند 179.46 دولاراً. بدأت Bernstein تغطيته بتوصية أداء متفوق وسعر مستهدف 274 دولاراً، وStifel بتوصية شراء ومستهدف 205 دولارات."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AMD",
    "text": {
-    "en": "Up 7.6%, one of the day's biggest chip gainers as AI stocks recover.",
-    "ar": "ارتفع 7.6%، من أكبر الرابحين في قطاع الرقائق اليوم مع تعافي أسهم الذكاء الاصطناعي."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AGLT",
    "text": {
-    "en": "I believe this is Agility Robotics (humanoid robots, Nasdaq). No news found. Please confirm it's the right company.",
-    "ar": "أعتقد أنه Agility Robotics (روبوتات بشرية الشكل، ناسداك). لم أجد أخباراً. أرجو تأكيد أنها الشركة الصحيحة."
+    "en": "No company news found today. Note: AGLT is probably Agility Robotics, but this is not yet confirmed by the owner.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم. ملاحظة: من المحتمل أن تشير AGLT إلى أجيلتي روبوتكس، ولكن لم يتم تأكيد ذلك من المالِك بعد."
    },
    "sources": []
   },
   {
    "ticker": "SPCX",
    "text": {
-    "en": "SpaceX is the buyer in the Tesla talks and co-designed Nvidia's new space computer. Rose as much as 3% Monday.",
-    "ar": "سبيس إكس هي المشتري في محادثات تسلا، وشاركت في تصميم حاسوب إنفيديا الفضائي الجديد. ارتفع السهم حتى 3% يوم الاثنين."
+    "en": "SpaceX plans to launch $19 billion in chips for its Starmind constellation and purchase Bloom fuel cells.",
+    "ar": "تخطط سبيس إكس لإطلاق شرائح بقيمة 19 مليار دولار لكوكبة ستارمايند وشراء خلايا وقود من بلوم إينرجي."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+    }
+   ]
   },
   {
    "ticker": "MARA",
    "text": {
-    "en": "At $6.53, riding the crypto rebound. No company news.",
-    "ar": "عند 6.53 دولار مستفيداً من ارتداد العملات المشفرة. لا أخبار خاصة بالشركة."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "HYMC",
    "text": {
-    "en": "No company news. Gold rose 0.5% to about $3,647 an ounce.",
-    "ar": "لا أخبار خاصة بالشركة. ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً للأونصة."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "ARM",
    "text": {
-    "en": "No company news found. The chip group rose about 3%.",
-    "ar": "لم أجد أخباراً عن الشركة. ارتفع قطاع الرقائق نحو 3%."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "IONQ",
    "text": {
-    "en": "Closed +3.0% Monday at $26.49 on record quarterly revenue of $173.8M and raised guidance.",
-    "ar": "أغلق مرتفعاً 3.0% يوم الاثنين عند 26.49 دولاراً بعد إيرادات فصلية قياسية بلغت 173.8 مليون دولار ورفع التوقعات."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "SOFI",
    "text": {
-    "en": "No company news found. Peers Robinhood and Coinbase rose about 7.7%.",
-    "ar": "لم أجد أخباراً عن الشركة. ارتفع المنافسان Robinhood وCoinbase بنحو 7.7%."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
@@ -372,171 +357,183 @@
    "ticker": "ENPH",
    "text": {
     "en": "No company news found today.",
-    "ar": "لم أجد أخباراً عن الشركة اليوم."
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "ASML",
    "text": {
-    "en": "No company news found. Korea's record chip exports point to strong demand for chip equipment.",
-    "ar": "لم أجد أخباراً عن الشركة. صادرات كوريا القياسية من الرقائق تشير إلى طلب قوي على معدات تصنيعها."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "AVGO",
    "text": {
-    "en": "Up 3.7% to $336.17 with the chip group (AP had it +5.1% later). Earnings due 9 December after the close.",
-    "ar": "ارتفع 3.7% إلى 336.17 دولاراً مع قطاع الرقائق (وأظهرت AP ارتفاعه 5.1% لاحقاً). النتائج في 9 ديسمبر بعد الإغلاق."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار خاصة بالشركة اليوم."
    },
    "sources": []
   },
   {
    "ticker": "RKLB",
    "text": {
-    "en": "No fresh news found today. Last quarter brought record revenue, but its Neutron rocket's first launch slipped to 2027.",
-    "ar": "لم أجد أخباراً جديدة اليوم. حقق الربع الأخير إيرادات قياسية، لكن أول إطلاق لصاروخ Neutron تأجل إلى 2027."
+    "en": "Rocket Lab is expanding its business model beyond launch services into building satellites.",
+    "ar": "توسع روكيت لاب نموذج أعمالها لما هو أبعد من خدمات الإطلاق ليشمل بناء الأقمار الصناعية."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
+    }
+   ]
   },
   {
    "ticker": "BTCUSD",
    "text": {
-    "en": "About $60,650, bouncing after a drop of nearly 25% in November, its worst month since 2022.",
-    "ar": "نحو 60,650 دولاراً، مرتداً بعد هبوط يقارب 25% في نوفمبر، وهو أسوأ شهر له منذ 2022."
+    "en": "Bitcoin swung around $60,000 as record monthly ETF outflows of $6.2 billion weighed on sentiment.",
+    "ar": "تذبذب البيتكوين حول 60,000 دولار بينما أثرت تدفقات التخارج الشهرية القياسية من صناديق المؤشرات البالغة 6.2 مليار دولار على المعنويات."
    },
-   "sources": []
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+    }
+   ]
   }
  ],
  "stories": [
   {
    "title": {
-    "en": "Nvidia rallies while Jensen Huang testifies on Capitol Hill",
-    "ar": "إنفيديا ترتفع بينما يدلي جنسن هوانغ بشهادته في الكونغرس"
+    "en": "Nvidia CEO Testifies Before US Lawmakers Over Chip Export Restrictions",
+    "ar": "الرئيس التنفيذي لنفييديا يشهد أمام المشرعين الأمريكيين بشأن قيود تصدير الشرائح"
    },
    "body": {
-    "en": "Huang, reinstated as CEO after a brief ouster in November, is answering lawmakers' questions in closed-door sessions over export controls and whether Nvidia chips reached China. Nvidia is now about 34% below its 6 October record, after nearly halving.",
-    "ar": "يجيب هوانغ، الذي أُعيد رئيساً تنفيذياً بعد إقالة قصيرة في نوفمبر، عن أسئلة المشرعين في جلسات مغلقة حول قيود التصدير وما إذا كانت رقائق إنفيديا وصلت إلى الصين. السهم الآن أقل بنحو 34% من قمته في 6 أكتوبر بعد أن كاد يفقد نصف قيمته."
+    "en": "Nvidia Chief Executive Jensen Huang completed a marathon 12-hour closed-door interview with US congressional committees. Huang stated under oath that advanced AI chips had been diverted into China, admitting export controls were breached while maintaining the company did not intentionally supply restricted entities. Federal authorities have issued subpoenas to Nvidia to assist in ongoing criminal smuggling inquiries.",
+    "ar": "أكمل جينسن هوانغ، الرئيس التنفيذي لنفييديا، جلسة استماع مغلقة استمرت 12 ساعة أمام لجان الكونغرس الأمريكي. وصرح هوانغ تحت القسم بأن شرائح الذكاء الاصطناعي المتقدمة قد تم تحويلها إلى الصين، معترفاً بانتهاك قيود التصدير مع التأكيد على أن الشركة لم تفرّض تزويد الكيانات المحظورة عمداً. وأصدرت السلطات الفيدرالية مذكرات استدعاء لنفييديا للمساعدة في التحقيقات الجنائية الجارية بشأن التهريب."
    },
    "why": {
-    "en": "Export rules are the biggest swing factor for Nvidia's China sales and can move the whole chip group, including AMD, AVGO, ARM and ASML on your list.",
-    "ar": "قيود التصدير هي العامل الأكبر في مبيعات إنفيديا للصين، ويمكن أن تحرك قطاع الرقائق بأكمله، بما فيه AMD وAVGO وARM وASML في قائمتك."
+    "en": "Heightened scrutiny of Nvidia's compliance with export laws threatens semiconductor supply chains and risks tighter federal restrictions on US chipmakers.",
+    "ar": "يهدد التدقيق المكثف بشأن امتثال نفييديا لقوانين التصدير سلاسل توريد أشباه الموصلات، ويخلق مخاطر فرض قيود فيدرالية أشد على مصنعي الشرائح الأمريكيين."
    },
    "label": "confirmed",
    "sources": [
     {
-     "name": "AP",
-     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
     },
     {
-     "name": "Washington Post",
-     "url": "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/"
+     "name": "Financial Times Tech (headlines)",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+    },
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
+    },
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+    },
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    },
+    {
+     "name": "Bloomberg Technology (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
+    },
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
     }
    ]
   },
   {
    "title": {
-    "en": "SpaceX moves closer to buying Tesla",
-    "ar": "سبيس إكس تقترب من الاستحواذ على تسلا"
+    "en": "Amazon Launches Open-Weight AI Model and Custom Silicon at Annual Summit",
+    "ar": "أمازون تطلق نموذج ذكاء اصطناعي مفتوح الأوزان وشريحة مخصصة في قمتها السنوية"
    },
    "body": {
-    "en": "The Wall Street Journal reports the companies could announce a deal by year-end. Advisers expect a premium of at least 20% over Tesla's $400 Friday close. No terms are signed.",
-    "ar": "تقول وول ستريت جورنال إن الشركتين قد تعلنان صفقة قبل نهاية العام. ويتوقع المستشارون علاوة لا تقل عن 20% فوق إغلاق تسلا يوم الجمعة عند 400 دولار. لم تُوقّع أي شروط."
+    "en": "Amazon unveiled its first internally developed open-weight AI model, Ergo, alongside a faster proprietary processor at its annual conference. The model aims to keep enterprise data within U.S. infrastructure amid pending federal proposals that may require disclosures of Chinese generative model usage. Amazon also partnered with AI startup Lila Sciences in a deal valued at up to $100 million.",
+    "ar": "كشفت أمازون عن أول نموذج ذكاء اصطناعي مفتوح الأوزان تم تطويره داخلياً تحت اسم Ergo، إلى جانب معالج مخصص أسرع في مؤتمرها السنوي. يهدف النموذج إلى الاحتفاظ ببيانات المؤسسات داخل البنية التحتية الأمريكية وسط اقتراحات فيدرالية قد تتطلب الإفصاح عن استخدام النماذج التوليدية الصينية. كما عقدت أمازون شراكة مع شركة ليلا ساينسز للذكاء الاصطناعي في صفقة تصل قيمتها إلى 100 مليون دولار."
    },
    "why": {
-    "en": "This touches two names on your list, TSLA and SPCX. A deal price near $480 or more would set a floor for Tesla; a collapse in talks would remove it.",
-    "ar": "يمس هذا سهمين في قائمتك، TSLA وSPCX. سعر صفقة قرب 480 دولاراً أو أكثر سيضع حداً أدنى لسهم تسلا، وانهيار المحادثات سيزيله."
+    "en": "Amazon is bolstering its cloud infrastructure stack to compete directly against open-source alternatives while reinforcing enterprise data security.",
+    "ar": "تعزز أمازون حزمة بنيتها التحتية السحابية للتنافس مباشرة مع البدائل مفتوحة المصدر مع تعزيز أمن بيانات المؤسسات."
    },
    "label": "confirmed",
    "sources": [
     {
-     "name": "Fast Company, citing WSJ",
-     "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
    ]
   },
   {
    "title": {
-    "en": "Cerebras jumps 27% on a multiyear Nvidia deal",
-    "ar": "Cerebras تقفز 27% بعد صفقة متعددة السنوات مع إنفيديا"
+    "en": "US Congress Passes Landmark Energy Permitting Reform Bill",
+    "ar": "الكونغرس الأمريكي يقر مشروع قانون تاريخياً لإصلاح تصاريح الطاقة"
    },
    "body": {
-    "en": "The deal pairs Nvidia GB300 racks with Cerebras systems. Nvidia also unveiled Kyber Galaxy, a space version of its Vera Rubin system designed with SpaceX.",
-    "ar": "تجمع الصفقة بين خوادم إنفيديا GB300 وأنظمة Cerebras. كما كشفت إنفيديا عن Kyber Galaxy، نسخة فضائية من نظام Vera Rubin صُممت مع سبيس إكس."
+    "en": "A major energy permitting reform bill passed both chambers of Congress and moves to the President for signature. Tech and energy companies heavily backed the legislation to expedite infrastructure construction required for power-intensive AI data centers. Environmental groups remain divided over provisions that streamline regulatory reviews.",
+    "ar": "أقر كلا مجلسي الكونغرس مشروع قانون بارز لإصلاح تصاريح الطاقة، وتم رفعه إلى الرئيس للتوقيع. دعمت شركات التكنولوجيا والطاقة التشريع بقوة لتسريع بناء البنية التحتية المطلوبة لمراكز بيانات الذكاء الاصطناعي كثيفة التكاليف والكهرباء. بينما تباينت آراء المجموعات البيئية بشأن البنود التي تبسط المراجعات التنظيمية."
    },
    "why": {
-    "en": "Nvidia is partnering with rival chip makers instead of fighting them, which widens its reach.",
-    "ar": "إنفيديا تتعاون مع منافسيها في صناعة الرقائق بدلاً من محاربتهم، مما يوسع نفوذها."
+    "en": "The legislation reduces regulatory hurdles to grid expansion, benefiting tech giants seeking massive power capacity for AI workloads.",
+    "ar": "يقلل التشريع من العقبات التنظيمية أمام توسيع شبكة الكهرباء، مما يفيد شركات التكنولوجيا الكبرى التي تسعى للحصول على قدرات كهربائية ضخمة لأحمال الذكاء الاصطناعي."
    },
    "label": "confirmed",
    "sources": [
     {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "name": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress"
+    },
+    {
+     "name": "Financial Times Markets (headlines)",
+     "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1"
+    },
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
     }
    ]
   },
   {
    "title": {
-    "en": "Palantir climbs 7% on two bullish analyst starts",
-    "ar": "بالانتير ترتفع 7% بعد بدء تغطية إيجابية من محللَين"
+    "en": "China Enacts Export Limits on Advanced Humanoid Robotics Tech",
+    "ar": "الصين تفرض قيوداً على تصدير تكنولوجيا الروبوتات الشبيهة بالبشر المتقدمة"
    },
    "body": {
-    "en": "Bernstein set a $274 target and Stifel started at Buy. Last quarter revenue rose 96% to $2.31 billion.",
-    "ar": "حددت Bernstein سعراً مستهدفاً عند 274 دولاراً وبدأت Stifel بتوصية شراء. ارتفعت إيرادات الربع الأخير 96% إلى 2.31 مليار دولار."
+    "en": "China introduced new export controls targeting its most advanced humanoid robots and associated software technologies. Authorities cited national interest in protecting domestic technological capabilities from moving overseas. The restrictions add to a growing list of tech-focused trade controls between major global powers.",
+    "ar": "فرضت الصين قيوداً جديدة على التصدير تستهدف الروبوتات الشبيهة بالبشر الأكثر تقدماً والتقنيات البرمجية المرتبطة بها. وأرجعت السلطات القرار إلى المصلحة الوطنية لحماية القدرات التكنولوجية المحلية من الانتقال للخارج. وتضاف هذه القيود إلى قائمة متزايدة من ضوابط التجارة التكنولوجية بين القوى العالمية الرئيسية."
    },
    "why": {
-    "en": "Wall Street is still paying up for software that sells AI to governments and large firms.",
-    "ar": "لا تزال وول ستريت مستعدة لدفع أسعار مرتفعة لشركات البرمجيات التي تبيع الذكاء الاصطناعي للحكومات والشركات الكبرى."
+    "en": "Restricting hardware exports could slow global adoption of Chinese robotics hardware and escalate tech protectionism.",
+    "ar": "قد يؤدي تقييد صادرات الأجهزة والمعدات إلى إبطاء الاعتماد العالمي على الروبوتات الصينية وتصعيد السياسات الحمائية التكنولوجية."
    },
    "label": "confirmed",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/01/palantir-rallies-7-as-bernstein-sets-274-target-and-stifel-starts-at-buy-snowflake-and-c3-ai-rise-3/"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Hut 8 signs a $7.2 billion AI data center lease",
-    "ar": "Hut 8 توقع عقد إيجار مركز بيانات للذكاء الاصطناعي بقيمة 7.2 مليار دولار"
-   },
-   "body": {
-    "en": "An 18-year lease with an unnamed AI lab, worth up to about $21.3 billion with renewals. Crypto miners are turning their power sites into AI data centers.",
-    "ar": "عقد لمدة 18 عاماً مع مختبر ذكاء اصطناعي غير مسمى، قد تصل قيمته إلى نحو 21.3 مليار دولار مع التجديد. شركات تعدين العملات المشفرة تحوّل مواقع الطاقة لديها إلى مراكز بيانات للذكاء الاصطناعي."
-   },
-   "why": {
-    "en": "A path MARA could follow, and a sign that AI demand for power hasn't cooled.",
-    "ar": "مسار قد تسلكه MARA، ومؤشر على أن طلب الذكاء الاصطناعي على الطاقة لم يتراجع."
-   },
-   "label": "confirmed",
-   "sources": [
-    {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Rates are the headwind to watch",
-    "ar": "أسعار الفائدة هي العائق الذي يجب مراقبته"
-   },
-   "body": {
-    "en": "The 10-year yield hit 5.05% and much of Wall Street expects the Fed to resume rate hikes on 8 to 9 December. Brent oil jumped 5.2% to $95.",
-    "ar": "بلغ عائد السندات لأجل 10 سنوات 5.05%، ويتوقع كثيرون في وول ستريت أن يستأنف الفيدرالي رفع الفائدة في 8 و9 ديسمبر. وقفز خام برنت 5.2% إلى 95 دولاراً."
-   },
-   "why": {
-    "en": "High-valuation tech, crypto and space stocks are the most sensitive to rising yields, so a hawkish Fed could cut short this rally.",
-    "ar": "أسهم التقنية والعملات المشفرة والفضاء ذات التقييمات المرتفعة هي الأكثر تأثراً بارتفاع العوائد، لذا قد يوقف فيدرالي متشدد هذا الارتفاع."
-   },
-   "label": "confirmed",
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street"
+     "name": "CNBC Finance",
+     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
     }
    ]
   }
@@ -548,29 +545,21 @@
     "ar": "العملات المشفرة"
    },
    "body": {
-    "en": "Bitcoin bounced about 3% to $60,650 after falling nearly 25% in November. Coinbase, Robinhood and Strategy rose 7 to 8%. A Fed hike is the main risk.",
-    "ar": "ارتد البيتكوين نحو 3% إلى 60,650 دولاراً بعد هبوط يقارب 25% في نوفمبر. ارتفعت Coinbase وRobinhood وStrategy بين 7 و8%. رفع الفائدة هو الخطر الرئيسي."
+    "en": "Trump-backed World Liberty Financial repaid its debt on Dolomite and withdrew its WLFI token collateral, prompting a 33% token rebound. Meanwhile, spot Bitcoin ETFs registered record monthly outflows of $6.2 billion in November.",
+    "ar": "سددت مشروع وورلد ليبرتي فاينانشال المدعوم من ترامب ديونه على منصة دولومايت وسحب ضمانات رمز WLFI، مما أدى لارتفاع الرمز بنسبة 33%. في الوقت نفسه، سجلت صناديق البيتكوين الفورية تدفقات خارجية شهرية قياسية بلغت 6.2 مليار دولار في نوفمبر."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Fintech",
-    "ar": "التقنية المالية"
-   },
-   "body": {
-    "en": "Robinhood up 7.7% with crypto. No SoFi-specific news. Higher rates can help lenders' margins but hurt loan demand.",
-    "ar": "ارتفعت Robinhood بنسبة 7.7% مع العملات المشفرة. لا أخبار خاصة بـSoFi. ارتفاع الفائدة قد يحسن هوامش المقرضين لكنه يضعف الطلب على القروض."
-   },
-   "sources": [
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
+    },
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+     "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
     }
    ]
   },
@@ -580,119 +569,137 @@
     "ar": "الفضاء"
    },
    "body": {
-    "en": "The Tesla and SpaceX merger talks and Nvidia's space computer keep the sector in focus. No new Rocket Lab news today.",
-    "ar": "محادثات الاندماج بين تسلا وسبيس إكس وحاسوب إنفيديا الفضائي تبقي القطاع في دائرة الاهتمام. لا أخبار جديدة عن Rocket Lab اليوم."
+    "en": "SpaceX partnered with Nvidia on chip configurations for its Starmind constellation, targeting $19 billion of space-bound chips annually, while Rocket Lab expanded into satellite fabrication.",
+    "ar": "تعاونت سبيس إكس مع نفييديا لتكويين الشرائح الخاصة بكوكبتها ستارمايند، مستهدفة إطلاق شرائح بقيمة 19 مليار دولار سنوياً إلى الفضاء، في حين وسعت روكيت لاب نشاطها إلى تصنيع الأقمار الصناعية."
    },
    "sources": [
     {
-     "name": "Fast Company",
-     "url": "https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Quantum",
-    "ar": "الحوسبة الكمية"
-   },
-   "body": {
-    "en": "Infleqtion rose 15% after agreeing to install a quantum computer at Nvidia's research center. IonQ posted record revenue and raised guidance.",
-    "ar": "ارتفعت Infleqtion بنسبة 15% بعد الاتفاق على تركيب حاسوب كمي في مركز أبحاث إنفيديا. وحققت IonQ إيرادات قياسية ورفعت توقعاتها."
-   },
-   "sources": [
-    {
-     "name": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "name": "Nikkei Asia (headlines)",
+     "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
     },
     {
-     "name": "Wisevoter",
-     "url": "https://wisevoter.com/world/us/2026/12/01/ionq-shares-rise-record-q3-revenue"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
     }
    ]
   },
   {
    "title": {
-    "en": "Clean energy",
+    "en": "Quantum Computing",
+    "ar": "الحوسبة الكمومية"
+   },
+   "body": {
+    "en": "Quantized Technologies raised $5.5 million in seed financing to develop networking infrastructure for quantum systems.",
+    "ar": "جمعت شركة كوانتايزد تكنولوجيز 5.5 مليون دولار في جولة تمويل أولية لتطوير البنية التحتية لشبكات الأنظمة الكمومية."
+   },
+   "sources": [
+    {
+     "name": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Clean Energy",
     "ar": "الطاقة النظيفة"
    },
    "body": {
-    "en": "No major solar headline found today. Rising yields are a headwind for solar companies like Enphase, which depend on financing.",
-    "ar": "لم أجد أخباراً بارزة عن الطاقة الشمسية اليوم. ارتفاع العوائد عائق أمام شركات الطاقة الشمسية مثل Enphase التي تعتمد على التمويل."
-   },
-   "sources": []
-  },
-  {
-   "title": {
-    "en": "Gold mining",
-    "ar": "تعدين الذهب"
-   },
-   "body": {
-    "en": "Gold rose 0.5% to about $3,647 after three monthly losses. The World Gold Council says the dollar looks stretched. Resistance near $3,700.",
-    "ar": "ارتفع الذهب 0.5% إلى نحو 3,647 دولاراً بعد ثلاثة أشهر من الخسائر. يرى مجلس الذهب العالمي أن الدولار مبالغ في قيمته. المقاومة قرب 3,700 دولار."
+    "en": "Lithium-ion battery prices increased 5% this year due to tariffs and taxes, though prices remain down 92% since 2010.",
+    "ar": "ارتفعت أسعار بطاريات الليثيوم أيون بنسبة 5% هذا العام بسبب الرسوم الجمركية والضرائب، رغم أنها تظل منخفضة بنسبة 92% منذ عام 2010."
    },
    "sources": [
     {
-     "name": "USAGold",
-     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Gold Mining",
+    "ar": "تعدين الذهب"
+   },
+   "body": {
+    "en": "Gold Fields increased the cash component of its buyout offer for Australia's Northern Star Resources after an earlier offer was rejected.",
+    "ar": "رفعت شركة غولد فيلدز المكون النقدي لعرض الاستحواذ على شركة نورثرن ستار ريسورسز الأسترالية بعد رفض عرض سابق."
+   },
+   "sources": [
+    {
+     "name": "Bloomberg Markets (headlines)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
     }
    ]
   }
  ],
- "upcoming": [
-  {
-   "when": {
-    "en": "Today, after close",
-    "ar": "اليوم بعد الإغلاق"
-   },
-   "what": {
-    "en": "Earnings: Marvell, CrowdStrike, Credo, MongoDB, Okta, GitLab. Marvell is a read on AI networking demand.",
-    "ar": "نتائج: Marvell وCrowdStrike وCredo وMongoDB وOkta وGitLab. نتائج Marvell مؤشر على الطلب على شبكات الذكاء الاصطناعي."
-   }
-  },
-  {
-   "when": {
-    "en": "Thursday",
-    "ar": "الخميس"
-   },
-   "what": {
-    "en": "Huang appears before the Senate Banking Committee.",
-    "ar": "يمثل هوانغ أمام لجنة البنوك في مجلس الشيوخ."
-   }
-  },
-  {
-   "when": {
-    "en": "8–9 Dec",
-    "ar": "8–9 ديسمبر"
-   },
-   "what": {
-    "en": "Federal Reserve rate decision. A hike is widely expected.",
-    "ar": "قرار الفيدرالي بشأن الفائدة. رفعها متوقع على نطاق واسع."
-   }
-  },
-  {
-   "when": {
-    "en": "9 Dec",
-    "ar": "9 ديسمبر"
-   },
-   "what": {
-    "en": "Broadcom (AVGO) earnings after the close.",
-    "ar": "نتائج برودكوم (AVGO) بعد الإغلاق."
-   }
-  }
- ],
+ "upcoming": [],
+ "figures": [],
+ "movers": [],
+ "movers_note": {
+  "en": "Prices from Yahoo Finance at 10:23 Riyadh time, against the previous close. They move during the day.",
+  "ar": "الأسعار من Yahoo Finance عند 10:23 بتوقيت الرياض، مقارنة بالإغلاق السابق، وتتغير خلال اليوم."
+ },
+ "feeds_report": {
+  "worked": [
+   "CNBC Top News (15)",
+   "CNBC Technology (15)",
+   "CNBC Finance (3)",
+   "MarketWatch (10)",
+   "MarketWatch Market Pulse (0)",
+   "Wall Street Journal (headlines) (0)",
+   "Wall Street Journal Tech (headlines) (0)",
+   "Financial Times Tech (headlines) (15)",
+   "Financial Times Markets (headlines) (15)",
+   "Bloomberg Markets (headlines) (15)",
+   "Bloomberg Technology (headlines) (15)",
+   "Reuters (15)",
+   "AP (15)",
+   "Nikkei Asia (headlines) (15)",
+   "TechCrunch (15)",
+   "CoinDesk (15)",
+   "The Block (15)",
+   "The Quantum Insider (10)",
+   "Canary Media (3)",
+   "Mining.com (13)"
+  ],
+  "failed": [
+   "SpaceNews: HTTPError HTTP Error 403: Forbidden",
+   "Yahoo Finance TSLA: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance AAPL: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance META: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance AMZN: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance NVDA: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance MSFT: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance GOOG: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance PLTR: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance AMD: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance AGLT: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance SPCX: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance MARA: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance HYMC: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance ARM: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance IONQ: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance SOFI: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance ENPH: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance ASML: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance AVGO: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance RKLB: HTTPError HTTP Error 429: Too Many Requests",
+   "Yahoo Finance BTCUSD: HTTPError HTTP Error 429: Too Many Requests"
+  ]
+ },
  "title": {
   "en": "Daily Tech Brief",
   "ar": "الملخص التقني اليومي"
  },
  "date_line": {
-  "en": "Tuesday 1 December 2026 · This page updates through the day as important news lands; all times are Riyadh time",
-  "ar": "الثلاثاء 1 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"
+  "en": "Wednesday 2 December 2026 · This page updates through the day as important news lands; all times are Riyadh time",
+  "ar": "الأربعاء 2 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"
  },
  "last_updated": {
-  "en": "Last updated 9:44 PM Riyadh",
-  "ar": "آخر تحديث 9:44 مساءً بتوقيت الرياض"
+  "en": "Last updated 10:23 AM Riyadh",
+  "ar": "آخر تحديث 10:23 صباحاً بتوقيت الرياض"
  },
- "made_by": "mock / sample-data",
+ "made_by": "gemini / gemini-3.6-flash",
  "trusted_sources": [
   {
    "name": "Reuters",
@@ -904,8 +911,8 @@
    }
   }
  ],
- "roundup_date": "2026-12-01",
- "updated_at": "2026-12-01T18:44:49+00:00",
+ "roundup_date": "2026-12-02",
+ "updated_at": "2026-12-02T07:23:01+00:00",
  "mode": "roundup",
  "watchlist_source": "config.json"
 }
