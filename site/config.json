@@ -1,50 +1,27 @@
 {
-  "_read_me": "Your settings. Easiest way to change them: open the Settings page (the gear on your brief page), then paste the result here. No API keys go in this file: those live in GitHub Settings > Secrets and variables > Actions.",
+  "_read_me": "Starter settings for a new copy. Don't edit this file: open the Settings page on your brief and press Save. Your own settings are then stored privately in a GitHub variable (BRIEF_CONFIG). No API keys ever go here: those live in GitHub Settings > Secrets and variables > Actions.",
+  "setup_done": false,
   "title": {
-    "en": "Daily Tech Brief",
-    "ar": "الملخص التقني اليومي"
+    "en": "My Daily Brief",
+    "ar": "ملخصي اليومي"
   },
-  "display_timezone": "Asia/Riyadh",
-  "watchlist": [
-    "TSLA",
-    "AAPL",
-    "META",
-    "AMZN",
-    "NVDA",
-    "MSFT",
-    "GOOG",
-    "PLTR",
-    "AMD",
-    "AGLT",
-    "SPCX",
-    "MARA",
-    "HYMC",
-    "ARM",
-    "IONQ",
-    "SOFI",
-    "ENPH",
-    "ASML",
-    "AVGO",
-    "RKLB",
-    "BTCUSD"
-  ],
+  "display_timezone": "America/New_York",
+  "watchlist": [],
   "watchlist_source_url": "",
-  "watchlist_notes": {
-    "AGLT": "Probably Agility Robotics; not yet confirmed by the owner. Say so if unsure."
-  },
+  "watchlist_notes": {},
+  "market_movers_extra": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOG",
+    "META",
+    "TSLA",
+    "AVGO",
+    "JPM",
+    "XOM"
+  ],
   "sectors": [
-    {
-      "key": "tech",
-      "en": "Technology and AI",
-      "ar": "التقنية والذكاء الاصطناعي",
-      "on": true
-    },
-    {
-      "key": "chips",
-      "en": "Semiconductors",
-      "ar": "أشباه الموصلات",
-      "on": true
-    },
     {
       "key": "markets",
       "en": "Markets and the economy",
@@ -52,40 +29,34 @@
       "on": true
     },
     {
+      "key": "tech",
+      "en": "Technology",
+      "ar": "التقنية",
+      "on": false
+    },
+    {
       "key": "crypto",
       "en": "Crypto",
       "ar": "العملات المشفرة",
-      "on": true
+      "on": false
     },
     {
-      "key": "fintech",
-      "en": "Fintech",
-      "ar": "التقنية المالية",
-      "on": true
+      "key": "energy",
+      "en": "Energy",
+      "ar": "الطاقة",
+      "on": false
     },
     {
       "key": "space",
       "en": "Space",
       "ar": "الفضاء",
-      "on": true
+      "on": false
     },
     {
-      "key": "quantum",
-      "en": "Quantum computing",
-      "ar": "الحوسبة الكمية",
-      "on": true
-    },
-    {
-      "key": "clean-energy",
-      "en": "Clean energy",
-      "ar": "الطاقة النظيفة",
-      "on": true
-    },
-    {
-      "key": "gold-mining",
-      "en": "Gold mining",
-      "ar": "تعدين الذهب",
-      "on": true
+      "key": "mining",
+      "en": "Mining and metals",
+      "ar": "التعدين والمعادن",
+      "on": false
     }
   ],
   "feeds": [
@@ -96,26 +67,8 @@
       "on": true
     },
     {
-      "name": "CNBC Technology",
-      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
-      "sector": "tech",
-      "on": true
-    },
-    {
-      "name": "CNBC Finance",
-      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
-      "sector": "markets",
-      "on": true
-    },
-    {
       "name": "MarketWatch",
       "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
-      "sector": "markets",
-      "on": true
-    },
-    {
-      "name": "MarketWatch Market Pulse",
-      "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
       "sector": "markets",
       "on": true
     },
@@ -126,52 +79,28 @@
       "on": true
     },
     {
-      "name": "Wall Street Journal Tech (headlines)",
-      "url": "https://feeds.a.dj.com/rss/RSSWSJD.xml",
-      "sector": "tech",
-      "on": true
-    },
-    {
-      "name": "Financial Times Tech (headlines)",
-      "url": "https://www.ft.com/technology?format=rss",
-      "sector": "tech",
-      "on": true
-    },
-    {
-      "name": "Financial Times Markets (headlines)",
-      "url": "https://www.ft.com/markets?format=rss",
-      "sector": "markets",
-      "on": true
-    },
-    {
       "name": "Bloomberg Markets (headlines)",
       "url": "https://feeds.bloomberg.com/markets/news.rss",
       "sector": "markets",
       "on": true
     },
     {
-      "name": "Bloomberg Technology (headlines)",
-      "url": "https://feeds.bloomberg.com/technology/news.rss",
-      "sector": "tech",
-      "on": true
-    },
-    {
       "name": "Reuters",
-      "url": "https://news.google.com/rss/search?q=site:reuters.com+(technology+OR+markets+OR+chips+OR+AI)+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "google_news": true,
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+(business+OR+markets)+when:1d&hl=en-US&gl=US&ceid=US:en",
       "sector": "markets",
-      "on": true
+      "on": true,
+      "google_news": true
     },
     {
       "name": "AP",
-      "url": "https://news.google.com/rss/search?q=site:apnews.com+(business+OR+technology)+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "google_news": true,
+      "url": "https://news.google.com/rss/search?q=site:apnews.com+business+when:1d&hl=en-US&gl=US&ceid=US:en",
       "sector": "markets",
-      "on": true
+      "on": true,
+      "google_news": true
     },
     {
-      "name": "Nikkei Asia (headlines)",
-      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "name": "CNBC Technology",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
       "sector": "tech",
       "on": true
     },
@@ -188,9 +117,9 @@
       "on": true
     },
     {
-      "name": "The Block",
-      "url": "https://www.theblock.co/rss.xml",
-      "sector": "crypto",
+      "name": "Canary Media",
+      "url": "https://www.canarymedia.com/rss.rss",
+      "sector": "energy",
       "on": true
     },
     {
@@ -200,27 +129,9 @@
       "on": true
     },
     {
-      "name": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/feed/",
-      "sector": "space",
-      "on": true
-    },
-    {
-      "name": "The Quantum Insider",
-      "url": "https://thequantuminsider.com/feed/",
-      "sector": "quantum",
-      "on": true
-    },
-    {
-      "name": "Canary Media",
-      "url": "https://www.canarymedia.com/rss.rss",
-      "sector": "clean-energy",
-      "on": true
-    },
-    {
       "name": "Mining.com",
       "url": "https://www.mining.com/feed/",
-      "sector": "gold-mining",
+      "sector": "mining",
       "on": true
     }
   ],
@@ -309,28 +220,6 @@
       }
     },
     {
-      "name": "The Information",
-      "why": {
-        "en": "Inside news on AI labs and big tech",
-        "ar": "أخبار من الداخل عن مختبرات الذكاء الاصطناعي وشركات التقنية الكبرى"
-      },
-      "access": {
-        "en": "Paywall, expensive",
-        "ar": "اشتراك مدفوع ومرتفع"
-      }
-    },
-    {
-      "name": "Nikkei Asia",
-      "why": {
-        "en": "Asian chip supply chain: TSMC, Samsung",
-        "ar": "سلسلة توريد الرقائق في آسيا: TSMC وسامسونج"
-      },
-      "access": {
-        "en": "Paywall",
-        "ar": "اشتراك مدفوع"
-      }
-    },
-    {
       "name": "CoinDesk",
       "why": {
         "en": "Leading crypto market news",
@@ -353,39 +242,6 @@
       }
     },
     {
-      "name": "Asharq Business with Bloomberg",
-      "why": {
-        "en": "Bloomberg's reporting in Arabic, good for reading the news in your language",
-        "ar": "تقارير بلومبرغ باللغة العربية، مناسبة لقراءة الأخبار بلغتك"
-      },
-      "access": {
-        "en": "Mostly free",
-        "ar": "مجاني غالباً"
-      }
-    },
-    {
-      "name": "Barron's and MarketWatch",
-      "why": {
-        "en": "Dow Jones titles focused on stocks, analyst calls and what moves prices",
-        "ar": "مطبوعات داو جونز المتخصصة في الأسهم وتوصيات المحللين ومحركات الأسعار"
-      },
-      "access": {
-        "en": "Barron's paywall, MarketWatch mostly free",
-        "ar": "Barron's مدفوع، وMarketWatch مجاني غالباً"
-      }
-    },
-    {
-      "name": "SemiAnalysis",
-      "why": {
-        "en": "Deep, well-sourced research on chips and AI data centers; widely read by the industry",
-        "ar": "أبحاث معمقة وموثقة عن الرقائق ومراكز بيانات الذكاء الاصطناعي، يقرؤها أهل الصناعة"
-      },
-      "access": {
-        "en": "Some free, full reports paid",
-        "ar": "بعضه مجاني والتقارير الكاملة مدفوعة"
-      }
-    },
-    {
       "name": "TechCrunch",
       "why": {
         "en": "Startup funding and product news, early signals on AI companies",
@@ -397,54 +253,10 @@
       }
     },
     {
-      "name": "The Block",
-      "why": {
-        "en": "Crypto news and data with a strong research desk",
-        "ar": "أخبار وبيانات العملات المشفرة مع فريق أبحاث قوي"
-      },
-      "access": {
-        "en": "Mostly free",
-        "ar": "مجاني غالباً"
-      }
-    },
-    {
-      "name": "SpaceNews",
-      "why": {
-        "en": "The industry's trade paper for launches and contracts (RKLB, SpaceX)",
-        "ar": "الصحيفة المتخصصة لصناعة الفضاء في الإطلاقات والعقود (RKLB وسبيس إكس)"
-      },
-      "access": {
-        "en": "Partly paywalled",
-        "ar": "مدفوع جزئياً"
-      }
-    },
-    {
-      "name": "The Quantum Insider",
-      "why": {
-        "en": "Tracks quantum computing companies, deals and research (IONQ)",
-        "ar": "يتابع شركات الحوسبة الكمية وصفقاتها وأبحاثها (IONQ)"
-      },
-      "access": {
-        "en": "Mostly free",
-        "ar": "مجاني غالباً"
-      }
-    },
-    {
-      "name": "Kitco and World Gold Council",
-      "why": {
-        "en": "Gold prices, mining news and official gold demand data (HYMC)",
-        "ar": "أسعار الذهب وأخبار التعدين وبيانات الطلب الرسمية على الذهب (HYMC)"
-      },
-      "access": {
-        "en": "Free",
-        "ar": "مجاني"
-      }
-    },
-    {
       "name": "Canary Media",
       "why": {
-        "en": "Clean energy and solar industry reporting (ENPH)",
-        "ar": "تغطية قطاع الطاقة النظيفة والطاقة الشمسية (ENPH)"
+        "en": "Clean energy and solar industry reporting",
+        "ar": "تغطية قطاع الطاقة النظيفة والطاقة الشمسية"
       },
       "access": {
         "en": "Free",

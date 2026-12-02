@@ -41,7 +41,7 @@ textarea{min-height:90px;resize:vertical}
 .x:hover{color:var(--acc)}
 .add{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(8em,11em) auto;gap:8px;margin-top:12px}
 .secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(14em,1fr));gap:4px 16px}
-.sec{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.sec{flex:1;display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule)}
 .sec input{width:20px;height:20px;accent-color:var(--acc)}
 .sec span small{color:var(--mute);display:block;font-size:12px}
 .step{display:grid;grid-template-columns:2em minmax(0,1fr);gap:8px;margin:10px 0}
@@ -49,16 +49,21 @@ textarea{min-height:90px;resize:vertical}
 code{font-size:14px;background:var(--tint);padding:1px 6px}
 .ok{color:var(--acc);font-weight:600;font-size:14px;min-height:1.4em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:640px){.it{grid-template-columns:auto minmax(0,1fr) auto}.it select{grid-column:2/3;grid-row:2}.it .x{grid-column:3;grid-row:1}.add{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+.err{color:var(--acc)}
+.top-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:640px){.it{grid-template-columns:auto minmax(0,1fr) auto}.it .cat{grid-column:2/3;grid-row:2}.it .x{grid-column:3;grid-row:1}.add{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p><a href="./">← Back to the brief</a></p>
+  <p class="top-row"><a href="./">← Back to the brief</a><a href="/logout" id="out" hidden>Sign out</a></p>
   <h1>Settings</h1>
-  <p class="lede">Change your watchlist, sectors and news sources here. When you're done, copy the result into <code>config.json</code> in your GitHub repository. Your API key is never typed on this page: it goes straight into GitHub's locked Secrets, where nobody can read it, not even visitors to this page.</p>
+  <p class="lede" id="lede-api" hidden>Change your watchlist, sectors and news sources, then press <b>Save</b> at the bottom. Your page updates by itself a few minutes later. Your API key is never typed here: it stays in GitHub's locked Secrets.</p>
+  <p class="lede" id="lede-copy">Change your watchlist, sectors and news sources here. When you're done, copy the result into <code>config.json</code> in your GitHub repository. Your API key is never typed on this page: it goes straight into GitHub's locked Secrets, where nobody can read it, not even visitors to this page.</p>
+  <p class="ok err" id="top-msg" role="status"></p>
 
-  <section class="card">
+  <section class="card" id="repo-card">
     <h2>1. Your GitHub repository</h2>
     <p class="hint">The address of your copy, like <code>yourname/News-Brief</code>. The buttons below use it to open the right GitHub pages for you.</p>
     <input type="text" id="repo" placeholder="yourname/News-Brief" autocomplete="off">
@@ -88,7 +93,7 @@ code{font-size:14px;background:var(--tint);padding:1px 6px}
 
   <section class="card">
     <h2>4. Sectors you follow</h2>
-    <p class="hint">The AI covers these and scores news in them higher. Turning a sector off also stops its news sources.</p>
+    <p class="hint">The AI covers these and scores news in them higher. Turning a sector off also stops its news sources. You can also make a new sector just by typing a new category when you add a source.</p>
     <div class="secs" id="secs"></div>
     <div class="add" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto">
       <input type="text" id="ns-en" placeholder="New sector, e.g. Biotech">
@@ -99,14 +104,15 @@ code{font-size:14px;background:var(--tint);padding:1px 6px}
 
   <section class="card">
     <h2>5. News sources</h2>
-    <p class="hint">Any website's RSS feed link works. Untick a source to stop using it. "Headlines only" means the site has a paywall.</p>
+    <p class="hint">Add any news website you like. Paste its RSS link, or just its normal address (like <code>theverge.com</code>): the app finds the site's feed by itself, and if it has none, reads the site's headlines through Google News. For the category, pick one from the list or type a new one. Untick a source to stop using it.</p>
     <div class="list" id="feeds"></div>
     <div class="add">
       <input type="text" id="nf-name" placeholder="Name, e.g. The Verge">
-      <input type="url" id="nf-url" placeholder="RSS link, e.g. https://www.theverge.com/rss/index.xml">
-      <select id="nf-sec"></select>
+      <input type="text" id="nf-url" placeholder="Website or RSS link, e.g. theverge.com" inputmode="url" autocapitalize="off" spellcheck="false">
+      <input type="text" id="nf-sec" list="secnames" placeholder="Category, e.g. Tech">
       <button class="btn" id="nf-add" type="button">Add source</button>
     </div>
+    <datalist id="secnames"></datalist>
   </section>
 
   <section class="card">
@@ -124,8 +130,16 @@ code{font-size:14px;background:var(--tint);padding:1px 6px}
     <p class="hint">Gemini's free tier allows a limited number of requests per day. 60 is a safe ceiling. The AI is only asked when there are new headlines.</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="save-api" hidden>
     <h2>7. Save</h2>
+    <p class="hint">Saving stores your settings privately in your GitHub repository and starts an update straight away.</p>
+    <div class="row"><button class="btn main" id="save" type="button">Save</button><a class="btn gh" data-path="actions" target="_blank" rel="noopener">See the update running</a></div>
+    <p class="ok" id="save-msg" role="status"></p>
+  </section>
+
+  <section class="card" id="save-copy">
+    <h2>7. Save</h2>
+    <p class="hint" id="why-copy">To save with one button instead of these steps, set up the owner sign-in (see SETUP-GUIDE.md, part "Save button and password").</p>
     <div class="step"><b class="n">1</b><span>Click <b>Copy settings</b>.</span></div>
     <div class="step"><b class="n">2</b><span>Click <b>Open config.json on GitHub</b>. Click inside the text, select all (Ctrl+A or Cmd+A), paste, then click <b>Commit changes</b>.</span></div>
     <div class="step"><b class="n">3</b><span>Your next update uses the new settings. To see them right away, click <b>Run now</b>, then <b>Run workflow</b>.</span></div>
@@ -143,7 +157,7 @@ code{font-size:14px;background:var(--tint);padding:1px 6px}
 (function(){
 const $=id=>document.getElementById(id);
 try{const s=localStorage.getItem('skin');if(s)document.documentElement.dataset.skin=s}catch(e){}
-let C={};
+let C={};let API=false;
 const KEYHELP={gemini:'Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a> → <b>Get API key</b>. It starts with <code>AIza</code> and needs no card.',
 anthropic:'Get a key at <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a> → <b>API Keys</b>. It starts with <code>sk-ant-</code>. Billing required.',
 openai:'Get a key at <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">platform.openai.com</a> → <b>API keys</b>. It starts with <code>sk-</code>. Billing required.'};
@@ -151,24 +165,33 @@ const TZ=['Asia/Riyadh','Asia/Dubai','Asia/Kuwait','Asia/Qatar','Africa/Cairo','
 const el=(tag,props={},kids=[])=>{const e=document.createElement(tag);for(const k in props){if(k==='text')e.textContent=props[k];else if(k in e)e[k]=props[k];else e.setAttribute(k,props[k])}kids.forEach(c=>e.append(c));return e};
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'sector';
 function repoLinks(){const r=$('repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'');document.querySelectorAll('a.gh').forEach(a=>{if(/^[\w.-]+\/[\w.-]+$/.test(r)){a.href=`https://github.com/${r}/${a.dataset.path}`;a.removeAttribute('aria-disabled')}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}})}
-function secOptions(sel,val){sel.innerHTML='';(C.sectors||[]).forEach(s=>sel.append(el('option',{value:s.key,text:s.en,selected:s.key===val})))}
-function drawSecs(){const box=$('secs');box.innerHTML='';(C.sectors||[]).forEach((s,i)=>{const cb=el('input',{type:'checkbox',checked:s.on!==false});cb.onchange=()=>{s.on=cb.checked};const x=el('button',{type:'button',className:'x',text:'×',title:'Remove sector'});x.onclick=()=>{C.sectors.splice(i,1);drawSecs();drawFeeds()};
- const lab=el('label',{className:'sec'},[cb,el('span',{},[document.createTextNode(s.en),el('small',{text:s.ar||''})])]);box.append(el('div',{style:'display:flex;align-items:center;justify-content:space-between'},[lab,x]))});secOptions($('nf-sec'),'')}
+function secByName(name){const low=name.trim().toLowerCase();return (C.sectors||[]).find(x=>(x.en||'').toLowerCase()===low||x.key===low||(x.ar||'').trim()===name.trim())}
+function secName(key){const x=(C.sectors||[]).find(s=>s.key===key);return x?x.en:(key||'')}
+// Turn a typed category into a sector key, creating a new sector when it's new.
+function secKey(name){name=name.trim();C.sectors=C.sectors||[];if(!name)return (C.sectors.find(s=>s.on!==false)||C.sectors[0]||{key:'markets'}).key;
+ let x=secByName(name);let made=false;if(!x){let k=slug(name);while(C.sectors.some(s=>s.key===k))k+='-2';x={key:k,en:name,ar:name,on:true};C.sectors.push(x);made=true}
+ if(x.on===false){x.on=true;made=true}
+ if(made)drawSecs();return x.key}
+function drawList(){const dl=$('secnames');dl.innerHTML='';(C.sectors||[]).forEach(s=>dl.append(el('option',{value:s.en})))}
+function drawSecs(){const box=$('secs');box.innerHTML='';(C.sectors||[]).forEach((s,i)=>{const cb=el('input',{type:'checkbox',checked:s.on!==false});cb.onchange=()=>{s.on=cb.checked};const x=el('button',{type:'button',className:'x',text:'×',title:'Remove sector'});
+ x.onclick=()=>{const n=(C.feeds||[]).filter(f=>f.sector===s.key).length;if(n){say(`"${s.en}" still has ${n} source${n>1?'s':''}. Change their category or remove them first.`,true);return}C.sectors.splice(i,1);drawSecs();drawFeeds()};
+ const lab=el('label',{className:'sec'},[cb,el('span',{},[document.createTextNode(s.en),el('small',{text:s.ar&&s.ar!==s.en?s.ar:''})])]);box.append(el('div',{style:'display:flex;align-items:center;justify-content:space-between'},[lab,x]))});drawList()}
 function drawFeeds(){const box=$('feeds');box.innerHTML='';(C.feeds||[]).forEach((f,i)=>{const cb=el('input',{type:'checkbox',checked:f.on!==false,title:'Use this source'});cb.onchange=()=>{f.on=cb.checked};
- const sel=el('select',{title:'Sector'});secOptions(sel,f.sector);sel.onchange=()=>{f.sector=sel.value};
+ const cat=el('input',{type:'text',className:'cat',value:secName(f.sector),title:'Category: pick one or type a new one'});cat.setAttribute('list','secnames');cat.onchange=()=>{f.sector=secKey(cat.value);cat.value=secName(f.sector)};
  const x=el('button',{type:'button',className:'x',text:'×',title:'Remove source'});x.onclick=()=>{C.feeds.splice(i,1);drawFeeds()};
- box.append(el('div',{className:'it'},[cb,el('span',{className:'nm',text:f.name},[el('span',{className:'u',text:f.url})]),sel,x]))})}
+ box.append(el('div',{className:'it'},[cb,el('span',{className:'nm',text:f.name},[el('span',{className:'u',text:f.url})]),cat,x]))})}
 function fill(){
  $('repo').value=C.github_repo||'';repoLinks();
  $('tv').value=C.watchlist_source_url||'';$('wl').value=(C.watchlist||[]).join(', ');
  $('t-en').value=(C.title||{}).en||'';$('t-ar').value=(C.title||{}).ar||'';
- const tz=$('tz');tz.innerHTML='';const list=TZ.includes(C.display_timezone)||!C.display_timezone?TZ:[C.display_timezone,...TZ];list.forEach(z=>tz.append(el('option',{value:z,text:z.replace('_',' '),selected:z===(C.display_timezone||'Asia/Riyadh')})));
+ const tz=$('tz');tz.innerHTML='';const list=TZ.includes(C.display_timezone)||!C.display_timezone?TZ:[C.display_timezone,...TZ];list.forEach(z=>tz.append(el('option',{value:z,text:z.replace('_',' '),selected:z===(C.display_timezone||'America/New_York')})));
  const s=C.schedule||{};$('every').value=s.check_every_minutes_trading||10;$('cap').value=s.max_ai_calls_per_day||60;
  $('prov').value=C.ai_provider_hint||'gemini';$('keyhelp').innerHTML=KEYHELP[$('prov').value];
  drawSecs();drawFeeds();
 }
 function collect(){
  const out=JSON.parse(JSON.stringify(C));
+ if(API)delete out.github_repo;
  out.github_repo=$('repo').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/+$/,'');
  out.ai_provider_hint=$('prov').value;
  out.watchlist_source_url=$('tv').value.trim();
@@ -180,15 +203,39 @@ function collect(){
  out.schedule.max_ai_calls_per_day=Math.max(5,Math.min(500,+$('cap').value||60));
  return JSON.stringify(out,null,2)+'\n';
 }
-function say(t){$('msg').textContent=t;setTimeout(()=>{if($('msg').textContent===t)$('msg').textContent=''},6000)}
+function say(t,keep){const m=API?$('save-msg'):$('msg');m.textContent=t;if(!keep)setTimeout(()=>{if(m.textContent===t)m.textContent=''},8000)}
 $('repo').oninput=repoLinks;
 $('prov').onchange=()=>{$('keyhelp').innerHTML=KEYHELP[$('prov').value]};
 $('ns-add').onclick=()=>{const en=$('ns-en').value.trim();if(!en)return;let k=slug(en);while((C.sectors||[]).some(s=>s.key===k))k+='-2';(C.sectors=C.sectors||[]).push({key:k,en,ar:$('ns-ar').value.trim()||en,on:true});$('ns-en').value=$('ns-ar').value='';drawSecs();drawFeeds()};
-$('nf-add').onclick=()=>{const name=$('nf-name').value.trim(),url=$('nf-url').value.trim();if(!name||!/^https?:\/\//i.test(url)){say('Add a name and a link that starts with https://');return}(C.feeds=C.feeds||[]).push({name,url,sector:$('nf-sec').value,on:true});$('nf-name').value=$('nf-url').value='';drawFeeds();say('Source added. Remember to save.')};
+$('nf-add').onclick=()=>{let url=$('nf-url').value.trim(),name=$('nf-name').value.trim();if(url&&!/^https?:\/\//i.test(url))url='https://'+url.replace(/^\/+/,'');
+ let host='';try{host=new URL(url).hostname}catch(e){}
+ if(!host||!host.includes('.')){say('Paste the website or RSS link, like theverge.com',true);return}
+ if(!name)name=host.replace(/^www\./,'');
+ (C.feeds=C.feeds||[]).push({name,url,sector:secKey($('nf-sec').value),on:true});$('nf-name').value=$('nf-url').value=$('nf-sec').value='';drawFeeds();say(API?'Source added. Press Save when you are done.':'Source added. Remember to save.')};
 $('copy').onclick=async()=>{const t=collect();try{await navigator.clipboard.writeText(t);say('Copied. Now open config.json on GitHub and paste.')}catch(e){const ta=el('textarea',{value:t});document.body.append(ta);ta.select();try{document.execCommand('copy');say('Copied.')}catch(x){say('Copy failed: use Download instead.')}ta.remove()}};
 $('dl').onclick=()=>{const a=el('a',{href:URL.createObjectURL(new Blob([collect()],{type:'application/json'})),download:'config.json'});document.body.append(a);a.click();a.remove()};
-$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{C=JSON.parse(t);fill();say('Loaded.')}).catch(()=>say('That file is not valid settings.'))};
-fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{C=j;fill()}).catch(()=>{C={sectors:[],feeds:[],watchlist:[]};fill();say('Could not load current settings. Use "Load settings from a file" or fill in the form.')});
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const j=JSON.parse(t);
+ // Keep the TradingView link and repository you already have if the file has none.
+ if(!j.watchlist_source_url&&$('tv').value.trim())j.watchlist_source_url=$('tv').value.trim();
+ if(!j.github_repo&&C.github_repo)j.github_repo=C.github_repo;
+ C=j;fill();say(API?'Loaded. Press Save to use these settings.':'Loaded.',true)}).catch(()=>say('That file is not valid settings.',true))};
+$('save').onclick=async()=>{const b=$('save');b.disabled=true;say('Saving…',true);
+ try{const r=await fetch('/api/config',{method:'POST',headers:{'Content-Type':'application/json'},body:collect()});const j=await r.json().catch(()=>({}));
+  if(r.status===401){location.href='/login?next=/settings';return}
+  if(!r.ok)throw new Error(j.error||('Error '+r.status));
+  C.setup_done=true;
+  say(j.started?'Saved. Your page is updating now and will show the new settings in about 3 to 5 minutes.':'Saved. The update could not start by itself ('+(j.note||'unknown reason')+'), so the new settings show at the next scheduled check.',true)}
+ catch(e){say('Not saved: '+e.message,true)}finally{b.disabled=false}};
+function copyMode(note){API=false;$('save-api').hidden=true;$('save-copy').hidden=false;$('lede-api').hidden=true;$('lede-copy').hidden=false;if(note)$('top-msg').textContent=note}
+function useStatic(note){copyMode(note);fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{C=j;fill()}).catch(()=>{C={sectors:[],feeds:[],watchlist:[]};fill();say('Could not load current settings. Use "Load settings from a file" or fill in the form.',true)})}
+fetch('/api/config',{cache:'no-store',credentials:'same-origin'}).then(async r=>{
+ const j=await r.json().catch(()=>null);
+ if(r.status===401){location.href='/login?next=/settings';return}
+ if(r.ok&&j&&j.config){API=true;C=j.config;$('save-api').hidden=false;$('save-copy').hidden=true;$('lede-api').hidden=false;$('lede-copy').hidden=true;$('out').hidden=false;$('repo-card').hidden=!!C.github_repo;fill();
+  if(j.source==='starter')$('top-msg').textContent='You have not saved your own settings yet, so these are the starter settings. Change them (or load your settings file at the bottom) and press Save.';return}
+ if(r.status===404||!j){useStatic('');return}
+ useStatic('The Save button is not working yet: '+(j.error||('error '+r.status))+' Until that is fixed, use the copy steps at the bottom.')
+}).catch(()=>useStatic(''));
 })();
 </script>
 </body>

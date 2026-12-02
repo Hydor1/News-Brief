@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Make Your Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5d5753,#b3a8a2);--rule:light-dark(#e4dfdc,#332823);--acc:light-dark(#e63d12,#ff6a42);--tint:light-dark(#fff1ec,#1d1411)}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;margin:0}
+html[dir=rtl] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,16px)}
+h1{font:800 clamp(38px,6vw,64px)/1.02 "Sofia Sans Condensed","Arial Narrow",sans-serif;letter-spacing:-.02em;margin:0 0 14px}
+html[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:600;line-height:1.25}
+.lede{font-size:19px;color:var(--mute);margin:0 0 28px;max-width:56ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1.5px solid var(--ink);font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--acc);border-color:var(--acc)}
+.btn.alt{background:transparent;color:var(--ink)}.btn.alt:hover{background:var(--tint);color:var(--ink);border-color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+ol{list-style:none;counter-reset:s;padding:0;margin:36px 0 0;border-top:2px solid var(--ink)}
+ol li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;padding:14px 0;border-bottom:1px solid var(--rule)}
+ol li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:1.9em;height:1.9em;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px}
+ol b{display:block}
+ol span{color:var(--mute);font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:36px;font-size:15px}
+.lang{border:1.5px solid var(--ink);background:none;color:var(--ink);font:inherit;font-weight:600;padding:6px 12px;cursor:pointer}
+.foot{margin-top:36px;font-size:14px;color:var(--mute)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span data-t="private"></span><button class="lang" id="lang" type="button">العربية</button></div>
+  <h1 data-t="h"></h1>
+  <p class="lede" data-t="lede"></p>
+  <div class="row">
+    <a class="btn" id="tpl" target="_blank" rel="noopener" data-t="make"></a>
+    <a class="btn alt" href="/login?next=__NEXT__" data-t="owner"></a>
+  </div>
+  <ol>
+    <li><div><b data-t="s1"></b><span data-t="s1d"></span></div></li>
+    <li><div><b data-t="s2"></b><span data-t="s2d"></span></div></li>
+    <li><div><b data-t="s3"></b><span data-t="s3d"></span></div></li>
+    <li><div><b data-t="s4"></b><span data-t="s4d"></span></div></li>
+  </ol>
+  <p class="foot" data-t="foot"></p>
+</div>
+<script>
+(function(){
+const repo='__REPO__';
+const T={
+ private:['A personal news brief','ملخص أخبار شخصي'],
+ h:['Make your own daily news brief','اصنع ملخص أخبارك اليومي'],
+ lede:['This page belongs to someone else. You can have your own, free: your stocks, your sectors, your news sources, written up every morning by the AI you choose, in English and Arabic.','هذه الصفحة تخص شخصاً آخر. يمكنك الحصول على صفحتك مجاناً: أسهمك وقطاعاتك ومصادر أخبارك، يكتبها كل صباح الذكاء الاصطناعي الذي تختاره، بالعربية والإنجليزية.'],
+ make:['Make my own copy on GitHub','أنشئ نسختي على GitHub'],
+ owner:['Owner sign-in','دخول المالك'],
+ s1:['Copy it','انسخها'],
+ s1d:['Press the button above, then "Use this template" on GitHub. It needs a free GitHub account.','اضغط الزر أعلاه، ثم "Use this template" في GitHub. تحتاج حساب GitHub مجاني.'],
+ s2:['Add a free AI key','أضف مفتاح ذكاء اصطناعي مجاني'],
+ s2d:['Get a free Google Gemini key and add it to your copy as a secret named AI_API_KEY. The README explains each click.','احصل على مفتاح Google Gemini مجاني وأضفه إلى نسختك كسرّ باسم AI_API_KEY. يشرح ملف README كل خطوة.'],
+ s3:['Put it online','انشرها على الإنترنت'],
+ s3d:['Connect your copy to a free Cloudflare Worker, and set a password so only you see it.','اربط نسختك بخدمة Cloudflare Worker المجانية، وضع كلمة مرور حتى لا يراها غيرك.'],
+ s4:['Make it yours','اجعلها لك'],
+ s4d:['Open Settings on your page, pick your stocks, sectors and sources, and press Save. Your page updates a few minutes later.','افتح الإعدادات في صفحتك، واختر أسهمك وقطاعاتك ومصادرك، ثم اضغط حفظ. تتحدّث صفحتك بعد دقائق.'],
+ foot:['Nothing here is shared with the owner of this page. Your copy, key and settings are yours alone.','لا يُشارك أي شيء هنا مع صاحب هذه الصفحة. نسختك ومفتاحك وإعداداتك لك وحدك.']
+};
+let i=0;try{i=localStorage.getItem('lang')==='ar'?1:0}catch(e){}
+const tpl=document.getElementById('tpl');
+if(/^[\w.-]+\/[\w.-]+$/.test(repo))tpl.href='https://github.com/'+repo;else tpl.hidden=true;
+function draw(){document.documentElement.lang=i?'ar':'en';document.documentElement.dir=i?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=T[e.dataset.t][i]});
+ document.getElementById('lang').textContent=i?'English':'العربية'}
+document.getElementById('lang').onclick=()=>{i=1-i;try{localStorage.setItem('lang',i?'ar':'en')}catch(e){}draw()};
+draw();
+})();
+</script>
+</body>
+</html>
