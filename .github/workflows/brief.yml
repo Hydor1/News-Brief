@@ -32,6 +32,7 @@ jobs:
       - name: Write the brief
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          BRIEF_CONFIG: ${{ vars.BRIEF_CONFIG }}
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
           AI_MODEL: ${{ vars.AI_MODEL }}
           WATCHLIST_URL: ${{ vars.WATCHLIST_URL }}
