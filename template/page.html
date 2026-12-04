@@ -103,6 +103,7 @@ th.m{text-align:end}
 .li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .li .tm{font-weight:600;font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
 .li.hot .tm{color:var(--acc)}
+.li .tm .dt{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);padding:1px 8px;margin-inline-end:8px}
 .upd{font-weight:600;color:var(--acc)}
 .foot{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
@@ -215,6 +216,9 @@ function applyFilter(){
 const num=v=>{const n=Number(v);return isFinite(n)?n:0};
 // Times are stored as 24-hour "HH:MM" (so they sort); shown as 12-hour AM/PM.
 function clk(s,i){const m=/^(\d{1,2}):(\d{2})$/.exec(String(s||''));if(!m)return esc(s||'');const h=+m[1];return `${h%12||12}:${m[2]} ${L.ampm[i][h<12?0:1]}`}
+// Date above the time, like "Dec 4" / "4 ديسمبر".
+const MON=[['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']];
+function when(x,i){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(x.date||'');const d=m?(i?`${+m[3]} ${MON[1][+m[2]-1]}`:`${MON[0][+m[2]-1]} ${+m[3]}`):'';return (d?`<small class="dt">${d}</small>`:'')+clk(x.time,i)}
 function movers(){
   const m=(D.movers||[]).map(x=>[x.ticker,num(x.pct)]);
   if(!m.length){$('movers').innerHTML='';return}
@@ -239,10 +243,10 @@ function render(lang){
   const lab=s=>L.lab[s.label]?`<span class="tag">${L.lab[s.label][i]}</span>`:'';
   $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
   $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
-  const lv=(D.latest||[]).slice().sort((a,b)=>String(b.time).localeCompare(String(a.time)));
-  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"${db(x)}><span class="tm">${clk(x.time,i)}</span><span>${sc(x,i)}${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  const lv=(D.latest||[]).slice().sort((a,b)=>String((b.date||'')+b.time).localeCompare(String((a.date||'')+a.time)));
+  $('live').innerHTML=lv.length?lv.map(x=>`<div class="li${x.alert?' hot':''}"${db(x)}><span class="tm">${when(x,i)}</span><span>${sc(x,i)}${x.alert?`<span class="tag">${L.alert[i]}</span>`:''}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
   const an=D.all_news||[];
-  $('alln').innerHTML=an.length?an.map(x=>`<div class="li"${db(x)}><span class="tm">${clk(x.time,i)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
+  $('alln').innerHTML=an.length?an.map(x=>`<div class="li"${db(x)}><span class="tm">${when(x,i)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${L.empty[i]}</span></div>`;
   $('flt').setAttribute('aria-label',L.fltL[i]);
   $('flt').innerHTML=L.flt.map(f=>`<button type="button" data-f="${f[0]}">${f[1+i]}</button>`).join('');
   applyFilter();

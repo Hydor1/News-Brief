@@ -275,15 +275,16 @@ def normalise(b, cfg, items, market, tz_name):
     n["all_news"] = []
     for x in items:
         sc, ar = scored.get(x["id"], (None, ""))
-        when = x["published"].astimezone(tz).strftime("%H:%M") if x["published"] else ""
-        n["all_news"].append({"score": sc, "time": when, "text": {"en": x["title"], "ar": ar or x["title"]},
+        loc = x["published"].astimezone(tz) if x["published"] else None
+        when, day = (loc.strftime("%H:%M"), loc.strftime("%Y-%m-%d")) if loc else ("", "")
+        n["all_news"].append({"score": sc, "time": when, "date": day, "text": {"en": x["title"], "ar": ar or x["title"]},
                               "sources": [{"name": x["source"], "url": x["link"]}]})
     if not items:  # sample data: items are already written out
         for a in b.get("all_news") or []:
             if isinstance(a, dict) and isinstance(a.get("text"), dict):
                 n["all_news"].append({"score": score_of(a.get("score")), "time": str(a.get("time", ""))[:5],
                                       "text": bi(a.get("text")), "sources": sources(a.get("sources"))})
-    n["all_news"].sort(key=lambda a: a["time"], reverse=True)
+    n["all_news"].sort(key=lambda a: a.get("date", "") + a["time"], reverse=True)
     n["all_news"].sort(key=lambda a: -(a["score"] or 0))
     if items:
         print(f"Scored {len(scored)} of {len(items)} items.")
@@ -293,8 +294,9 @@ def normalise(b, cfg, items, market, tz_name):
             continue
         it = by_id.get(x.get("id"))
         if it:
-            when = it["published"].astimezone(tz).strftime("%H:%M") if it["published"] else ""
-            n["latest"].append({"time": when, "alert": bool(x.get("alert")), "text": bi(x.get("text")),
+            loc = it["published"].astimezone(tz) if it["published"] else None
+            when, day = (loc.strftime("%H:%M"), loc.strftime("%Y-%m-%d")) if loc else ("", "")
+            n["latest"].append({"time": when, "date": day, "alert": bool(x.get("alert")), "text": bi(x.get("text")),
                                 "score": scored.get(it["id"], (score_of(x.get("score")),))[0],
                                 "sources": [{"name": it["source"], "url": it["link"]}], "link": it["link"]})
         elif x.get("time"):  # sample data format
@@ -486,8 +488,8 @@ def main():
             "ar": f"{AR_DAYS[d.weekday()]} {d.day} {AR_MONTHS[d.month - 1]} {d.year} · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت {city_ar}",
         },
         "last_updated": {
-            "en": f"Last updated {fmt_clock(d)} {city_en}",
-            "ar": f"آخر تحديث {fmt_clock(d, True)} بتوقيت {city_ar}",
+            "en": f"Last updated {d:%a} {d.day} {d:%b %Y}, {fmt_clock(d)} {city_en} time",
+            "ar": f"آخر تحديث {AR_DAYS[d.weekday()]} {d.day} {AR_MONTHS[d.month - 1]} {d.year}، {fmt_clock(d, True)} بتوقيت {city_ar}",
         },
         "made_by": f"{provider} / {model}",
         "trusted_sources": cfg.get("trusted_sources", []),
