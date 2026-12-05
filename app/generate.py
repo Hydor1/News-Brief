@@ -107,6 +107,43 @@ def hm(s):
     return int(h) * 60 + int(m)
 
 
+def is_trading_day(d):
+    return d.weekday() < 5 and d.isoformat() not in HOLIDAYS
+
+
+# US stock sessions, New York time. From Sunday 6 Dec 2026 Nasdaq and NYSE Arca
+# trade 23 hours a day, 5 days a week (Nasdaq notice ETA2026-46):
+#   overnight 9 PM-4 AM, pre-market 4-9:30 AM, regular 9:30 AM-4 PM,
+#   after-hours 4-8 PM, break 8-9 PM. The week runs Sunday 9 PM to Friday 8 PM.
+SESSIONS = {
+    "overnight": ("Overnight session", "الجلسة الليلية"),
+    "pre": ("Pre-market", "ما قبل الافتتاح"),
+    "regular": ("Market open", "السوق مفتوح"),
+    "after": ("After-hours", "ما بعد الإغلاق"),
+    "break": ("Short break before the overnight session", "استراحة قصيرة قبل الجلسة الليلية"),
+    "closed": ("Market closed", "السوق مغلق"),
+}
+
+
+def market_session(now_ny):
+    """Which US trading session is running now: overnight, pre, regular, after, break or closed."""
+    d, mins = now_ny.date(), now_ny.hour * 60 + now_ny.minute
+    nxt = d + dt.timedelta(days=1)
+    if mins >= 21 * 60:  # 9 PM onward: overnight trading for the next trading day
+        return "overnight" if is_trading_day(nxt) else "closed"
+    if not is_trading_day(d):
+        return "closed"
+    if mins < 4 * 60:
+        return "overnight"
+    if mins < 9 * 60 + 30:
+        return "pre"
+    if mins < 16 * 60:
+        return "regular"
+    if mins < 20 * 60:
+        return "after"
+    return "break" if is_trading_day(nxt) else "closed"
+
+
 def in_trading_hours(now_ny, cfg):
     lo, hi = (hm(x) for x in cfg["schedule"].get("trading_hours_new_york", ["09:30", "16:00"]))
     return lo <= now_ny.hour * 60 + now_ny.minute <= hi
@@ -221,6 +258,9 @@ def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
     ctx = [
         "## Right now",
         f"- New York time: {now_ny:%A %d %B %Y}, {fmt_clock(now_ny)}",
+        f"- US market right now: {SESSIONS[market_session(now_ny)][0]} (US stocks trade 23 hours a day on weekdays: "
+        "overnight 9 PM-4 AM, pre-market 4-9:30 AM, regular 9:30 AM-4 PM, after-hours 4-8 PM, New York time). "
+        "When a price move happened outside regular hours, say which session.",
         f"- Times below are {tz_name} time (now {fmt_clock(now_local)}). Write any time of day in 12-hour form (5:30 PM), never 24-hour.",
         f"- Watchlist, in this order: {', '.join(cfg['watchlist'])}",
     ]
@@ -506,6 +546,7 @@ def main():
         "checked_at": now_utc.isoformat(timespec="seconds"),
         "mode": mode,
         "watchlist_source": wl_source,
+        "session": dict(zip(("en", "ar"), SESSIONS[market_session(now_ny)])),
         "sources_table": sources_table(cfg),
         "setup_needed": cfg.get("setup_done") is False,
         "repo": repo or prev.get("repo", ""),

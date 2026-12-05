@@ -236,7 +236,7 @@ function render(lang){
   const fixed={'ch-t':'chT','ch-s':'chS','wl-h':'wlH','th-t':'thT','th-w':'thW','wl-n':'wlN','st-h':'stH','cal-h':'calH','src-h':'srcH','th-s1':'s1','th-s2':'s2','th-s3':'s3','lv-h':'lvH','lv-n':'lvN','an-h':'anH','an-n':'anN'};
   for(const k in fixed)$(k).textContent=L[fixed[k]][i];
   $('date').innerHTML=t(D.date_line,i);
-  $('lv-u').innerHTML=t(D.last_updated,i);
+  $('lv-u').innerHTML=t(D.last_updated,i)+(D.session?` · ${t(D.session,i)}`:'');
   $('h1').innerHTML=t(D.headline,i);$('lede').innerHTML=t(D.lede,i);$('ch-n').innerHTML=t(D.movers_note,i);
   $('figs').innerHTML=(D.figures||[]).map(f=>`<div><div class="fig-k">${t(f.label,i)}</div><div class="big${f.positive?' up':''}">${esc(f.value)}</div><div class="fig-n">${t(f.note,i)}</div></div>`).join('');
   $('wl').innerHTML=(D.watchlist||[]).map(r=>`<tr><td class="t">${esc(r.ticker)}</td><td class="w">${t(r.text,i)}${(r.sources||[]).length?` <span class="src">${src(r.sources)}</span>`:''}</td></tr>`).join('');
