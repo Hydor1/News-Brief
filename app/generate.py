@@ -1,6 +1,6 @@
 """Make (or update) the news brief, then build the web page.
 
-GitHub runs this every hour on weekdays. It decides by itself whether it is
+GitHub runs this every 10 minutes on weekdays and hourly at weekends. It decides by itself whether it is
 time for the full pre-market roundup, an hourly update, or nothing.
 
 Each run: collect.py gathers news from free feeds and prices, then ONE AI
@@ -123,10 +123,18 @@ def decide_mode(now_ny, cfg, prev, requested):
     if requested in ("roundup", "update"):
         return requested
     today = now_ny.date().isoformat()
-    if now_ny.weekday() >= 5 or today in HOLIDAYS:
-        print(f"US market closed today ({today}); nothing to do.")
-        return None
     sched = cfg["schedule"]
+    if now_ny.weekday() >= 5 or today in HOLIDAYS:
+        # Market closed (weekend or holiday): still check for news, once an hour.
+        last = prev.get("checked_at") or prev.get("updated_at")
+        every = sched.get("check_every_minutes_closed", 60)
+        if last:
+            age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds() / 60
+            if age < every - 5:
+                print(f"US market closed today ({today}). Last check {age:.0f} min ago; checking hourly. Nothing to do.")
+                return None
+        print(f"US market closed today ({today}); hourly news check.")
+        return "update"
     minutes = now_ny.hour * 60 + now_ny.minute
     roundup_done = prev.get("roundup_date") == today
     # Cron jobs on GitHub can start late, so allow from 30 min before the set time.
