@@ -103,6 +103,20 @@ th.m{text-align:end}
 .li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .li .tm{font-weight:600;font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
 .li.hot .tm{color:var(--acc)}
+.wl td.t button{font:inherit;font-weight:inherit;color:inherit;background:none;border:0;border-bottom:2px solid var(--acc);padding:4px 0;min-height:36px;cursor:pointer;text-align:start}
+.wl td.t button:hover{color:var(--acc)}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:flex;justify-content:center;align-items:flex-start;overflow:auto;padding:4vh 16px}
+.sheet[hidden]{display:none}
+.sheet .in{background:var(--bg);color:var(--ink);width:100%;max-width:760px;padding:20px clamp(16px,3vw,28px) 28px;border-top:4px solid var(--acc)}
+.sheet .hd2{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sheet h2{margin:0}
+.sheet .x2{font:inherit;font-size:28px;line-height:1;background:none;border:0;color:var(--ink);cursor:pointer;min-width:44px;min-height:44px}
+.sheet .fl{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin:14px 0 6px}
+.sheet label{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.sheet select{width:100%;font:inherit;font-size:15px;padding:9px 10px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);min-height:44px}
+.sheet .cnt{font-size:14px;color:var(--mute);margin:8px 0 4px}
+body.lock{overflow:hidden}
+@media(max-width:600px){.sheet{padding:0}.sheet .in{min-height:100%;border-top:0}.sheet .fl{grid-template-columns:1fr 1fr}.sheet .fl>div:first-child{grid-column:1/-1}}
 .li .tm .dt{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);padding:1px 8px;margin-inline-end:8px}
 .upd{font-weight:600;color:var(--acc)}
@@ -174,6 +188,16 @@ th.m{text-align:end}
 <section class="band foot"><div class="wrap" id="foot"></div></section>
 
 <script id="brief-data" type="application/json">__BRIEF_JSON__</script>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh-h"><div class="in">
+  <div class="hd2"><h2 id="sh-h"></h2><button type="button" class="x2" id="sh-x">×</button></div>
+  <div class="fl">
+    <div><label for="sh-d" id="sh-dl"></label><select id="sh-d"></select></div>
+    <div><label for="sh-lo" id="sh-lol"></label><select id="sh-lo"></select></div>
+    <div><label for="sh-hi" id="sh-hil"></label><select id="sh-hi"></select></div>
+  </div>
+  <p class="cnt" id="sh-c"></p>
+  <div class="live" id="sh-list"></div>
+</div></div>
 <script>
 {
 const D=JSON.parse(document.getElementById('brief-data').textContent);
@@ -195,6 +219,9 @@ setup:["This page is using the starter settings. <a href=\"settings.html\">Open 
 noWl:["No stocks yet. Add yours in <a href=\"settings.html\">Settings</a>.","لا توجد أسهم بعد. أضف أسهمك من <a href=\"settings.html\">الإعدادات</a>."],
 chBig:["Big companies' moves today","تحركات الشركات الكبرى اليوم"],
 ampm:[["AM","PM"],["ص","م"]],
+stk:{h:["news","أخبار"],date:["Date","التاريخ"],all:["All dates (last 30 days)","كل التواريخ (آخر 30 يوماً)"],today:["Today","اليوم"],d7:["Last 7 days","آخر 7 أيام"],
+ lo:["Importance from","الأهمية من"],hi:["to","إلى"],n:["stories","عدد الأخبار"],none:["No news for this stock with these filters.","لا توجد أخبار لهذا السهم بهذه الفلاتر."],
+ open:["Show all news for","عرض كل أخبار"],close:["Close","إغلاق"],load:["Loading…","جارٍ التحميل…"]},
 thL:["Theme","المظهر"],wlS:["List synced from","القائمة متزامنة من"],
 themes:[["","Main (follows device)","الأساسي (حسب الجهاز)"],["classic","Light · Classic","فاتح · كلاسيكي"],["sand","Light · Sand","فاتح · رملي"],["ice","Light · Ice","فاتح · ثلجي"],["night","Dark · Night","داكن · ليلي"],["graphite","Dark · Graphite","داكن · رصاصي"],["midnight","Dark · Midnight","داكن · كحلي"]]
 };
@@ -219,6 +246,40 @@ function clk(s,i){const m=/^(\d{1,2}):(\d{2})$/.exec(String(s||''));if(!m)return
 // Date above the time, like "Dec 4" / "4 ديسمبر".
 const MON=[['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']];
 function when(x,i){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(x.date||'');const d=m?(i?`${+m[3]} ${MON[1][+m[2]-1]}`:`${MON[0][+m[2]-1]} ${+m[3]}`):'';return (d?`<small class="dt">${d}</small>`:'')+clk(x.time,i)}
+// ---- One stock's news: tap a ticker in the watchlist.
+let HIST=null,STK='',stkLast=null;
+const isoDay=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+function stkItems(tk){const seen=new Set(),out=[];
+  const add=x=>{const u=((x.sources||[])[0]||{}).url||'';const k=u||((x.date||'')+x.time+(x.text||{}).en);if(seen.has(k))return;seen.add(k);out.push(x)};
+  (D.all_news||[]).filter(x=>(x.tickers||[]).includes(tk)).forEach(add);
+  ((HIST&&HIST.stocks&&HIST.stocks[tk])||[]).forEach(add);
+  return out.sort((a,b)=>String((b.date||'')+b.time).localeCompare(String((a.date||'')+a.time)))}
+function dayName(iso,i){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);return m?(i?`${+m[3]} ${MON[1][+m[2]-1]} ${m[1]}`:`${MON[0][+m[2]-1]} ${+m[3]}, ${m[1]}`):iso}
+function stkDraw(){if(!STK)return;const i=document.documentElement.lang==='ar'?1:0,S=L.stk;
+  $('sh-h').textContent=`${STK} ${S.h[i]}`;$('sh-x').setAttribute('aria-label',S.close[i]);
+  $('sh-dl').textContent=S.date[i];$('sh-lol').textContent=S.lo[i];$('sh-hil').textContent=S.hi[i];
+  const items=stkItems(STK);const keep=(id,def)=>$(id).value||def;
+  const dv=keep('sh-d','all'),lo=+keep('sh-lo','1'),hi=+keep('sh-hi','10');
+  const days=[...new Set(items.map(x=>x.date).filter(Boolean))].sort().reverse();
+  $('sh-d').innerHTML=[['all',S.all[i]],['today',S.today[i]],['d7',S.d7[i]],...days.map(d=>[d,dayName(d,i)])].map(([v,l])=>`<option value="${v}"${v===dv?' selected':''}>${esc(l)}</option>`).join('');
+  const nums=[...Array(10)].map((_,k)=>k+1);
+  $('sh-lo').innerHTML=nums.map(n=>`<option${n===lo?' selected':''}>${n}</option>`).join('');
+  $('sh-hi').innerHTML=nums.map(n=>`<option${n===hi?' selected':''}>${n}</option>`).join('');
+  const today=isoDay(new Date()),wk=isoDay(new Date(Date.now()-6*864e5));
+  const a=Math.min(lo,hi),b=Math.max(lo,hi),full=a===1&&b===10;
+  const shown=items.filter(x=>{const d=x.date||'';
+    if(dv==='today'&&d!==today)return false;if(dv==='d7'&&d<wk)return false;if(/^\d{4}-/.test(dv)&&d!==dv)return false;
+    const n=Number(x.score);return n?(n>=a&&n<=b):full});
+  $('sh-c').textContent=HIST===null?S.load[i]:(i?`${S.n[1]}: ${shown.length}`:`${shown.length} ${S.n[0]}`);
+  $('sh-list').innerHTML=shown.length?shown.map(x=>`<div class="li"><span class="tm">${when(x,i)}</span><span>${sc(x,i)}${t(x.text,i)} <span class="src">${src(x.sources)}</span></span></div>`).join(''):`<div class="li"><span></span><span>${S.none[i]}</span></div>`}
+function stkOpen(tk,btn){STK=tk;stkLast=btn;['sh-d','sh-lo','sh-hi'].forEach(id=>$(id).value='');$('sh-d').innerHTML='';$('sh-lo').innerHTML='';$('sh-hi').innerHTML='';
+  $('sheet').hidden=false;document.body.classList.add('lock');stkDraw();$('sh-x').focus();
+  if(HIST===null)fetch('history.json',{cache:'no-store'}).then(r=>r.ok?r.json():{stocks:{}}).catch(()=>({stocks:{}})).then(h=>{HIST=h||{stocks:{}};stkDraw()})}
+function stkClose(){$('sheet').hidden=true;document.body.classList.remove('lock');STK='';if(stkLast)stkLast.focus()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-stk]');if(b)stkOpen(b.dataset.stk,b)});
+$('sh-x').onclick=stkClose;$('sheet').onclick=e=>{if(e.target.id==='sheet')stkClose()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&STK)stkClose()});
+['sh-d','sh-lo','sh-hi'].forEach(id=>$(id).onchange=stkDraw);
 function movers(){
   const m=(D.movers||[]).map(x=>[x.ticker,num(x.pct)]);
   if(!m.length){$('movers').innerHTML='';return}
@@ -239,7 +300,7 @@ function render(lang){
   $('lv-u').innerHTML=t(D.last_updated,i)+(D.session?` · ${t(D.session,i)}`:'');
   $('h1').innerHTML=t(D.headline,i);$('lede').innerHTML=t(D.lede,i);$('ch-n').innerHTML=t(D.movers_note,i);
   $('figs').innerHTML=(D.figures||[]).map(f=>`<div><div class="fig-k">${t(f.label,i)}</div><div class="big${f.positive?' up':''}">${esc(f.value)}</div><div class="fig-n">${t(f.note,i)}</div></div>`).join('');
-  $('wl').innerHTML=(D.watchlist||[]).map(r=>`<tr><td class="t">${esc(r.ticker)}</td><td class="w">${t(r.text,i)}${(r.sources||[]).length?` <span class="src">${src(r.sources)}</span>`:''}</td></tr>`).join('');
+  $('wl').innerHTML=(D.watchlist||[]).map(r=>`<tr><td class="t"><button type="button" data-stk="${esc(r.ticker)}" title="${esc(L.stk.open[i]+' '+r.ticker)}">${esc(r.ticker)}</button></td><td class="w">${t(r.text,i)}${(r.sources||[]).length?` <span class="src">${src(r.sources)}</span>`:''}</td></tr>`).join('');
   const lab=s=>L.lab[s.label]?`<span class="tag">${L.lab[s.label][i]}</span>`:'';
   $('stories').innerHTML=(D.stories||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${lab(s)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${s.why?`<p class="why"><b>${L.why[i]}</b> ${t(s.why,i)} <i>(${L.an[i]})</i></p>`:''}<p class="src">${src(s.sources)}</p></article>`).join('');
   $('stories').innerHTML+=(D.also_noted||[]).map(s=>`<article class="st"${db(s)}><h3>${sc(s,i)}${t(s.title,i)}</h3><p>${t(s.body,i)}</p>${(s.sources||[]).length?`<p class="src">${src(s.sources)}</p>`:''}</article>`).join('');
@@ -264,6 +325,7 @@ function render(lang){
   const cur=document.documentElement.dataset.skin||'';
   $('theme').innerHTML=L.themes.map(x=>`<option value="${x[0]}"${x[0]===cur?' selected':''}>${x[1+i]}</option>`).join('');
   try{localStorage.setItem('lang',lang)}catch(e){}
+  stkDraw();
 }
 let CL=new Set();try{CL=new Set(JSON.parse(localStorage.getItem('collapsed')||'[]'))}catch(e){}
 function paintCollapse(i){

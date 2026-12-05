@@ -273,6 +273,74 @@ def build_prompt(cfg, items, market, now_ny, now_local, tz_name):
 SHAPE_KEYS = ["headline", "lede", "latest", "watchlist", "stories", "also_noted", "all_news", "upcoming", "summary", "footer"]
 
 
+# Company names, so a headline that says "Tesla" counts as TSLA news. Add your
+# own in settings as "watchlist_names": {"TICKER": ["Name", "Other name"]}.
+NAMES = {
+    "TSLA": ["Tesla"], "AAPL": ["Apple", "iPhone"], "META": ["Meta Platforms", "Meta", "Facebook", "Instagram"],
+    "AMZN": ["Amazon", "AWS"], "NVDA": ["Nvidia"], "MSFT": ["Microsoft"], "GOOG": ["Alphabet", "Google"],
+    "GOOGL": ["Alphabet", "Google"], "AVGO": ["Broadcom"], "RKLB": ["Rocket Lab"], "PLTR": ["Palantir"],
+    "AMD": ["AMD", "Advanced Micro Devices"], "MARA": ["MARA Holdings", "Marathon Digital"], "HYMC": ["Hycroft"],
+    "ARM": ["Arm Holdings"], "IONQ": ["IonQ"], "SOFI": ["SoFi"], "ENPH": ["Enphase"], "ASML": ["ASML"],
+    "SPCX": ["SpaceX"], "BTCUSD": ["Bitcoin", "BTC"], "ETHUSD": ["Ether", "Ethereum"], "TSM": ["TSMC", "Taiwan Semiconductor"],
+    "INTC": ["Intel"], "NFLX": ["Netflix"], "ORCL": ["Oracle"], "CRM": ["Salesforce"], "COIN": ["Coinbase"],
+    "MSTR": ["MicroStrategy", "Strategy Inc"], "JPM": ["JPMorgan"], "XOM": ["Exxon"], "SMCI": ["Super Micro"],
+}
+
+
+def ticker_matcher(cfg):
+    """Return a function: news item -> list of watchlist tickers it is about."""
+    extra = cfg.get("watchlist_names") or {}
+    pats = []
+    for t in cfg.get("watchlist") or []:
+        words = [t] + list(NAMES.get(t, [])) + list(extra.get(t, []))
+        if t.endswith("USD") and len(t) > 3:
+            words.append(t[:-3])
+        rx = re.compile(r"(?<![A-Za-z0-9])(" + "|".join(re.escape(w) for w in words if w) + r")(?![A-Za-z0-9])")
+        pats.append((t, rx))
+
+    def match(x):
+        found = [x["ticker"]] if x.get("ticker") else []
+        text = x.get("title", "") + " " + (x.get("summary") or "")
+        found += [t for t, rx in pats if t not in found and rx.search(text)]
+        return found
+    return match
+
+
+HISTORY_PATH = os.path.join(ROOT, "site", "history.json")
+HISTORY_DAYS = 30
+
+
+def update_history(path, all_news, keep_days=HISTORY_DAYS, per_ticker=200, reset=False):
+    """Keep each watchlist stock's news for 30 days, so its page can be filtered by date."""
+    hist = {} if reset else (load_json(path, {}) or {})
+    stocks = hist.get("stocks", {}) if isinstance(hist.get("stocks"), dict) else {}
+    for a in all_news:
+        url = (a.get("sources") or [{}])[0].get("url", "")
+        if not a.get("tickers") or not url or not a.get("date"):
+            continue
+        row = {"date": a["date"], "time": a.get("time", ""), "score": a.get("score"), "text": a["text"], "sources": a["sources"]}
+        for t in a["tickers"]:
+            lst = stocks.setdefault(t, [])
+            old = next((r for r in lst if (r.get("sources") or [{}])[0].get("url") == url), None)
+            if old:
+                old["score"] = row["score"] or old.get("score")
+                if row["text"].get("ar") and row["text"]["ar"] != row["text"]["en"]:
+                    old["text"] = row["text"]
+            else:
+                lst.append(dict(row))
+    cutoff = (dt.date.today() - dt.timedelta(days=keep_days)).isoformat()
+    for t in list(stocks):
+        lst = sorted((r for r in stocks[t] if r.get("date", "") >= cutoff), key=lambda r: r["date"] + r.get("time", ""), reverse=True)
+        if lst:
+            stocks[t] = lst[:per_ticker]
+        else:
+            del stocks[t]
+    out = {"days": keep_days, "stocks": stocks}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    return out
+
+
 def score_of(v):
     """A whole number from 1 to 10, or None if the AI didn't give a usable score."""
     try:
@@ -321,16 +389,19 @@ def normalise(b, cfg, items, market, tz_name):
         if isinstance(a, dict) and a.get("id") in by_id:
             scored[a["id"]] = (score_of(a.get("score")), str(a.get("ar") or ""))
     n["all_news"] = []
+    about = ticker_matcher(cfg)
     for x in items:
         sc, ar = scored.get(x["id"], (None, ""))
         loc = x["published"].astimezone(tz) if x["published"] else None
         when, day = (loc.strftime("%H:%M"), loc.strftime("%Y-%m-%d")) if loc else ("", "")
-        n["all_news"].append({"score": sc, "time": when, "date": day, "text": {"en": x["title"], "ar": ar or x["title"]},
+        n["all_news"].append({"score": sc, "time": when, "date": day, "tickers": about(x), "text": {"en": x["title"], "ar": ar or x["title"]},
                               "sources": [{"name": x["source"], "url": x["link"]}]})
     if not items:  # sample data: items are already written out
         for a in b.get("all_news") or []:
             if isinstance(a, dict) and isinstance(a.get("text"), dict):
                 n["all_news"].append({"score": score_of(a.get("score")), "time": str(a.get("time", ""))[:5],
+                                      "date": str(a.get("date") or dt.datetime.now(tz).date().isoformat()),
+                                      "tickers": about({"title": bi(a.get("text"))["en"]}),
                                       "text": bi(a.get("text")), "sources": sources(a.get("sources"))})
     n["all_news"].sort(key=lambda a: a.get("date", "") + a["time"], reverse=True)
     n["all_news"].sort(key=lambda a: -(a["score"] or 0))
@@ -557,6 +628,11 @@ def main():
     with open(brief_path, "w", encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=1)
     print("wrote", render(brief))
+    try:
+        h = update_history(HISTORY_PATH, brief.get("all_news", []), reset=fresh_copy)
+        print(f"Stock news history: {sum(len(v) for v in h['stocks'].values())} items for {len(h['stocks'])} stocks.")
+    except Exception as e:
+        print(f"Could not update the stock news history ({e}).")
     if ai_ok:  # only mark headlines as handled once the AI has actually summarized them
         keys = [item_key(x) for x in items]
         state = {"seen": (keys + [k for k in state.get("seen", []) if k not in set(keys)])[:3000],
