@@ -1,12 +1,20 @@
 name: News brief
 
 on:
+  # Every 10 minutes, Monday to Friday (UTC), and once an hour at weekends. The script decides what to do:
+  # the 8:30 AM New York roundup, a headline check every 10 minutes during US
+  # trading hours, or once an hour otherwise. It only calls the AI when there
+  # are new headlines. Free and unlimited when the repository is public.
+  # GitHub sometimes starts scheduled runs a few minutes late; that's normal.
   schedule:
-    - cron: "30 12-21 * * 1-5"
+    - cron: "*/10 * * * 1-5"
+  # Saturday and Sunday (and market holidays): one news check an hour.
+    - cron: "7 * * * 0,6"
+  # Lets you press "Run workflow" by hand on the Actions tab.
   workflow_dispatch:
     inputs:
       mode:
-        description: "roundup = full brief now, update = hourly update now, auto = follow the clock"
+        description: "roundup = full brief now, update = update now, auto = follow the clock"
         default: roundup
         type: choice
         options: [roundup, update, auto]
@@ -23,12 +31,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
+
       - run: pip install -r requirements.txt
+
       - name: Write the brief
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
@@ -36,17 +47,20 @@ jobs:
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
           AI_MODEL: ${{ vars.AI_MODEL }}
           WATCHLIST_URL: ${{ vars.WATCHLIST_URL }}
+          SEC_CONTACT_EMAIL: ${{ vars.SEC_CONTACT_EMAIL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python app/generate.py --mode "${{ github.event.inputs.mode || 'auto' }}"
+
       - name: Save the new page
         run: |
           git config user.name "news-brief-bot"
           git config user.email "news-brief-bot@users.noreply.github.com"
-          git add site/
+          git add site/ state/ 2>/dev/null || git add site/
           if git diff --cached --quiet; then
             echo "No changes."
           else
             git commit -m "Brief update $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash || true
             git push
           fi
