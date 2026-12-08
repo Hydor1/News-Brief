@@ -23,6 +23,18 @@ const MAX_CONFIG_BYTES = 45000; // GitHub variables hold up to 48 KB
 const enc = new TextEncoder();
 
 export default {
+  // Cloudflare's timer (see "triggers" in wrangler.jsonc). GitHub's own timer
+  // often skips or delays runs, so this starts the brief workflow reliably.
+  // It sends mode "auto": the app itself decides whether it's time for the
+  // roundup, a check, or nothing, and only asks the AI when there is new news.
+  async scheduled(event, env, ctx) {
+    if (setupProblem(env)) {
+      console.log("Timer: GITHUB_TOKEN or GITHUB_REPO missing; nothing started.");
+      return;
+    }
+    ctx.waitUntil(startRun(env, "auto").then((r) => console.log("Timer:", r.started ? "run started" : r.note)));
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
@@ -219,17 +231,20 @@ async function saveConfig(request, env, url) {
   if (!r.ok) return json({ error: await ghError(r, "Saving") }, 502);
 
   // Start a run now so the page shows the new settings in a few minutes.
-  let started = false, runNote = "";
+  const r2 = await startRun(env, "update");
+  return json({ ok: true, started: r2.started, note: r2.note });
+}
+
+async function startRun(env, mode) {
   try {
     const info = await gh(env, "");
     const branch = info.ok ? (await info.json()).default_branch || "main" : "main";
-    const d = await gh(env, "/actions/workflows/brief.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: branch, inputs: { mode: "update" } }) });
-    started = d.status === 204 || d.ok;
-    if (!started) runNote = await ghError(d, "Starting the update");
+    const d = await gh(env, "/actions/workflows/brief.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: branch, inputs: { mode } }) });
+    if (d.status === 204 || d.ok) return { started: true, note: "" };
+    return { started: false, note: await ghError(d, "Starting the update") };
   } catch (e) {
-    runNote = String(e.message || e);
+    return { started: false, note: String(e.message || e) };
   }
-  return json({ ok: true, started, note: runNote });
 }
 
 // ----------------------------------------------------------------- helpers

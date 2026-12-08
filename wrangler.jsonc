@@ -11,5 +11,10 @@
     "binding": "ASSETS",
     "run_worker_first": true
   },
-  "keep_vars": true
+  "keep_vars": true,
+  // Cloudflare's timer (UTC). It starts the brief on GitHub, because GitHub's
+  // own timer is unreliable. Every 10 minutes on weekdays, hourly at weekends.
+  "triggers": {
+    "crons": ["*/10 * * * MON-FRI", "7 * * * SAT,SUN"]
+  }
 }

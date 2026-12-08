@@ -179,7 +179,7 @@ def decide_mode(now_ny, cfg, prev, requested):
         return "roundup"
     trading = in_trading_hours(now_ny, cfg)
     every = sched.get("check_every_minutes_trading", 10) if trading else sched.get("check_every_minutes_other", 60)
-    if not trading and every >= 60 and now_ny.minute >= 12:
+    if not trading and every >= 60 and now_ny.minute >= 10:
         print("Outside US trading hours: checking once an hour, at the top of the hour. Nothing to do.")
         return None
     last = prev.get("checked_at") or prev.get("updated_at")
