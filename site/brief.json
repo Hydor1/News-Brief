@@ -2165,42 +2165,6 @@
    ]
   },
   {
-   "score": 6,
-   "time": "21:14",
-   "date": "2026-12-09",
-   "tickers": [
-    "MSFT"
-   ],
-   "text": {
-    "en": "Microsoft Stock (NASDAQ:MSFT) Sinks as it Warns About New AI-Only Language: Neuralese",
-    "ar": "سهم مايكروسوفت يهبط مع تحذيره بشأن لغة جديدة تعتمد حصرياً على الذكاء الاصطناعي: Neuralese"
-   },
-   "sources": [
-    {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTRLTXQ2S1hTV3Z3WDBHd1dyR3pfWVBBVmxGek0xZ3pZR3RwcU4zRlQtRmhUUnJVSEZ2eWEzMjEzM3dQOHU2QmQzbXNjV09PZHJEWm1JSF9TNTc0dGFFRVpnVUZsM0xZNllwTEpoQjRMOVl3aDFRYXg4Q2sxTjE3Q2dCUE1vMi1nSkQ0aVlBejZvdmc2Z1Njak9POTBfV1JSbWlYanVqSFNsM0pselR6UA?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "21:11",
-   "date": "2026-12-09",
-   "tickers": [
-    "NVDA"
-   ],
-   "text": {
-    "en": "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens",
-    "ar": "نيفيديا تحصل على صفقة التوأم الرقمي للجيل السادس وسط تعمق النقاشات بين صفقة رابحة أو مخاطرة"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUcycHEwdWtlTWF2cEVWLVUyMDZxbHZDS19ZV1M1MWlYQ0lDLXZoWVdnRmdReC1GMENwbWY5YUhEc1g3RlRmbU5EQXBZYkg3aUdRLXYwQTE0NERZckNnQm92Q0c0VklyS2w3Tk02UHZ2M1FaSEVsTHM1X04tZEplWDBrdnJ4TmxjVWZHcllsWWtlLUpyTEUwdA?oc=5"
-    }
-   ]
-  },
-  {
    "score": 5,
    "time": "17:40",
    "date": "2026-12-10",
@@ -2919,12 +2883,82 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lTHVNbl9zU09seExWcERoU3dWc2lRTkFxcnllOGJiZU1tbk42Z25QOWM0TWlyY0pkakg1R2IwbHFBRVhCeWZtcks1bDNOQ284bkw1V0R2X0F5OGN2cDgzdkhRMEF0VEhFNjVycg?oc=5"
     }
    ]
+  },
+  {
+   "score": null,
+   "time": "18:34",
+   "date": "2026-12-10",
+   "tickers": [
+    "BTQ"
+   ],
+   "text": {
+    "en": "BTQ Technologies climbs 11% as shares continue to rebound from recent slide (BTQ:NASDAQ)",
+    "ar": "BTQ Technologies climbs 11% as shares continue to rebound from recent slide (BTQ:NASDAQ)"
+   },
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzZubFBudTRZNVRFNlJFMmlRZ0U2SHVldURfWnNBeFltc0labFhpb0p1WVNfa1VxWVQwdXBOUlZGcE1jcm5WOXVEUFVxLW1BVDZEUzVXWFhjVzlVbnZIX25GU3BLd0tBQldTbmhxckpYRERGSFdySi15djlzMGMzaTdudmthUmE4UmpKTUpDN2JLMWc5b2RCZkh5aTlXNGJ0VFVZeTg1OWswZG5GZ21kQ1VR?oc=5"
+    }
+   ]
+  },
+  {
+   "score": null,
+   "time": "05:03",
+   "date": "2026-12-10",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "text": {
+    "en": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+    "ar": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD"
+   },
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDg5N3lHUHNudlBFal83Q3A3aW1oc0ZEY1VxbUJYZW15SUVhckNlYUlpSElpYUhraWFmVnJ4QW93SjRsTVhZcTZCMWJ3blBSMm95T3FUd3pndndjY1FKSGVrSEw1cWpiWC04bnJvRUtERzZxUWJuRG03WUVXaC1LQUNseWRVYlF4aHFDcTY4N0lRU25LbUpPYTlVUlpCbkZHeU9PanY4OUFiUQ?oc=5"
+    }
+   ]
   }
  ],
  "latest": [
   {
-   "time": "18:02",
+   "time": "18:34",
    "date": "2026-12-10",
+   "alert": false,
+   "text": {
+    "en": "BTQ Technologies climbs 11% as shares continue to rebound from recent slide (BTQ:NASDAQ)",
+    "ar": "BTQ Technologies climbs 11% as shares continue to rebound from recent slide (BTQ:NASDAQ)"
+   },
+   "score": null,
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzZubFBudTRZNVRFNlJFMmlRZ0U2SHVldURfWnNBeFltc0labFhpb0p1WVNfa1VxWVQwdXBOUlZGcE1jcm5WOXVEUFVxLW1BVDZEUzVXWFhjVzlVbnZIX25GU3BLd0tBQldTbmhxckpYRERGSFdySi15djlzMGMzaTdudmthUmE4UmpKTUpDN2JLMWc5b2RCZkh5aTlXNGJ0VFVZeTg1OWswZG5GZ21kQ1VR?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzZubFBudTRZNVRFNlJFMmlRZ0U2SHVldURfWnNBeFltc0labFhpb0p1WVNfa1VxWVQwdXBOUlZGcE1jcm5WOXVEUFVxLW1BVDZEUzVXWFhjVzlVbnZIX25GU3BLd0tBQldTbmhxckpYRERGSFdySi15djlzMGMzaTdudmthUmE4UmpKTUpDN2JLMWc5b2RCZkh5aTlXNGJ0VFVZeTg1OWswZG5GZ21kQ1VR?oc=5"
+  },
+  {
+   "time": "05:03",
+   "date": "2026-12-10",
+   "alert": false,
+   "text": {
+    "en": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+    "ar": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD"
+   },
+   "score": null,
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDg5N3lHUHNudlBFal83Q3A3aW1oc0ZEY1VxbUJYZW15SUVhckNlYUlpSElpYUhraWFmVnJ4QW93SjRsTVhZcTZCMWJ3blBSMm95T3FUd3pndndjY1FKSGVrSEw1cWpiWC04bnJvRUtERzZxUWJuRG03WUVXaC1LQUNseWRVYlF4aHFDcTY4N0lRU25LbUpPYTlVUlpCbkZHeU9PanY4OUFiUQ?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDg5N3lHUHNudlBFal83Q3A3aW1oc0ZEY1VxbUJYZW15SUVhckNlYUlpSElpYUhraWFmVnJ4QW93SjRsTVhZcTZCMWJ3blBSMm95T3FUd3pndndjY1FKSGVrSEw1cWpiWC04bnJvRUtERzZxUWJuRG03WUVXaC1LQUNseWRVYlF4aHFDcTY4N0lRU25LbUpPYTlVUlpCbkZHeU9PanY4OUFiUQ?oc=5"
+  },
+  {
+   "time": "18:02",
    "alert": true,
    "text": {
     "en": "Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook",
@@ -2941,7 +2975,6 @@
   },
   {
    "time": "14:44",
-   "date": "2026-12-10",
    "alert": true,
    "text": {
     "en": "Elon Musk’s Tesla-SpaceX merger is dead after talks broke down over valuation",
@@ -2958,7 +2991,6 @@
   },
   {
    "time": "09:05",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "TSMC’s November sales jump 64% as AI chip demand remains strong",
@@ -2975,7 +3007,6 @@
   },
   {
    "time": "23:35",
-   "date": "2026-12-09",
    "alert": true,
    "text": {
     "en": "Microsoft stock falls over 4% amid China AI access concerns",
@@ -2992,7 +3023,6 @@
   },
   {
    "time": "23:36",
-   "date": "2026-12-09",
    "alert": false,
    "text": {
     "en": "Cloudflare stock falls amid breach rumors and crypto backlash",
@@ -3009,7 +3039,6 @@
   },
   {
    "time": "00:49",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Nvidia cuts CEO Jensen Huang's salary to $1 per year and files 10-Q",
@@ -3026,7 +3055,6 @@
   },
   {
    "time": "00:11",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Microsoft shareholders vote on splitting chair and CEO roles with Satya Nadella drawing 95.46% support",
@@ -3043,7 +3071,6 @@
   },
   {
    "time": "05:54",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "House passes bill restricting stock trades by Congress",
@@ -3060,7 +3087,6 @@
   },
   {
    "time": "18:17",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
@@ -3077,7 +3103,6 @@
   },
   {
    "time": "18:09",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Nvidia: Hugeness Just Went On Sale Ahead Of A Late-Stage Bull Market (NASDAQ:NVDA)",
@@ -3094,7 +3119,6 @@
   },
   {
    "time": "18:09",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Broadcom Shares (AVGO) Tick Up as AI Sales Jump 245% and 2027 Forecast Hits $125 Billion",
@@ -3111,7 +3135,6 @@
   },
   {
    "time": "13:05",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
@@ -3128,7 +3151,6 @@
   },
   {
    "time": "06:20",
-   "date": "2026-12-10",
    "alert": false,
    "text": {
     "en": "Arm Holdings plc (ARM) Stock forecasts",
@@ -3145,7 +3167,6 @@
   },
   {
    "time": "23:14",
-   "date": "2026-12-09",
    "alert": false,
    "text": {
     "en": "NET Jan 2028 400.000 put (NET280121P00400000) Stock Price, News, Quote & History",
@@ -3543,38 +3564,6 @@
     }
    ],
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTRLTXQ2S1hTV3Z3WDBHd1dyR3pfWVBBVmxGek0xZ3pZR3RwcU4zRlQtRmhUUnJVSEZ2eWEzMjEzM3dQOHU2QmQzbXNjV09PZHJEWm1JSF9TNTc0dGFFRVpnVUZsM0xZNllwTEpoQjRMOVl3aDFRYXg4Q2sxTjE3Q2dCUE1vMi1nSkQ0aVlBejZvdmc2Z1Njak9POTBfV1JSbWlYanVqSFNsM0pselR6UA?oc=5"
-  },
-  {
-   "time": "20:07",
-   "alert": false,
-   "text": {
-    "en": "Super Micro Computer stock jumps 7% as tech shares rebound.",
-    "ar": "سهم سوبر ميكرو كمبيوتر يقفز بنسبة 7% مع ارتداد أسهم التكنولوجيا."
-   },
-   "score": 7,
-   "sources": [
-    {
-     "name": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHl1dDlKQUFOZDhiYzlwNFk4bHR2NU53LVJhaDRLblVBMTJsdGhXTThPZjhDZ3JDU0xWN19YWWJ3Q2wybjdoZnhKRXJMUGhpR3o2aWxIMW9LYXdfYzBfOWw4ZEprMm9EUUlRNTAwd1RQZG9rZEx6cnU2T3N4WU81Z2dsTzgtaHRGc0djd0lLVlhJQjJKeDd0WnVNLXRvSnp3Rndv?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHl1dDlKQUFOZDhiYzlwNFk4bHR2NU53LVJhaDRLblVBMTJsdGhXTThPZjhDZ3JDU0xWN19YWWJ3Q2wybjdoZnhKRXJMUGhpR3o2aWxIMW9LYXdfYzBfOWw4ZEprMm9EUUlRNTAwd1RQZG9rZEx6cnU2T3N4WU81Z2dsTzgtaHRGc0djd0lLVlhJQjJKeDd0WnVNLXRvSnp3Rndv?oc=5"
-  },
-  {
-   "time": "20:44",
-   "alert": false,
-   "text": {
-    "en": "AMD stock climbs on leadership shake-up and robotics deal.",
-    "ar": "سهم إي إم دي يصعد على خلفية تغييرات في القيادة وصفقة روبوتات."
-   },
-   "score": 6,
-   "sources": [
-    {
-     "name": "StreetInsider",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckpqbTAtczdrdGxUMk5aM0o2a0NYX2V1elR1UERuNl9SV0ZmcUUzQzF2bGZKeTdwZWNDMG1oaVUyZkVpUGxSNWZUWFRvWjhLdzR4akFicFFVd21HM3h1aXlQOUFVUzRldlZvMDloX3NPczhBZVJTSms3dDNOcmVIZnVoOHo0c2lhekF5MnpLZDlNNTltVDBEYWdxY01mU0dObXpoTmg3aUFaYS1rNWFtMg?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckpqbTAtczdrdGxUMk5aM0o2a0NYX2V1elR1UERuNl9SV0ZmcUUzQzF2bGZKeTdwZWNDMG1oaVUyZkVpUGxSNWZUWFRvWjhLdzR4akFicFFVd21HM3h1aXlQOUFVUzRldlZvMDloX3NPczhBZVJTSms3dDNOcmVIZnVoOHo0c2lhekF5MnpLZDlNNTltVDBEYWdxY01mU0dObXpoTmg3aUFaYS1rNWFtMg?oc=5"
   }
  ],
  "watchlist": [
@@ -4170,8 +4159,8 @@
  "figures": [],
  "movers": [],
  "movers_note": {
-  "en": "Prices at 6:30 PM Riyadh time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
-  "ar": "الأسعار عند 6:30 مساءً بتوقيت الرياض، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم."
+  "en": "Prices at 6:40 PM Riyadh time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
+  "ar": "الأسعار عند 6:40 مساءً بتوقيت الرياض، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم."
  },
  "feeds_report": {
   "worked": [
@@ -4194,6 +4183,10 @@
   ],
   "failed": []
  },
+ "notice": {
+  "en": "The AI was busy at the last update, so the newest headlines below are shown without summaries or scores. They'll be added at the next successful update.",
+  "ar": "كان الذكاء الاصطناعي مشغولاً عند آخر تحديث، لذلك تظهر أحدث العناوين أدناه دون ملخصات أو درجات أهمية، وستُضاف عند التحديث الناجح التالي."
+ },
  "title": {
   "en": "My Daily Brief",
   "ar": "ملخصي اليومي"
@@ -4203,10 +4196,10 @@
   "ar": "الخميس 10 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"
  },
  "last_updated": {
-  "en": "Last updated Thu 10 Dec 2026, 6:30 PM Riyadh time",
-  "ar": "آخر تحديث الخميس 10 ديسمبر 2026، 6:30 مساءً بتوقيت الرياض"
+  "en": "Last updated Thu 10 Dec 2026, 6:40 PM Riyadh time",
+  "ar": "آخر تحديث الخميس 10 ديسمبر 2026، 6:40 مساءً بتوقيت الرياض"
  },
- "made_by": "gemini / gemini-3.5-flash-lite",
+ "made_by": "gemini / gemini-flash-latest (unavailable this update)",
  "trusted_sources": [
   {
    "name": "Reuters",
@@ -4320,8 +4313,8 @@
   }
  ],
  "roundup_date": "2026-12-10",
- "updated_at": "2026-12-10T15:30:31+00:00",
- "checked_at": "2026-12-10T15:30:31+00:00",
+ "updated_at": "2026-12-10T15:40:34+00:00",
+ "checked_at": "2026-12-10T15:40:34+00:00",
  "mode": "update",
  "watchlist_source": "TradingView",
  "session": {
