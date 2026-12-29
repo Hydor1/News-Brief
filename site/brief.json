@@ -1,36 +1,52 @@
 {
  "headline": {
-  "en": "Market Brief: AI Chip Stocks and Tech Volatility",
-  "ar": "موجز السوق: أسهم رقائق الذكاء الاصطناعي وتقلبات التكنولوجيا"
+  "en": "Market Brief: Treasury Yields Rise as Investors Await Fed Minutes",
+  "ar": "موجز السوق: ارتفاع عوائد السندات بانتظار محضر اجتماع الاحتياطي الفيدرالي"
  },
  "lede": {
-  "en": "Tech stocks face mixed sentiment as investors weigh AI infrastructure demand against valuation concerns and regulatory scrutiny. Key watchlist names like SMCI and IONQ are experiencing notable volatility amid shifting analyst outlooks and sector-specific headwinds.",
-  "ar": "تواجه أسهم التكنولوجيا مشاعر متباينة حيث يوازن المستثمرون بين الطلب على البنية التحتية للذكاء الاصطناعي ومخاوف التقييم والتدقيق التنظيمي. تشهد أسهم مدرجة في قائمة المراقبة مثل SMCI و IONQ تقلبات ملحوظة وسط تغير نظرة المحللين والرياح المعاكسة الخاصة بالقطاع."
+  "en": "Treasury yields climbed above 5% today as markets prepare for the release of the Federal Reserve's December meeting minutes. Tech stocks face mixed sentiment amid AI infrastructure debates and regulatory scrutiny.",
+  "ar": "ارتفعت عوائد سندات الخزانة فوق 5% اليوم مع ترقب الأسواق لصدور محضر اجتماع الاحتياطي الفيدرالي لشهر ديسمبر. وتواجه أسهم التكنولوجيا مشاعر متباينة وسط نقاشات حول البنية التحتية للذكاء الاصطناعي والتدقيق التنظيمي."
  },
  "summary": {
-  "en": "TSMC faces its worst quarter since 2002 while tech stocks experience volatility.\nTesla faces expanded NHTSA scrutiny over door handles, and Microsoft slips on AI caution.\nSMCI shares fall 4% on dilution concerns as investors re-evaluate AI infrastructure plays.",
-  "ar": "تواجه TSMC أسوأ ربع لها منذ عام 2002 بينما تشهد أسهم التكنولوجيا تقلبات.\nتواجه تسلا تدقيقاً موسعاً من NHTSA بشأن مقابض الأبواب، وتتراجع مايكروسوفت بسبب الحذر من الذكاء الاصطناعي.\nتنخفض أسهم SMCI بنسبة 4% بسبب مخاوف التخفيف بينما يعيد المستثمرون تقييم رهانات البنية التحتية للذكاء الاصطناعي."
+  "en": "Treasury yields rose above 5% as markets await Fed minutes.\nTesla faces a widened safety probe into 3.7 million vehicles.\nMicrosoft stock slipped following CEO Nadella's skepticism on AI.",
+  "ar": "ارتفعت عوائد السندات فوق 5% بانتظار محضر اجتماع الفيدرالي.\nتواجه تسلا تحقيقاً موسعاً في سلامة 3.7 مليون مركبة.\nتراجع سهم مايكروسوفت بعد تشكيك الرئيس التنفيذي ناديلا في الذكاء الاصطناعي."
  },
  "footer": {
-  "en": "This brief drew on reports from MarketWatch, 24/7 Wall St., Seeking Alpha, and various financial news outlets. 'Why it matters' lines are analysis; nothing here is investment advice.",
-  "ar": "استند هذا الموجز إلى تقارير من MarketWatch و24/7 Wall St. وSeeking Alpha ومنافذ إخبارية مالية متنوعة. خطوط 'لماذا يهم' هي تحليل؛ لا شيء هنا يعد نصيحة استثمارية."
+  "en": "This brief drew mainly on CNBC, Seeking Alpha, and Bloomberg. 'Why it matters' lines are analysis; nothing here is investment advice.",
+  "ar": "اعتمد هذا الموجز بشكل أساسي على CNBC وSeeking Alpha وBloomberg. خطوط 'لماذا يهم' هي تحليل؛ لا شيء هنا يعد نصيحة استثمارية."
  },
  "all_news": [
   {
    "score": 9,
-   "time": "17:22",
+   "time": "17:48",
    "date": "2026-12-29",
    "tickers": [
-    "TSM"
+    "TSLA"
    ],
    "text": {
-    "en": "TSMC Stock Is Having Its Worst Quarter Since 2002, Worse Than 2008",
-    "ar": "سهم TSMC يواجه أسوأ ربع له منذ عام 2002"
+    "en": "TSLA: Tesla Door Handle Probe Widens to 3.7M Vehicles",
+    "ar": "توسع تحقيق في مقابض أبواب سيارات تسلا ليشمل 3.7 مليون مركبة"
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVlQVFBncGt4bm5IbDFSUDVKNUNHdnh5MmlkN0hSYkpabjUtYU5SeUF5NGtCcjVka3g0TzJZT0NhX2ZOdkZTaU9EYW1hTnc0eGdsd2NaMklvMHlBTDRmSVM3NEdpUUJ6XzJGVFprcm9OMi12ZlB1TkhVcEtxZjNjYVd2V2pwYS1EUFB2S2t5aUVsdlJkUmVtbjFlZlhjSWdJY1hvWk0wT09LUGZDVFE?oc=5"
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnJUUlVzZjRHNjlJdmFTZ25iUk5IZ0NYSHQ2YVo3MUxsSTdGRVlwVXV5OVlJaUhsWFZNbnRRQlZOZUpGQkZsMno3cU1ualJYdkFmT0pwTXM5YVhXaV85bkl6Vm5vTEg1Yk5iT1pfMmJLT3hwNW9YNnhTRGVha2R3ZVlQWW5kNGw4QlhyeGU2U1NkY2FU?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 8,
+   "time": "17:45",
+   "date": "2026-12-29",
+   "tickers": [],
+   "text": {
+    "en": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "ar": "ارتفاع عوائد السندات بانتظار محضر اجتماع الفيدرالي"
+   },
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
     }
    ]
   },
@@ -43,7 +59,7 @@
    ],
    "text": {
     "en": "Tesla door handles face broader NHTSA engineering analysis (TSLA)",
-    "ar": "مقابض أبواب تسلا تواجه تحليلاً هندسياً أوسع من NHTSA"
+    "ar": "تحليل هندسي أوسع لمقابض أبواب تسلا"
    },
    "sources": [
     {
@@ -61,48 +77,12 @@
    ],
    "text": {
     "en": "Tesla Stock (TSLA) Slides as NHTSA Extends Safety Probe into Millions of Electronic Door Handles",
-    "ar": "سهم تسلا يتراجع مع توسيع NHTSA للتحقيق في مقابض الأبواب"
+    "ar": "تراجع سهم تسلا مع توسع تحقيق السلامة"
    },
    "sources": [
     {
      "name": "TipRanks",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGRwUXhaQVI1NU1sWlBQdE5ULTV2OUhEcm1KWnh4NWRhZU5FejVVTW4yMnpYbTR1ZEVDTGF2aGpJWkFBdTE3MFE4dGVIaVFWZ2I3S0FMM0xDWlNibThUQVhseXpiSFMzNjViMTU3MVIyS2hBWUVxWHNxNnd6SWJscDUxeFR2ZkhyVUt0OU1wTG1uTWJtNkxxc1hvdHNnQjZZUHZxNTFlRGo2SUFSNFFrbV9jX1NuckxleURkZFNjMl92UQ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 8,
-   "time": "11:33",
-   "date": "2026-12-29",
-   "tickers": [
-    "SMCI"
-   ],
-   "text": {
-    "en": "Super Micro Computer (SMCI) Stock Price Prediction: Mizuho trims target to $28 as SMCI tests resistance at $27.67",
-    "ar": "توقعات سعر سهم SMCI: ميزوهو يخفض الهدف"
-   },
-   "sources": [
-    {
-     "name": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDJjUFYyVDRSWUtkRGdOZlVGcS1jb3dpVWxCYUZDTU53d3BEdnJRVXNRZFVEcWpncG5rTUwyMk1oUFNjdW5xVGxrY0RsX3RnQ181cTc2cFdBQmVaYk9xazRjT25aTkdJUWtFQldPODkzMEROVXVPZkxGNkloVnpsWDFtdVE3bGdoSDRrcGlyUUdCTzE1ZGZ1SA?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 8,
-   "time": "21:47",
-   "date": "2026-12-28",
-   "tickers": [
-    "SMCI"
-   ],
-   "text": {
-    "en": "Why Is Super Micro Computer (NASDAQ:SMCI) Stock Falling Today? SMCI Shares Slide 4% as Dilution Concerns Grow",
-    "ar": "لماذا ينخفض سهم SMCI؟ مخاوف التخفيف"
-   },
-   "sources": [
-    {
-     "name": "Stocks Down Under",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5"
     }
    ]
   },
@@ -115,30 +95,12 @@
    ],
    "text": {
     "en": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA)",
-    "ar": "مايكل بيري يقول إن فقاعة الذكاء الاصطناعي انفجرت"
+    "ar": "مايكل بيري: فقاعة الذكاء الاصطناعي انفجرت"
    },
    "sources": [
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 7,
-   "time": "09:10",
-   "date": "2026-12-29",
-   "tickers": [
-    "IONQ"
-   ],
-   "text": {
-    "en": "IonQ (IONQ) Stock Climbs Over 6% Overnight: What's Fueling the Surge",
-    "ar": "سهم IonQ يرتفع خلال الليل"
-   },
-   "sources": [
-    {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHljUEI1a2FPcEs1Y01HOXA2Q0MydVlDRWJ1azFqb1Z4U0xUUHpiMWt1Wmh3d2xUaEMtamVXcWhCMUZHNDJWdXlCWkJFdkRDSlg4VzMtTjFjZi1xN2J0S2JkbUFHS0xVS1J1Qld1YXlvMkhEZE5UX2tndWdBTjRVRWRtLUhwc3BfYmY5S2lmeXRyM3hjd3RoR3lIRDdDMi1hVF80MWxhSkNFd0VZQXNLMGpSUU5FTU9fLXFVMA?oc=5"
     }
    ]
   },
@@ -150,13 +112,31 @@
     "MSFT"
    ],
    "text": {
-    "en": "Microsoft (MSFT) Stock: Nadella Warns AI Industry Must Deliver Real Results",
-    "ar": "مايكروسوفت: ناديلا يحذر من أن صناعة الذكاء الاصطناعي يجب أن تقدم نتائج"
+    "en": "Microsoft (NASDAQ: MSFT) CEO Nadella Warns AI Era Could Mirror Renaissance's Dark Side As Stock Slides Toward First Annual Loss Since 2022",
+    "ar": "ناديلا يحذر من الجانب المظلم للذكاء الاصطناعي"
    },
    "sources": [
     {
-     "name": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNmU3Q4cGo4MEhQaUlJVzNlVncyQ1NpWDVadzdGYTVLblJLaW9GYno5cEZIS1cwSllsWG9MVFVBbFMza25zTlNYTV9HQXNjWkVWZzNYY2t3N3RiTXpKb3FnbFJ0ZGYxZzdUMFpKMk5zRHllZ09JMmtsaHF5ZUVyaml4ZjRVZnA1cmtuUk9aV3hJME1YcVZHRjRKQWk?oc=5"
+     "name": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "time": "21:47",
+   "date": "2026-12-28",
+   "tickers": [
+    "SMCI"
+   ],
+   "text": {
+    "en": "Why Is Super Micro Computer (NASDAQ:SMCI) Stock Falling Today? SMCI Shares Slide 4% as Dilution Concerns Grow",
+    "ar": "تراجع سهم سوبر مايكرو بسبب مخاوف التخفيف"
+   },
+   "sources": [
+    {
+     "name": "Stocks Down Under",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5"
     }
    ]
   },
@@ -169,7 +149,7 @@
    ],
    "text": {
     "en": "Nadella Publicly Doubts Basic AI Premise, Microsoft Stock (NASDAQ:MSFT) Slips",
-    "ar": "ناديلا يشكك في فرضية الذكاء الاصطناعي الأساسية"
+    "ar": "ناديلا يشكك في الذكاء الاصطناعي"
    },
    "sources": [
     {
@@ -187,7 +167,7 @@
    ],
    "text": {
     "en": "Meta Is Having Its Best December Ever, but a Court Just Banned Its Smart Glasses in the Netherlands. What It Means for META Stock.",
-    "ar": "محكمة تحظر النظارات الذكية لشركة ميتا"
+    "ar": "محكمة هولندية تحظر نظارات ميتا"
    },
    "sources": [
     {
@@ -198,19 +178,19 @@
   },
   {
    "score": 6,
-   "time": "16:52",
+   "time": "16:46",
    "date": "2026-12-29",
    "tickers": [
-    "AMD"
+    "NVDA"
    ],
    "text": {
-    "en": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
-    "ar": "OpenAI قد تمتلك 77 مليار دولار من AMD مقابل لا شيء تقريباً"
+    "en": "Nvidia (NVDA) Is the Top Stock at 32 of 40 Big Investors",
+    "ar": "إنفيديا هي السهم المفضل لدى كبار المستثمرين"
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5"
+     "name": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJMzRkeFZCamZzaDliRzUxb2d5VkNPNG83M01peG9neTdUS2FadkpFakFpdjRNYUYtUEI1T1NhaWJ4b29FMUR1bmFXaGdJNmVFRzFQRjhLWDJLUXY4NnBVdWVNNnpjRGJzZ0NKX0ZEWk5lb1RabzU5X2tlOGM?oc=5"
     }
    ]
   },
@@ -223,66 +203,12 @@
    ],
    "text": {
     "en": "AI Agents Would Need “Something Like 40x” More CPUs, Says Cloudflare’s CEO. That’s Great News for AMD and Arm",
-    "ar": "وكلاء الذكاء الاصطناعي يحتاجون إلى 40 ضعفاً من وحدات المعالجة المركزية"
+    "ar": "وكلاء الذكاء الاصطناعي يحتاجون 40 ضعفاً من المعالجات"
    },
    "sources": [
     {
      "name": "TIKR.com",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XUHdCQ0d3bnFWeGY3M09CcmZjM2NIMkVVdGNyd1RzTkFhS1ZOUmlwRUhRY0VUVnhzMnFLc3pKWThWMnhyd1hFWkt5czFPOG1qblpQSXp0cHc4YmE4aWZXM0taSmZvY1l4aXM1Z1pNc00?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "15:32",
-   "date": "2026-12-29",
-   "tickers": [
-    "AVGO"
-   ],
-   "text": {
-    "en": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
-    "ar": "سهم AVGO يعود فوق 400 دولار مع ترقية وتوزيعات أرباح"
-   },
-   "sources": [
-    {
-     "name": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbVpMRFpYRUFIeG9zaDBNSkhjM0JnNndyUFdDbmNpOVlRQnZaNW9XaVJXaGYtTmNROS1jbHYtcHVkVllVQzRYb04xX1F2OHhMYzA1RlBwVERDYmRKZ0E5VWd4SG1tb2l6U2IxNDFib1I2YlJpU2pnQg?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "14:55",
-   "date": "2026-12-29",
-   "tickers": [
-    "RKLB"
-   ],
-   "text": {
-    "en": "Can RKLB's Iridium Acquisition Transform Its Satellite Services?",
-    "ar": "هل يمكن لاستحواذ RKLB على إيريديوم تحويل خدمات الأقمار الصناعية؟"
-   },
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW1ISnJUaEotdmlsS3ItYmZnWWJuYnNIdXVrdWREYmxsNEk4NXIwd3U3eVhVRG05RUdKbXpkRU1MNDh1d240UGRraVBLNVFIXzNLS0tRcFg3cm50WktmYV9UbVctWU9TRHRBemduZFV0dTV1NW96ajBYbTVwLVhwWGZ5N2paNDNLV3QxR3RpTW11dDNvOHcxZTBMSi1IZ1FXQmdaU1F2LVRERk5ROXF0TWY4NkRENk5WdXY4?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "14:47",
-   "date": "2026-12-29",
-   "tickers": [
-    "AVGO"
-   ],
-   "text": {
-    "en": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
-    "ar": "رهان مايكل بيري الجديد على Broadcom قد يكون في وقته"
-   },
-   "sources": [
-    {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDFxQUZiM2J6VWNOX1BEc014TzNsTnQyVEliVU4zWlhERElJWlhQOWdoRFFUZEV5V1NVUXdMOEw5RGttekdIZnVDWENMRHp1MllIdGtIcWpIQTkxMXZST3V1S0kxQm5CTGpyMDEyV2dHNTZtWmV6cmhnN05uVnBRLVktR3NCc1A4OGVuU3BzQjhCYi1H?oc=5"
     }
    ]
   },
@@ -295,7 +221,7 @@
    ],
    "text": {
     "en": "The Rocket Elon Musk Wants to Send to Mars Was Fully Recovered for the First Time. What That Means for SPCX Stock.",
-    "ar": "استرداد صاروخ إيلون ماسك بالكامل لأول مرة"
+    "ar": "استعادة صاروخ سبيس إكس لأول مرة"
    },
    "sources": [
     {
@@ -313,7 +239,7 @@
    ],
    "text": {
     "en": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
-    "ar": "إنفيديا تواجه تهديداً أكبر من فضيحة جنسن هوانغ"
+    "ar": "إنفيديا تواجه تهديداً أكبر من فضيحة جينسن هوانغ"
    },
    "sources": [
     {
@@ -324,56 +250,19 @@
   },
   {
    "score": 6,
-   "time": "13:11",
+   "time": "11:33",
    "date": "2026-12-29",
    "tickers": [
-    "NVDA"
+    "SMCI"
    ],
    "text": {
-    "en": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-    "ar": "هل هناك إعادة تقييم قادمة لأسهم الرقائق؟"
-   },
-   "sources": [
-    {
-     "name": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNY3BpMVN4SHNLZ0NDUnl1WS11UTEzcmNwTXBneFdmajdkWk9SM1lNeTVBZTRZQ3lUUWc2d3YyVkdEYUtvZ2dlM0xRVEYtQXNNYTNFVlFiMGk3ekdVR2VteThCVDQ5bE1rRGdWS3RnY2NKd2hDcnhjM3Q0Q29VTGlZOVB5dUpudjJMWi1ZaVdBSHRyNTJfb0hpN0JtSnMxMEhQMHJuNlBBT3dKaVFqUk9kc2lNbnY1YnNwWkhWU3AyXzB6TXNrZXNIbGNYdWhmekpaUTNHbXpRUkhQcnZsVTdzd0g3ZUNoTG1CVDFNQmlMTWFQQlJPLW1ZQWpqMnhzaHQxNTUxa1V1MjBCMnNRSkRBRW9JT05vVnZoYVBMSUVrVDlzVnE4SVpPVXdzWnMxUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "11:35",
-   "date": "2026-12-29",
-   "tickers": [
-    "MARA"
-   ],
-   "text": {
-    "en": "MARA Holdings (MARA) Stock Price Prediction: $4.96 stock tests recovery after Long Ridge adds 505 MW and financing pressure stays in focus",
-    "ar": "توقعات سعر سهم MARA"
+    "en": "Super Micro Computer (SMCI) Stock Price Prediction: Mizuho trims target to $28 as SMCI tests resistance at $27.67",
+    "ar": "خفض مستهدف سهم سوبر مايكرو"
    },
    "sources": [
     {
      "name": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlB2UzhfMVN2bG1YSEk5YjlmWXlkWGlUUWZLT0syVEJBNjBvQWhBTHM0QUcxRUZHTTltMkxzUmVadlFnNVFJaThTSDlxaUIySmw0S2FXbl9MYjNzM1p1QlJlLXNyNlVEd24tVWk5MDFIVzUxZjBpRVFQdGNnR3JHeEczZ0tqX3R5T05kYmdKWFhOUkYtOHdjc0Fndw?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "09:36",
-   "date": "2026-12-29",
-   "tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "text": {
-    "en": "NVDA vs. TSMC: Cathie Wood Favors One AI Chip Stock Heading into 2027. Which One Has More Upside?",
-    "ar": "إنفيديا ضد TSMC: كاثي وود تفضل أحدهما"
-   },
-   "sources": [
-    {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNclRrYXRLSVZkeWxERVIzbE5fd2R6eW1wY0kwYWVybFRzeGYtdFREYnVfeGg3UHFGTktfRFlwSlRKZ1h4ZFo1cXpSenFpcmlYb1RucThUTWEyeGdWaTB1LU9JTmVha3ZFMk5OdC1kRmduc2NmSVpCdEF1NUFwU1BuTDUwMDhNcGFESXBNVGctcUt1a21XUmhOcFNId1hDQkhjV2ZlNzR2bnM5SXFTYmJ3RDEzSUtXLTUyeWtjQVlQMTk1czhiQ3J5aGR3aw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDJjUFYyVDRSWUtkRGdOZlVGcS1jb3dpVWxCYUZDTU53d3BEdnJRVXNRZFVEcWpncG5rTUwyMk1oUFNjdW5xVGxrY0RsX3RnQ181cTc2cFdBQmVaYk9xazRjT25aTkdJUWtFQldPODkzMEROVXVPZkxGNkloVnpsWDFtdVE3bGdoSDRrcGlyUUdCTzE1ZGZ1SA?oc=5"
     }
    ]
   },
@@ -386,7 +275,7 @@
    ],
    "text": {
     "en": "Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened",
-    "ar": "سهم Agility Robotics ينخفض بنسبة مزدوجة"
+    "ar": "تراجع سهم أجيليتي روبوتيكس"
    },
    "sources": [
     {
@@ -397,75 +286,55 @@
   },
   {
    "score": 6,
-   "time": "00:44",
+   "time": "03:00",
    "date": "2026-12-29",
    "tickers": [
-    "AMZN"
+    "ARQQ"
    ],
    "text": {
-    "en": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
-    "ar": "تنبيه سهم أمازون: توقعات تسريح عمال في 2027"
+    "en": "Arqit Quantum (ARQQ) Falls 5.7%, GF Score 58/100",
+    "ar": "تراجع أركيت كوانتوم"
    },
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek9EeTdlQmQwTTdPUmVXNGdXN0hVTTJOcmlSNkh3Wm9RaWlDZUZqcndTUTdJS1FjNnhHSGlYdTd0bl9rd3RjWGxIeTE4a0JnTEhyRXdWWndXRjE4M0pxY0RuSFAzMVN4TU1xNzVPclRyQ25IN041NEc1aEF2TFJQLWc1Vm5RallhSVY0UWVicUhzWG9mb0NhQg?oc=5"
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5"
     }
    ]
   },
   {
    "score": 6,
-   "time": "22:39",
-   "date": "2026-12-28",
+   "time": "02:22",
+   "date": "2026-12-29",
    "tickers": [
-    "MSFT"
+    "IONQ"
    ],
    "text": {
-    "en": "Microsoft (NASDAQ: MSFT) CEO Nadella Warns AI Era Could Mirror Renaissance's Dark Side As Stock Slides Toward First Annual Loss Since 2022",
-    "ar": "ناديلا يحذر من الجانب المظلم لعصر الذكاء الاصطناعي"
+    "en": "IonQ (NYSE:IONQ) Stock Price Down 4.8% - Should You Sell?",
+    "ar": "تراجع سهم آيون كيو"
    },
    "sources": [
     {
-     "name": "Foreign Policy Journal",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
     }
    ]
   },
   {
    "score": 6,
-   "time": "21:53",
-   "date": "2026-12-28",
+   "time": "02:02",
+   "date": "2026-12-29",
    "tickers": [
     "RKLB"
    ],
    "text": {
-    "en": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
-    "ar": "Rocket Lab تنخفض 23% هذا العام"
+    "en": "Rocket Lab (NASDAQ:RKLB) Stock Falls 4% - What's Next?",
+    "ar": "تراجع سهم روكيت لاب"
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONUpDS0JnMWZGV0R3Q21pRFByVVNnYXF6Xzd4d2I3UDJ2WXJPQ1RqYjFEQjZ1Ql9nR0hUSlJUdTBrZ1V3cjRvd1lPOTZ4UFRxRElCblFFcTVabVRPQjlVNXFQVExVWFpCN0FwRU51YXhjdzdvTWVwcm1kbE9WZjF3VUxoaHBUTEdkc05iRWx3M0JabTJqYUNvTTVqaGY5S0gzbmVsYjNmdlNUWWFlZU9oX2taWXJ0OUZHdmJha25XMnlYaW81X3pFSDdMdW9UZnZTS1dIbk15YTIzVzNaSngxUlBiZ05mZUdSdWEyc2VGSVdMV0hueXc?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 6,
-   "time": "20:47",
-   "date": "2026-12-28",
-   "tickers": [
-    "AVGO",
-    "NVDA",
-    "GOOG"
-   ],
-   "text": {
-    "en": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall - Broadcom (NASDAQ:AVGO), Anth",
-    "ar": "مايكل بيري يختار فائزاً مع سقوط إنفيديا"
-   },
-   "sources": [
-    {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFZUZGdCTlBhcWJiS0tvOTRzbUxaT3dFQkdiZ1FzVklIVEJYV1JGQUVUc3dvaWJhX2ZvVHVtbEdtQ3N5Z0Z3Q243NjRaMHRCR0JPR2RiWXgzc1lvNEVQSkVjdHN0MEdodk5YajRGVF9NSVZiMEhkbldXODhDZjhhaDVsdmtpMXRkUV93NDVrYk82Z3dQSEVUdnJHVzBUMWQwbEo1NDhPbWQ3eXVB?oc=5"
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
     }
    ]
   },
@@ -478,7 +347,7 @@
    ],
    "text": {
     "en": "Is AMD Stock a Buy for 2027?",
-    "ar": "هل سهم AMD فرصة للشراء في 2027؟"
+    "ar": "هل سهم AMD شراء لعام 2027؟"
    },
    "sources": [
     {
@@ -489,73 +358,19 @@
   },
   {
    "score": 5,
-   "time": "16:46",
-   "date": "2026-12-29",
-   "tickers": [
-    "NVDA"
-   ],
-   "text": {
-    "en": "Nvidia (NVDA) Is the Top Stock at 32 of 40 Big Investors",
-    "ar": "إنفيديا هي السهم المفضل لدى 32 من أصل 40 مستثمراً كبيراً"
-   },
-   "sources": [
-    {
-     "name": "FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJMzRkeFZCamZzaDliRzUxb2d5VkNPNG83M01peG9neTdUS2FadkpFakFpdjRNYUYtUEI1T1NhaWJ4b29FMUR1bmFXaGdJNmVFRzFQRjhLWDJLUXY4NnBVdWVNNnpjRGJzZ0NKX0ZEWk5lb1RabzU5X2tlOGM?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "16:24",
-   "date": "2026-12-29",
-   "tickers": [
-    "IONQ"
-   ],
-   "text": {
-    "en": "Biggest stock movers Tuesday: AVAH, LZM, IONQ",
-    "ar": "أكبر الأسهم تحركاً يوم الثلاثاء: AVAH, LZM, IONQ"
-   },
-   "sources": [
-    {
-     "name": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3Y4X3pUdURDZkxsNXlFQ2xlOVU5UGYtbjdPODhCUGdPbkxRa3FuZ2hjOUUwYkZWck5UbkpGOXk5VHNYVUxfX2hmT3BmSUV4SFNhWjNhUmk1bVJXUElfeDdBV21QYm1CTy15QlN5VGJSUjBjTmpTblE0QWNaTjZ4N0V5QWZLZ3FhclJla29BUXByWnhiMW1mYXZkTTVDWnp4a2tWMFI1eDJEODZSSHhxQklkYmR2MHNXOHRoSXplMWczN2s?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "16:14",
+   "time": "16:52",
    "date": "2026-12-29",
    "tickers": [
     "AMD"
    ],
    "text": {
-    "en": "What's Going On With AMD Stock Tuesday?",
-    "ar": "ما الذي يحدث مع سهم AMD يوم الثلاثاء؟"
+    "en": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
+    "ar": "OpenAI قد تمتلك 77 مليار دولار من أسهم AMD"
    },
    "sources": [
     {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHZvU2VnSnZFQll6X2FWVktza05Kdm9Pc0lYMjdXYzZ2T3I3NVBycGxRTGx6ZmtTT1pUczdvb2c4QmJWRVRxYldMQjJJdDJvamRTb3dqa2k5dWVvYkhlaThhT1F0Z1M4Wi1xVVB2Y2JhaURaQkZVVklhTmZsVjdRRGx0UDNyUW9Uc09WM21PdFFGYmNzS3F2YTBEVzdUclBYVWpN?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "16:13",
-   "date": "2026-12-29",
-   "tickers": [
-    "AMZN"
-   ],
-   "text": {
-    "en": "Amazon: Wall Street Wants Spending Cuts-I Don't (NASDAQ:AMZN)",
-    "ar": "أمازون: وول ستريت تريد خفض الإنفاق"
-   },
-   "sources": [
-    {
-     "name": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1hrUVFjbFpCT3pYaFNDTnZmYjZpS0hSOWk2aE5VbWY5RFI0emlDSVpaSGhiMTFHSXV1akZZal96Y3kzNi1jN2xtMzc4N0d1WmN1ZUcyXzNPZVRfTnZPRDk3RjdvamJEcW9Ic0xlelhLYlQxajloanJLZWM3NWZROXNjUUFGRDFtWVlhVkdxQQ?oc=5"
+     "name": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5"
     }
    ]
   },
@@ -568,7 +383,7 @@
    ],
    "text": {
     "en": "Palantir Stock (PLTR): $457M of Value per $6.7M Customer",
-    "ar": "سهم بالانتير: 457 مليون دولار قيمة لكل 6.7 مليون دولار من العملاء"
+    "ar": "تحليل قيمة عملاء بالانتير"
    },
    "sources": [
     {
@@ -579,37 +394,55 @@
   },
   {
    "score": 5,
-   "time": "15:46",
+   "time": "15:32",
    "date": "2026-12-29",
    "tickers": [
-    "AGLT"
+    "AVGO"
    ],
    "text": {
-    "en": "Agility Robotics (AGLT) Stock Price, News & Analysis",
-    "ar": "سعر سهم وأخبار Agility Robotics"
+    "en": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+    "ar": "سهم برودكوم فوق 400 دولار وتوزيعات أرباح"
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZ2U1ZlEtbmZjR0VTVUxBdnl2cG1TSi1hc0xkYmF6SGtqMTU2LUtWWUlpYUVmdElGb2M4MF9fenBaS0RDb2p4aDV4UGNCZw?oc=5"
+     "name": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbVpMRFpYRUFIeG9zaDBNSkhjM0JnNndyUFdDbmNpOVlRQnZaNW9XaVJXaGYtTmNROS1jbHYtcHVkVllVQzRYb04xX1F2OHhMYzA1RlBwVERDYmRKZ0E5VWd4SG1tb2l6U2IxNDFib1I2YlJpU2pnQg?oc=5"
     }
    ]
   },
   {
    "score": 5,
-   "time": "14:40",
+   "time": "14:55",
    "date": "2026-12-29",
    "tickers": [
-    "AMD"
+    "RKLB"
    ],
    "text": {
-    "en": "AMD stock price forecast: Can holiday trading break $460–$484 range?",
-    "ar": "توقعات سعر سهم AMD"
+    "en": "Can RKLB's Iridium Acquisition Transform Its Satellite Services?",
+    "ar": "هل استحواذ روكيت لاب على إيريديوم سيغير خدماتها؟"
    },
    "sources": [
     {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnl4T3F1Z0swUGtDeElGbXJ2YU1iNllhbTIydWgtMVV6TEJGZmRXQ1ZLdF9SREs1bWxPbUcyWGh4TkN5bGhRUURWbTd0RU1Lc3JvLWFwOGNPMDVCcTM0MUREcFMwY2xXc01yYXMxUjZjYS1UdGxBOEJxUE9jdVJMZHpPNjJINU1yNTMwckNJOTg3QQ?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW1ISnJUaEotdmlsS3ItYmZnWWJuYnNIdXVrdWREYmxsNEk4NXIwd3U3eVhVRG05RUdKbXpkRU1MNDh1d240UGRraVBLNVFIXzNLS0tRcFg3cm50WktmYV9UbVctWU9TRHRBemduZFV0dTV1NW96ajBYbTVwLVhwWGZ5N2paNDNLV3QxR3RpTW11dDNvOHcxZTBMSi1IZ1FXQmdaU1F2LVRERk5ROXF0TWY4NkRENk5WdXY4?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "14:47",
+   "date": "2026-12-29",
+   "tickers": [
+    "AVGO"
+   ],
+   "text": {
+    "en": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
+    "ar": "رهان مايكل بيري الجديد على برودكوم"
+   },
+   "sources": [
+    {
+     "name": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDFxQUZiM2J6VWNOX1BEc014TzNsTnQyVEliVU4zWlhERElJWlhQOWdoRFFUZEV5V1NVUXdMOEw5RGttekdIZnVDWENMRHp1MllIdGtIcWpIQTkxMXZST3V1S0kxQm5CTGpyMDEyV2dHNTZtWmV6cmhnN05uVnBRLVktR3NCc1A4OGVuU3BzQjhCYi1H?oc=5"
     }
    ]
   },
@@ -622,30 +455,12 @@
    ],
    "text": {
     "en": "AMD Stock Doubled Because Its Profits Did",
-    "ar": "سهم AMD تضاعف لأن أرباحها تضاعفت"
+    "ar": "تضاعف سهم AMD بسبب الأرباح"
    },
    "sources": [
     {
      "name": "Trefis",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUVqRDFiRkxVbmZCQUZwQ1lETVMyYzlBUndZRzhSNVI3b21YaTRqVkdURXZkX1ROaF9NeUVHdmo4OUlHbWhmV1dyblpiSFBxcnEyck1QcFBlUGlOaFFaby0yRjdVRGZmUmt3NzJtLVJ4SHRxenY1ckwtajZfTC1vVnJBWkQyLThDWE1ESTBZNVZRTl93RE1JUWNXMHd0Q3VKMzN3alpwRlY?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "13:50",
-   "date": "2026-12-29",
-   "tickers": [
-    "NET"
-   ],
-   "text": {
-    "en": "Cloudflare (NYSE:NET) Meets the Minervini Trend Template and High-Growth Momentum Screen, but Its Setup Calls for Patience",
-    "ar": "Cloudflare تلبي معايير الزخم ولكن الإعداد يتطلب الصبر"
-   },
-   "sources": [
-    {
-     "name": "ChartMill",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMmozeE9IMnJ3UVFWRmVlMjR4dG5nakRkandSb0l0UFFtQmtMd1lsbHVBTVRkQWhWemNkTjlJOTdXTURvWEt0ckE3UjVGN1IxN2NRUmdrQVhPekZ3dEFaT1BRbVBQSnZsUUlXc0JidGs1Z25hYkZIbnl1ak1FckV6OUhIVkNDSWRkN3g1eGdreWpjdmpWcE9BOVBnNTQ3YnBnTEhIM3h3WngxT1RHNXFEUHljdVJRSTBNUTMtY01GVEtvNlZXUUpYdEtBZUFMU0stSnctSHJDMVRhYk8yQk52c0x2aGJnUWdoZG5HSV9CT21iek55eWozcUhXUUtIdw?oc=5"
     }
    ]
   },
@@ -658,7 +473,7 @@
    ],
    "text": {
     "en": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus",
-    "ar": "السوق اليوم: انخفاض العقود الآجلة مع مواجهة ترامب لرد فعل عنيف"
+    "ar": "تراجع العقود الآجلة وسط توترات جيوسياسية"
    },
    "sources": [
     {
@@ -669,19 +484,19 @@
   },
   {
    "score": 5,
-   "time": "13:05",
+   "time": "13:11",
    "date": "2026-12-29",
    "tickers": [
-    "MRVL"
+    "NVDA"
    ],
    "text": {
-    "en": "Why Marvell Technology (MRVL) Is Back In The Spotlight",
-    "ar": "لماذا عادت Marvell Technology إلى دائرة الضوء"
+    "en": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+    "ar": "توقعات تعافي قطاع الرقائق في 2027"
    },
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcks5SDRfSXdiSW10WlVvQTBpNEliSm5JWmFudGJMVlgydmRKNjFXT3BmdC1sdFRaT0RjUDE2NVJMMVJlVThjTEhGRE5xMXRaYzFKanZjeDVEWjVLcVQyUWpDb2pyQmxJNFJVV0ZPWFB1UzdTMjFwMVNEOXU1RFRZSEs3T25PS283T3NzT0g1SW5yVWNWaDJXbDI2SWd1dw?oc=5"
+     "name": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNY3BpMVN4SHNLZ0NDUnl1WS11UTEzcmNwTXBneFdmajdkWk9SM1lNeTVBZTRZQ3lUUWc2d3YyVkdEYUtvZ2dlM0xRVEYtQXNNYTNFVlFiMGk3ekdVR2VteThCVDQ5bE1rRGdWS3RnY2NKd2hDcnhjM3Q0Q29VTGlZOVB5dUpudjJMWi1ZaVdBSHRyNTJfb0hpN0JtSnMxMEhQMHJuNlBBT3dKaVFqUk9kc2lNbnY1YnNwWkhWU3AyXzB6TXNrZXNIbGNYdWhmekpaUTNHbXpRUkhQcnZsVTdzd0g3ZUNoTG1CVDFNQmlMTWFQQlJPLW1ZQWpqMnhzaHQxNTUxa1V1MjBCMnNRSkRBRW9JT05vVnZoYVBMSUVrVDlzVnE4SVpPVXdzWnMxUQ?oc=5"
     }
    ]
   },
@@ -694,30 +509,12 @@
    ],
    "text": {
     "en": "IonQ, Inc. (NYSE:IONQ) Stock Now Rated \"Moderate Buy\" by Sell-Side Analysts",
-    "ar": "سهم IonQ يحصل على تصنيف شراء معتدل"
+    "ar": "آيون كيو تصنيف شراء معتدل"
    },
    "sources": [
     {
      "name": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXpoUS1jbmpLaFV6MWpMZFVlaEY1NnRhUWlGUENrSjNuZmU1NC1lVEFnVWRZRHdwQUlpV0xTSnhBNHpocm1vbV9qbDNBSHNyWUQ4cGxZeUo3Z1ZzQVVnVU41SFU4UEpvZ2NKOGtxS0gyNjl5cmY3UGVFUnByM183RXpuN2llVUFWLWhsZXVSR2VUR2hicGJfVFpad3dKb1FwT2JyU2RVbjZEdVZZMm1hTWd6SXh2WUw3M2FZS2txQWUycFNVVUx3ZUtBbDNMQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "12:22",
-   "date": "2026-12-29",
-   "tickers": [
-    "MARA"
-   ],
-   "text": {
-    "en": "Is Cantor Fitzgerald Wrong to Give Up on MARA? Wall Street Still Sees $14",
-    "ar": "هل أخطأت كانتور فيتزجيرالد بالتخلي عن MARA؟"
-   },
-   "sources": [
-    {
-     "name": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTRBT0tJVkhrQzRvWTV5OGRjeFVuT21vQ1o0aWlZZ0o3UGVFTDVsOFltVmFUVzc2S29MbE1FVWxzR1d6QVM3cWtEOGFXYlQ5bHBKMzZCSk5SWmdEeW5kOGQ4cU5ZN2xCdUdkWVlMaGx5NzNkUWRDOHdqcm4wcG41Nm1oVGxSRjkybUk2clU4MlRfeEVieVl2UDgtVUQzdw?oc=5"
     }
    ]
   },
@@ -730,7 +527,7 @@
    ],
    "text": {
     "en": "Palantir (PLTR) Stock Looks Rich Against Its Cash Flow Outlook",
-    "ar": "سهم بالانتير يبدو مرتفعاً مقابل توقعات التدفق النقدي"
+    "ar": "سهم بالانتير يبدو مرتفعاً مقابل التدفق النقدي"
    },
    "sources": [
     {
@@ -749,12 +546,30 @@
    ],
    "text": {
     "en": "Wall Street Expert Picks 3 Big Stocks to Watch in 2027: AAPL, DAL, NVDA",
-    "ar": "خبير وول ستريت يختار 3 أسهم للمراقبة في 2027"
+    "ar": "أسهم للمراقبة في 2027"
    },
    "sources": [
     {
      "name": "Coinpedia",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZTZzBoTkE0QWpjVmF1SjVBdkFjQlVqZktnLUl1NzRadUloRFk4RndvdnhwamJSX0xRVGMzRjRpa2JaQllpblk5NDJXMEVBVk05N00zQmtSal9IV2c4d2ZwaGFlb0Z6S2FTMWIxTlFnN1NIZldRa1ZhNTk1a2xnYjRzLWM0el83cHdaY29Pbkw1NzlGa2tjbi16WFTSAaIBQVVfeXFMT1N4aE1INWQ0WllobXoya20yajMyZk5ndnBaV3RycDZPM2FJbkIwcEwtSHhCVHVySWUyNlpKdElaUVplMmpjdFlpZVAwb1hVNkVZSHlkV3M0RkRjN0hLbkRHZUlMV2FXcWFjZVhjX21fcm5uaXA5TVpaV2dka0FES004QjRSOUlUOEhDdWxLWUFCZlloZGhzX2NESkRlQV8xbzVR?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "11:35",
+   "date": "2026-12-29",
+   "tickers": [
+    "MARA"
+   ],
+   "text": {
+    "en": "MARA Holdings (MARA) Stock Price Prediction: $4.96 stock tests recovery after Long Ridge adds 505 MW and financing pressure stays in focus",
+    "ar": "توقعات سهم مارا"
+   },
+   "sources": [
+    {
+     "name": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlB2UzhfMVN2bG1YSEk5YjlmWXlkWGlUUWZLT0syVEJBNjBvQWhBTHM0QUcxRUZHTTltMkxzUmVadlFnNVFJaThTSDlxaUIySmw0S2FXbl9MYjNzM1p1QlJlLXNyNlVEd24tVWk5MDFIVzUxZjBpRVFQdGNnR3JHeEczZ0tqX3R5T05kYmdKWFhOUkYtOHdjc0Fndw?oc=5"
     }
    ]
   },
@@ -767,7 +582,7 @@
    ],
    "text": {
     "en": "Arm Holdings (ARM) Stock Price Prediction: $189.36 price tests resistance after a 6.63% 24-hour rebound",
-    "ar": "توقعات سعر سهم ARM"
+    "ar": "توقعات سهم آرم"
    },
    "sources": [
     {
@@ -785,7 +600,7 @@
    ],
    "text": {
     "en": "TSMC (TSM) Stock Price Prediction: $351.38 tests recovery, but $354.86–$358.34 remains the first real ceiling",
-    "ar": "توقعات سعر سهم TSMC"
+    "ar": "توقعات سهم تي إس إم سي"
    },
    "sources": [
     {
@@ -803,7 +618,7 @@
    ],
    "text": {
     "en": "Broadcom (AVGO) Stock Price Prediction: $406.50 after a 97% revenue surge, but momentum is stretched near $411.77 resistance",
-    "ar": "توقعات سعر سهم Broadcom"
+    "ar": "توقعات سهم برودكوم"
    },
    "sources": [
     {
@@ -821,7 +636,7 @@
    ],
    "text": {
     "en": "Meta Platforms (META) Stock Price Prediction: $729.53 tests resistance as analysts split on AI cost pressure",
-    "ar": "توقعات سعر سهم ميتا"
+    "ar": "توقعات سهم ميتا"
    },
    "sources": [
     {
@@ -839,7 +654,7 @@
    ],
    "text": {
     "en": "Microsoft (MSFT) Stock Price Prediction: JPMorgan’s $625 target meets a low-volume rebound",
-    "ar": "توقعات سعر سهم مايكروسوفت"
+    "ar": "توقعات سهم مايكروسوفت"
    },
    "sources": [
     {
@@ -857,12 +672,49 @@
    ],
    "text": {
     "en": "Apple Is Winning The Smartphone War, But At What Price? (AAPL)",
-    "ar": "أبل تفوز في حرب الهواتف الذكية، ولكن بأي ثمن؟"
+    "ar": "أبل تفوز في حرب الهواتف الذكية"
    },
    "sources": [
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjB1MTU4WFgxaGVSUzUwNkNGbDloLUtraURkUFBBdWdiNW1Od0lMUVJkTE5kOWwzbFJuZHJhVS1OVngxOW01ZzFnOERkT0JRQVpKamhrR1BxM0puX2dTajFmSWZ3UWhVaFhpdkFRTXh3WUZTTndqMmotazVnMWhuNUVSQV96VEdWbXE5VEhOOTZUM0lKa1A0T3NB?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "09:36",
+   "date": "2026-12-29",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "text": {
+    "en": "NVDA vs. TSMC: Cathie Wood Favors One AI Chip Stock Heading into 2027. Which One Has More Upside?",
+    "ar": "كاثي وود تفضل إنفيديا على تي إس إم سي"
+   },
+   "sources": [
+    {
+     "name": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNclRrYXRLSVZkeWxERVIzbE5fd2R6eW1wY0kwYWVybFRzeGYtdFREYnVfeGg3UHFGTktfRFlwSlRKZ1h4ZFo1cXpSenFpcmlYb1RucThUTWEyeGdWaTB1LU9JTmVha3ZFMk5OdC1kRmduc2NmSVpCdEF1NUFwU1BuTDUwMDhNcGFESXBNVGctcUt1a21XUmhOcFNId1hDQkhjV2ZlNzR2bnM5SXFTYmJ3RDEzSUtXLTUyeWtjQVlQMTk1czhiQ3J5aGR3aw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "09:10",
+   "date": "2026-12-29",
+   "tickers": [
+    "IONQ"
+   ],
+   "text": {
+    "en": "IonQ (IONQ) Stock Climbs Over 6% Overnight: What's Fueling the Surge",
+    "ar": "ارتفاع سهم آيون كيو"
+   },
+   "sources": [
+    {
+     "name": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHljUEI1a2FPcEs1Y01HOXA2Q0MydVlDRWJ1azFqb1Z4U0xUUHpiMWt1Wmh3d2xUaEMtamVXcWhCMUZHNDJWdXlCWkJFdkRDSlg4VzMtTjFjZi1xN2J0S2JkbUFHS0xVS1J1Qld1YXlvMkhEZE5UX2tndWdBTjRVRWRtLUhwc3BfYmY5S2lmeXRyM3hjd3RoR3lIRDdDMi1hVF80MWxhSkNFd0VZQXNLMGpSUU5FTU9fLXFVMA?oc=5"
     }
    ]
   },
@@ -875,7 +727,7 @@
    ],
    "text": {
     "en": "UBS, Erste Group Reinforce Broadcom's Growth Outlook as AVGO Stock Reclaims $400 Level",
-    "ar": "UBS وErste يعززان نظرة Broadcom"
+    "ar": "ترقيات المحللين تدعم برودكوم"
    },
    "sources": [
     {
@@ -895,30 +747,12 @@
    ],
    "text": {
     "en": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street",
-    "ar": "أسهم الذكاء الاصطناعي تتعافى من ضغوط البيع"
+    "ar": "أسهم الرقائق تتعافى"
    },
    "sources": [
     {
      "name": "Kotak Neo",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "07:22",
-   "date": "2026-12-29",
-   "tickers": [
-    "TSLA"
-   ],
-   "text": {
-    "en": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
-    "ar": "ما الذي تشير إليه تسلا بتعريفات الطاقة البريطانية؟"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNERzUXFVblQ0OFI1ZTNLQzhReDdKMTdReElFc0UwNkFJbUZsMmRidUk2YTdvc3U5dmxoeWxlTERsLVloc3JKX3UxbVJQUXJtSVBIVFlINnFvWm1EYWtabjY5REkyZkoxcDA5X0JJQXdZWWhRNkhvV01laXJTaHJ6cUVYanZHSzdQOXJZa1ExZms?oc=5"
     }
    ]
   },
@@ -931,7 +765,7 @@
    ],
    "text": {
     "en": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
-    "ar": "ما الذي تحتاج AMD لإثباته في الذكاء الاصطناعي للمؤسسات؟"
+    "ar": "ماذا تحتاج AMD لتثبته في الذكاء الاصطناعي؟"
    },
    "sources": [
     {
@@ -949,30 +783,12 @@
    ],
    "text": {
     "en": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
-    "ar": "هل إنكار إيلون ماسك لإنفيديا أخبار جيدة للسهم؟"
+    "ar": "هل نفي ماسك لإنفيديا أخبار جيدة؟"
    },
    "sources": [
     {
      "name": "BeInCrypto",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "07:00",
-   "date": "2026-12-29",
-   "tickers": [
-    "AMD"
-   ],
-   "text": {
-    "en": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027",
-    "ar": "مستثمرو AMD قد يجدون بديلاً أرخص في 2027"
-   },
-   "sources": [
-    {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16c0daMmU2LW4wWk5Oc3BhdElJSnVady00OVBWOTByY2gtUThKWnNBYzlFSl9nV0Y0VEhaNjg4c3hycEZaVnQ1ZlNsY3BpOS1mQWZxenpBZ1JYMXVYQ2lTeXF1ODd6V1FYdVVua19qOVBQQVdXVkNR?oc=5"
     }
    ]
   },
@@ -985,7 +801,7 @@
    ],
    "text": {
     "en": "MARA Holdings Officer Zabi Proposes to Sell 4,887 Shares | MARA SEC Filing - Form 144",
-    "ar": "مسؤول في MARA يقترح بيع أسهم"
+    "ar": "مسؤول في مارا يقترح بيع أسهم"
    },
    "sources": [
     {
@@ -1003,67 +819,12 @@
    ],
    "text": {
     "en": "Microsoft Stock (MSFT): $40 a Share Is OpenAI, on Paper",
-    "ar": "سهم مايكروسوفت: 40 دولاراً للسهم هي قيمة OpenAI"
+    "ar": "تحليل قيمة OpenAI في مايكروسوفت"
    },
    "sources": [
     {
      "name": "FourWeekMBA",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVBLQVNfWUJTS1RDUXdkdU1yQ2FubkxrT0pDSjJkNnowVG9ySXdlM2VYQlJHdEd6MGdVaGhObVQtV09yVUduYlhicmcxZDhPaVlKdjFOekVNZlgwbFRXcXdPTE1ZVHJZXy1ubXk3dk5IdFMzdE9B?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "03:51",
-   "date": "2026-12-29",
-   "tickers": [
-    "META",
-    "AMD"
-   ],
-   "text": {
-    "en": "Nasdaq, S&P 500 Futures Pause After Record AI-Driven Rally: AMD, META, BABA, GME, HOOD, GRAB, VKTX Stocks In Focus",
-    "ar": "العقود الآجلة تتوقف بعد ارتفاع مدفوع بالذكاء الاصطناعي"
-   },
-   "sources": [
-    {
-     "name": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlB1LUJjazNsQy1oLS11cjUxcEluZms5TkdnUjRVR21UVVJreUYyYU5jOWc2OC02NkpvYVZiU0c4MVVTejhNbWVPYWp1eDFyNWNxa3c2SG9qV0lmOXk5SlNXcjNocFZ0V2NDT1MxMmwxQXA0d0p0X1haZHpDam5BS29obWlmM0xuc19xVnVaaDRQWUpCZ1FSa1FwMU9QMUZiWElqQ3JPZGVSMWJjeW1kSjFLSXNKZmxReTRWRmNoZWQwODE5QWFKNHRicHczREtPcVdaeTNQa0hqZE13WDBBbHVjWm9fV1RaZ0I2WFpOcnBZVGM3MzFydVlyczc?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "03:30",
-   "date": "2026-12-29",
-   "tickers": [
-    "AVGO"
-   ],
-   "text": {
-    "en": "Broadcom (AVGO) Up 1.4%: GF Value $492.41 vs $404.12",
-    "ar": "Broadcom ترتفع 1.4%"
-   },
-   "sources": [
-    {
-     "name": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHpicWktc2JwekNyeTNlMEpadVdJY3BjS1g2dDJuVzQxUXMxNWJnQ3U2bXJNcXRVT0ZJRmZZMkUwdDVkZWN5UTd5V3h1WW8yQllTbVB0N3B6TVo0ZlBrQlpkRWc3MnF4dEl3dHZYN1FFeGxpWWdxOTdrNVhDVXplNlNZU3ZfYTZKY3c?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "03:30",
-   "date": "2026-12-29",
-   "tickers": [
-    "TSM"
-   ],
-   "text": {
-    "en": "Taiwan Semiconductor (TSM) Down 0.0%, Now Undervalued?",
-    "ar": "TSMC تنخفض، هل هي مقومة بأقل من قيمتها؟"
-   },
-   "sources": [
-    {
-     "name": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnlkMzY2dXMzUDMzY0tZcHR4TG9mYklYeHFfcVliNUxzMjRDWW50U2lTbFB6QWZheFhzdUxrMWFsNWJ0N05aODJyc2k1NG5xWW9OMEdQa2htSkp5SEJWSmJxaVlQVF92Qmk4N1F5d010SEwyQ1FFaUNHdTI4elBtOWIxX0NsUmpRVU9zR0s4R0w?oc=5"
     }
    ]
   },
@@ -1078,30 +839,12 @@
    ],
    "text": {
     "en": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-    "ar": "العقود الآجلة تتراجع مع تصدر الجغرافيا السياسية للمشهد"
+    "ar": "تراجع العقود الآجلة"
    },
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "03:00",
-   "date": "2026-12-29",
-   "tickers": [
-    "ARQQ"
-   ],
-   "text": {
-    "en": "Arqit Quantum (ARQQ) Falls 5.7%, GF Score 58/100",
-    "ar": "Arqit Quantum تنخفض 5.7%"
-   },
-   "sources": [
-    {
-     "name": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5"
     }
    ]
   },
@@ -1114,30 +857,12 @@
    ],
    "text": {
     "en": "META Stock Is Set For Its Best Month In Over 13 Years — It’s Inches Away From $2 Trillion Market Cap",
-    "ar": "سهم ميتا يتجه لأفضل شهر له في 13 عاماً"
+    "ar": "ميتا تقترب من تريليوني دولار"
    },
    "sources": [
     {
      "name": "Stocktwits",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYktranBpcVZaN256UWJmVUZkUlEycUNFTFNuRnFCVFJueWZIclV3bFJvSVpwNTljeGVIWTRDSTJjamxCM3NaeDZXZHo3ZndZMnNfb0tnU0czS21aTEQwaEI0OWVrRUFoNHJ0aFhMQjdpVVJYYW00cjFuQWhlMFdPdnVMdlkzWXAyTHRQUzA1cXBBMm5WRHVhMWc3aUR3RmE5aXlCYjZMQlpVN1lzOXRCbGVDLUZOaHRFU0J6VHFXU2hxb0tVd0JCQno2bGctSy1DcXlCUW80RXAzeUxicGdhekw5WWh4Rzd4VmtMdGlwbl9HaDA?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "02:34",
-   "date": "2026-12-29",
-   "tickers": [
-    "IONQ"
-   ],
-   "text": {
-    "en": "Why Is IONQ Stock Up After Hours?",
-    "ar": "لماذا ارتفع سهم IONQ بعد الإغلاق؟"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHBxc0NINThnS25veUY2ODJLcmdQeFEzMTk2NFAxYjljY0RLWU5uTWx3RzNRUS1YNW92XzJUWlB1ZjRLcGgtM19tUFU4ZEQ4Q2N3SFVFOWp4d0lITW1fZlZJdTFxbENJRnh1ejEzQXg4ejVhU0YwbUpzLVY5R3Nycks3RUFJby0wcXVSd3Zn?oc=5"
     }
    ]
   },
@@ -1150,7 +875,7 @@
    ],
    "text": {
     "en": "Enphase Energy (ENPH) Up 3.2%: GF Value $42.78 vs $22.45",
-    "ar": "Enphase Energy ترتفع 3.2%"
+    "ar": "ارتفاع إنفايز إنرجي"
    },
    "sources": [
     {
@@ -1168,30 +893,12 @@
    ],
    "text": {
     "en": "SoFi Technologies (NASDAQ:SOFI) Stock Price Down 1.6% - Time to Sell?",
-    "ar": "سهم SoFi ينخفض 1.6%"
+    "ar": "تراجع سهم سو فاي"
    },
    "sources": [
     {
      "name": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHpxdXpjdXJ1Yl9CWjlfM25URVYtbTR6T1VDemdNUGJKMW45TjNoWWhfc2FrWVBEVEZFcUxKLWJMampkbTUwemgxVm1MVGdTRGJCN0J3Q05aNEFjeEcyUFAtdk9QaDgySENsTkUyVWxoNVFZeUxNZDJQZ2NHejJhdDJjeVA5bm56WnBuWDZmTmp5TjBPbHBNbVV2UThvWlI0Z1lmT3dVLXVRaTNPc19aVllsaTJicDYxSjlwc0FZNA?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "02:22",
-   "date": "2026-12-29",
-   "tickers": [
-    "IONQ"
-   ],
-   "text": {
-    "en": "IonQ (NYSE:IONQ) Stock Price Down 4.8% - Should You Sell?",
-    "ar": "سهم IonQ ينخفض 4.8%"
-   },
-   "sources": [
-    {
-     "name": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
     }
    ]
   },
@@ -1204,7 +911,7 @@
    ],
    "text": {
     "en": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
-    "ar": "سهم أبل في طريقه ليكون الأفضل أداءً"
+    "ar": "سيري قد تقرر أداء أبل في 2027"
    },
    "sources": [
     {
@@ -1222,7 +929,7 @@
    ],
    "text": {
     "en": "Is Enphase Energy (ENPH) Undervalued On Its AI Support And Backup Launches?",
-    "ar": "هل Enphase مقومة بأقل من قيمتها؟"
+    "ar": "هل إنفايز إنرجي مقومة بأقل من قيمتها؟"
    },
    "sources": [
     {
@@ -1236,70 +943,16 @@
    "time": "02:02",
    "date": "2026-12-29",
    "tickers": [
-    "RKLB"
-   ],
-   "text": {
-    "en": "Rocket Lab (NASDAQ:RKLB) Stock Falls 4% - What's Next?",
-    "ar": "سهم Rocket Lab ينخفض 4%"
-   },
-   "sources": [
-    {
-     "name": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "02:02",
-   "date": "2026-12-29",
-   "tickers": [
     "META"
    ],
    "text": {
     "en": "Meta Platforms (NASDAQ:META) Stock Falls 1.1% - Should You Sell?",
-    "ar": "سهم ميتا ينخفض 1.1%"
+    "ar": "تراجع سهم ميتا"
    },
    "sources": [
     {
      "name": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSG9zVGpqYUV6eGNfeXVVa2NoOWlKTjNuWWJuSUhrWHF1dlozbTZQWV9QeDFXOEVmbXkxRjE2TzAyX3l6ZUxPbXJPRDVJQkI0MzNxS1o3NTlfRnV0czl0LXNPU3pnVWFEekpZOXBnVmlIaEhKU05Ia0pJNmFkRm1CV0RQS0liejNwaHlkT2xydEJhUmlBc0dkSndNY1MzX2FtTjBPdlZDdUg4ck50ZTdfN1d4V3lYdjFV?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "02:02",
-   "date": "2026-12-29",
-   "tickers": [
-    "AVGO"
-   ],
-   "text": {
-    "en": "Broadcom (NASDAQ:AVGO) Stock Jumps 1.4% - Here's Why",
-    "ar": "سهم Broadcom يقفز 1.4%"
-   },
-   "sources": [
-    {
-     "name": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkUxWkMzbmJhZllIOWczdk04cDlBX01HOWdmZnpwd3dveHhzUGQyay1uZGJ2VjJ1eE1tOEgtWUhyV3NuMGZUYXJiTzRmRjN0UHM2dDQ4RHlTZURFc0JIb0dsbklsU2wyZXg2Y0NvWWJGVTZybmdDQTA4QW5QdEFWbmRybFExUDRtVTlGTHRMeWJMY09BZlAxTXJBV2ZINGlxT1JkTnkxYkM?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "01:41",
-   "date": "2026-12-29",
-   "tickers": [
-    "IONQ"
-   ],
-   "text": {
-    "en": "Why is IONQ stock climbing today?",
-    "ar": "لماذا يرتفع سهم IONQ اليوم؟"
-   },
-   "sources": [
-    {
-     "name": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzU1ZTdDa1lhZHhLRlI4alQwc0E2alVvYlZGeUVzUDZ1VzZrSFNxWXZ0b0ZFWUVLRHpOd2VabjJfQlQxS1B5dERlci1keHBKRWpWaXJVSm9jbzZCdFZSc1Q5ejdaNVh0WTg2ZWZIcVplVV9FMEJGU0JreUl0Tk82UGc4NHdCRXJDeDBlZnR2RFhUeUtNc3ljZTZR?oc=5"
     }
    ]
   },
@@ -1312,7 +965,7 @@
    ],
    "text": {
     "en": "Super Micro Computer (SMCI) Down 3.4%, Now Undervalued?",
-    "ar": "سهم SMCI ينخفض 3.4%"
+    "ar": "تراجع سوبر مايكرو"
    },
    "sources": [
     {
@@ -1323,37 +976,19 @@
   },
   {
    "score": 5,
-   "time": "01:29",
+   "time": "00:44",
    "date": "2026-12-29",
    "tickers": [
-    "AMD"
+    "AMZN"
    ],
    "text": {
-    "en": "What Will 2027 Bring to AMD Stock?",
-    "ar": "ماذا سيجلب 2027 لسهم AMD؟"
+    "en": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
+    "ar": "توقعات تسريح موظفين في أمازون"
    },
    "sources": [
     {
-     "name": "chronicleonline.com",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYm5QOExGZ0Zta2xtLWMtR2xnblRlZm9kVC1kZmxpOXNYRlZVTVVsd3k1SVREcVVfb0tfNWpMYkE1YWMxcVE1ZnpyX1JVOXBxSG4tM3lqOWxXSjZNNU9XeUlRenhHSEtpdUs4U3piWDU3RUdjWDZ4Ukl1OXV1VU54cm51UjMyd3Frb3N1Tzdhd0U3NjlPb3VoNlBlYi1fWWxUZEc0M2RiMGpfLVFoM2JFd0RVODMzc3JZSHdOVDlyOERSYms?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 5,
-   "time": "00:53",
-   "date": "2026-12-29",
-   "tickers": [
-    "SPCX"
-   ],
-   "text": {
-    "en": "$10,000 Bet On Space Exploration Technologies (NASDAQ: SPCX) Could Grow To $38,900 By 2031 - But Patience Will Be The Price",
-    "ar": "رهان 10 آلاف دولار على استكشاف الفضاء"
-   },
-   "sources": [
-    {
-     "name": "Foreign Policy Journal",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdENoeHc1aGxVR0lhQTJKNmpLQnVSemVVaVhLb1UtTnFYbnVaR3lhdzMtaHBvSGpQcnhpYjh1X1h4c1FHaHN4c0RIeklCLXFfeXpoR2JHSVlac0NMYjM4cDB3SS1ybFRoUU9UQkFaY013NVdINTF3NDJqVVA2REgySVYzdFNKeU9FdkxzYWlHRFRuNGdXR3dKU1ZTUXc3aVZaWnZPNGxWZ0RrUV9pN2luVjZLU2dxVXNtN04zUWh4Sm9aa2tKRXdfRFZ3bzNmYXgyXzhiczdzUXBsNjlaS25RekFLN09IMHRDM3pZNUY4VzhwSDdVR0E?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek9EeTdlQmQwTTdPUmVXNGdXN0hVTTJOcmlSNkh3Wm9RaWlDZUZqcndTUTdJS1FjNnhHSGlYdTd0bl9rd3RjWGxIeTE4a0JnTEhyRXdWWndXRjE4M0pxY0RuSFAzMVN4TU1xNzVPclRyQ25IN041NEc1aEF2TFJQLWc1Vm5RallhSVY0UWVicUhzWG9mb0NhQg?oc=5"
     }
    ]
   },
@@ -1366,7 +1001,7 @@
    ],
    "text": {
     "en": "IonQ (IONQ) Paid $1.15B in Stock for Elisity; $1.0B Dec. 24",
-    "ar": "IonQ دفعت 1.15 مليار دولار مقابل Elisity"
+    "ar": "آيون كيو دفعت 1.15 مليار دولار في أسهم"
    },
    "sources": [
     {
@@ -1384,7 +1019,7 @@
    ],
    "text": {
     "en": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
-    "ar": "ماذا يعني انضمام Broadcom لمحادثات البنية التحتية للذكاء الاصطناعي؟"
+    "ar": "برودكوم ومخاطر الديون"
    },
    "sources": [
     {
@@ -1403,7 +1038,7 @@
    ],
    "text": {
     "en": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT)",
-    "ar": "سهم مايكروسوفت ينخفض وسط توقعات إنفاق سبيس إكس"
+    "ar": "تراجع مايكروسوفت وسط توقعات إنفاق سبيس إكس"
    },
    "sources": [
     {
@@ -1422,12 +1057,30 @@
    ],
    "text": {
     "en": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
-    "ar": "أسهم الرقائق تنخفض في ما قبل السوق"
+    "ar": "تراجع أسهم الرقائق"
    },
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "22:39",
+   "date": "2026-12-28",
+   "tickers": [
+    "MSFT"
+   ],
+   "text": {
+    "en": "Microsoft (MSFT) Stock: Nadella Warns AI Industry Must Deliver Real Results",
+    "ar": "ناديلا يحذر من نتائج الذكاء الاصطناعي"
+   },
+   "sources": [
+    {
+     "name": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNmU3Q4cGo4MEhQaUlJVzNlVncyQ1NpWDVadzdGYTVLblJLaW9GYno5cEZIS1cwSllsWG9MVFVBbFMza25zTlNYTV9HQXNjWkVWZzNYY2t3N3RiTXpKb3FnbFJ0ZGYxZzdUMFpKMk5zRHllZ09JMmtsaHF5ZUVyaml4ZjRVZnA1cmtuUk9aV3hJME1YcVZHRjRKQWk?oc=5"
     }
    ]
   },
@@ -1440,12 +1093,30 @@
    ],
    "text": {
     "en": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
-    "ar": "إنفيديا: موقف الوزن المنخفض يضر بالأداء"
+    "ar": "إنفيديا: موقف غير متوازن"
    },
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "time": "21:53",
+   "date": "2026-12-28",
+   "tickers": [
+    "RKLB"
+   ],
+   "text": {
+    "en": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
+    "ar": "روكيت لاب تتراجع رغم صفقة إيريديوم"
+   },
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONUpDS0JnMWZGV0R3Q21pRFByVVNnYXF6Xzd4d2I3UDJ2WXJPQ1RqYjFEQjZ1Ql9nR0hUSlJUdTBrZ1V3cjRvd1lPOTZ4UFRxRElCblFFcTVabVRPQjlVNXFQVExVWFpCN0FwRU51YXhjdzdvTWVwcm1kbE9WZjF3VUxoaHBUTEdkc05iRWx3M0JabTJqYUNvTTVqaGY5S0gzbmVsYjNmdlNUWWFlZU9oX2taWXJ0OUZHdmJha25XMnlYaW81X3pFSDdMdW9UZnZTS1dIbk15YTIzVzNaSngxUlBiZ05mZUdSdWEyc2VGSVdMV0hueXc?oc=5"
     }
    ]
   },
@@ -1458,7 +1129,7 @@
    ],
    "text": {
     "en": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
-    "ar": "الرئيس التنفيذي لـ AMD باعت 16 مليون دولار من الأسهم"
+    "ar": "الرئيس التنفيذي لـ AMD يبيع أسهم"
    },
    "sources": [
     {
@@ -1469,19 +1140,21 @@
   },
   {
    "score": 5,
-   "time": "20:19",
+   "time": "20:47",
    "date": "2026-12-28",
    "tickers": [
-    "PLTR"
+    "AVGO",
+    "NVDA",
+    "GOOG"
    ],
    "text": {
-    "en": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
-    "ar": "PLTR ضد COHR: أيهما أفضل للشراء؟"
+    "en": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall - Broadcom (NASDAQ:AVGO), Anth",
+    "ar": "مايكل بيري يختار فائزاً"
    },
    "sources": [
     {
-     "name": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWJsbUNLcUVocEdXUHZqVXBvcjZUbUFHM3BsVTZMSXBOUy0xbTlUbE1aYUZKLS15a2lZTzd6dVRKX25ZYVlGdnNlRzNhajB1S2ctTVRSRnFnTkxsa1k1RGN1OWxvZ3BhdWJUNXlSSzJCQ09CYW1UMGpkVU8tYmxDOHcyZDB1emhmclRPMA?oc=5"
+     "name": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFZUZGdCTlBhcWJiS0tvOTRzbUxaT3dFQkdiZ1FzVklIVEJYV1JGQUVUc3dvaWJhX2ZvVHVtbEdtQ3N5Z0Z3Q243NjRaMHRCR0JPR2RiWXgzc1lvNEVQSkVjdHN0MEdodk5YajRGVF9NSVZiMEhkbldXODhDZjhhaDVsdmtpMXRkUV93NDVrYk82Z3dQSEVUdnJHVzBUMWQwbEo1NDhPbWQ3eXVB?oc=5"
     }
    ]
   },
@@ -1495,7 +1168,7 @@
    ],
    "text": {
     "en": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
-    "ar": "نمو إعلانات ميتا يتسارع"
+    "ar": "نمو إعلانات ميتا"
    },
    "sources": [
     {
@@ -1513,7 +1186,7 @@
    ],
    "text": {
     "en": "AVGO Stock Seen Poised for Growth on Custom AI Chip Demand",
-    "ar": "سهم AVGO مهيأ للنمو بسبب طلب الرقائق المخصصة"
+    "ar": "برودكوم والطلب على الرقائق"
    },
    "sources": [
     {
@@ -1531,7 +1204,7 @@
    ],
    "text": {
     "en": "Why Is SMCI Down 7% Overnight?",
-    "ar": "لماذا انخفض سهم SMCI بنسبة 7%؟"
+    "ar": "لماذا انخفض سهم SMCI؟"
    },
    "sources": [
     {
@@ -1549,7 +1222,7 @@
    ],
    "text": {
     "en": "Why IonQ (IONQ) Stock Is Down Today",
-    "ar": "لماذا ينخفض سهم IONQ اليوم؟"
+    "ar": "لماذا انخفض سهم آيون كيو؟"
    },
    "sources": [
     {
@@ -1567,7 +1240,7 @@
    ],
    "text": {
     "en": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
-    "ar": "كيف قد يستجيب المستثمرون لتوجيهات إيرادات الذكاء الاصطناعي لـ Broadcom"
+    "ar": "توجيهات إيرادات برودكوم"
    },
    "sources": [
     {
@@ -1585,7 +1258,7 @@
    ],
    "text": {
     "en": "Why is IONQ stock sliding today?",
-    "ar": "لماذا ينزلق سهم IONQ اليوم؟"
+    "ar": "لماذا ينزلق سهم آيون كيو؟"
    },
    "sources": [
     {
@@ -1604,7 +1277,7 @@
    ],
    "text": {
     "en": "NVDA vs. AVGO: One AI Stock Could Outperform in 2027",
-    "ar": "إنفيديا ضد Broadcom: أيهما سيتفوق في 2027؟"
+    "ar": "إنفيديا مقابل برودكوم"
    },
    "sources": [
     {
@@ -1614,38 +1287,72 @@
    ]
   },
   {
-   "score": 5,
-   "time": "17:55",
-   "date": "2026-12-28",
-   "tickers": [
-    "ARM"
-   ],
+   "score": 4,
+   "time": "17:48",
+   "date": "2026-12-29",
+   "tickers": [],
    "text": {
-    "en": "ARM trades flat as weak momentum dominates near $180.43 support",
-    "ar": "سهم ARM يتداول بشكل عرضي"
+    "en": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "ar": "شريك بلاكستون العقاري يشرح كيف تجعل مراكز البيانات رهاناً آمناً"
    },
    "sources": [
     {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSWNnMzF3eUZXNHFTMGR0c1h1M3VRZ19GWjJmSHVWcGw2d0w0Tkt1SElMOC1jT1hhdHp4ZDFKWDdjdFhjVV9QRlpTY0dTc3BKQ01LYThVdlF4MGIyNTVOWGhQZ0trN3VIRzVIMWlwanZZV1F6QUx5WGNIdElYZURPdUFRODZPZlNMelE?oc=5"
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
     }
    ]
   },
   {
    "score": 4,
-   "time": "16:28",
+   "time": "16:24",
+   "date": "2026-12-29",
+   "tickers": [
+    "IONQ"
+   ],
+   "text": {
+    "en": "Biggest stock movers Tuesday: AVAH, LZM, IONQ",
+    "ar": "أكبر الأسهم تحركاً اليوم"
+   },
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3Y4X3pUdURDZkxsNXlFQ2xlOVU5UGYtbjdPODhCUGdPbkxRa3FuZ2hjOUUwYkZWck5UbkpGOXk5VHNYVUxfX2hmT3BmSUV4SFNhWjNhUmk1bVJXUElfeDdBV21QYm1CTy15QlN5VGJSUjBjTmpTblE0QWNaTjZ4N0V5QWZLZ3FhclJla29BUXByWnhiMW1mYXZkTTVDWnp4a2tWMFI1eDJEODZSSHhxQklkYmR2MHNXOHRoSXplMWczN2s?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "16:14",
    "date": "2026-12-29",
    "tickers": [
     "AMD"
    ],
    "text": {
-    "en": "Roundhill AMD Weeklypay ETF (AMDW-A) Stock Price and News",
-    "ar": "سعر سهم وأخبار صندوق Roundhill AMD Weeklypay ETF"
+    "en": "What's Going On With AMD Stock Tuesday?",
+    "ar": "ماذا يحدث لسهم AMD اليوم؟"
    },
    "sources": [
     {
-     "name": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uektvbmZDY2tmcUhBaTA5YXAxTnR1bDNlWDV1SDVTUU80QVI1YklGbFVNU3JZamxMd1J3YS1fTUlqN3RISllSaE9obkNLcTJHUER4RjVjTERZSk1nY0RFczJ3TS1ua2hmV3pIZFRiOA?oc=5"
+     "name": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHZvU2VnSnZFQll6X2FWVktza05Kdm9Pc0lYMjdXYzZ2T3I3NVBycGxRTGx6ZmtTT1pUczdvb2c4QmJWRVRxYldMQjJJdDJvamRTb3dqa2k5dWVvYkhlaThhT1F0Z1M4Wi1xVVB2Y2JhaURaQkZVVklhTmZsVjdRRGx0UDNyUW9Uc09WM21PdFFGYmNzS3F2YTBEVzdUclBYVWpN?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "16:13",
+   "date": "2026-12-29",
+   "tickers": [
+    "AMZN"
+   ],
+   "text": {
+    "en": "Amazon: Wall Street Wants Spending Cuts-I Don't (NASDAQ:AMZN)",
+    "ar": "أمازون: وول ستريت تريد خفض الإنفاق"
+   },
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1hrUVFjbFpCT3pYaFNDTnZmYjZpS0hSOWk2aE5VbWY5RFI0emlDSVpaSGhiMTFHSXV1akZZal96Y3kzNi1jN2xtMzc4N0d1WmN1ZUcyXzNPZVRfTnZPRDk3RjdvamJEcW9Ic0xlelhLYlQxajloanJLZWM3NWZROXNjUUFGRDFtWVlhVkdxQQ?oc=5"
     }
    ]
   },
@@ -1658,7 +1365,7 @@
    ],
    "text": {
     "en": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
-    "ar": "ما يجب معرفته حول سهم Broadcom"
+    "ar": "ما يجب معرفته عن برودكوم"
    },
    "sources": [
     {
@@ -1676,12 +1383,30 @@
    ],
    "text": {
     "en": "Cloudflare, Inc. (NET) is Attracting Investor Attention: Here is What You Should Know",
-    "ar": "Cloudflare تجذب انتباه المستثمرين"
+    "ar": "كلاود فلير تجذب اهتمام المستثمرين"
    },
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREQzdnQtc0F0QVJFdV8yX2p3RDBmWHpGZkl5cE5yUFc1UTJ2QzdoR09FUXN1OV9zUHBIZXFsdE5GbTZFOER1QjdGejBRbjlPcW9ReHZsWjM2dWZPRE9pQTBCbmVaak1pWENfak1UWDlBQ3lmZVFYeE4xUEdxZmRJM2FkSVNJRHE2dzJNZlhDRkUtYzM5WTZqcGVLRWVab25YUjZXX0lR?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "15:46",
+   "date": "2026-12-29",
+   "tickers": [
+    "AGLT"
+   ],
+   "text": {
+    "en": "Agility Robotics (AGLT) Stock Price, News & Analysis",
+    "ar": "تحليل سهم أجيليتي روبوتيكس"
+   },
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZ2U1ZlEtbmZjR0VTVUxBdnl2cG1TSi1hc0xkYmF6SGtqMTU2LUtWWUlpYUVmdElGb2M4MF9fenBaS0RDb2p4aDV4UGNCZw?oc=5"
     }
    ]
   },
@@ -1707,6 +1432,24 @@
   },
   {
    "score": 4,
+   "time": "14:40",
+   "date": "2026-12-29",
+   "tickers": [
+    "AMD"
+   ],
+   "text": {
+    "en": "AMD stock price forecast: Can holiday trading break $460–$484 range?",
+    "ar": "توقعات سعر سهم AMD"
+   },
+   "sources": [
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnl4T3F1Z0swUGtDeElGbXJ2YU1iNllhbTIydWgtMVV6TEJGZmRXQ1ZLdF9SREs1bWxPbUcyWGh4TkN5bGhRUURWbTd0RU1Lc3JvLWFwOGNPMDVCcTM0MUREcFMwY2xXc01yYXMxUjZjYS1UdGxBOEJxUE9jdVJMZHpPNjJINU1yNTMwckNJOTg3QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
    "time": "14:13",
    "date": "2026-12-29",
    "tickers": [
@@ -1714,12 +1457,66 @@
    ],
    "text": {
     "en": "Broadcom: The Footnote Answered For The CEO (AVGO)",
-    "ar": "Broadcom: الرد على الهامش"
+    "ar": "تحليل برودكوم"
    },
    "sources": [
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2R0Vm1qMlRHbWk3LXhwVjJkcENDOUd4UDZPNGlDNzdQRS11OGYzdktnam5POENQTGZGWmp6MGE0TVdJcFRJWFgtNThWSDh5N3NZTm5Rd0dkS1NiSUtWYUxNdVBCd0xHeDlPeXhKZGxmRVBiWWdwV3JHSHg3QVcyVHFjVnZfZWRpZmU4?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "13:50",
+   "date": "2026-12-29",
+   "tickers": [
+    "NET"
+   ],
+   "text": {
+    "en": "Cloudflare (NYSE:NET) Meets the Minervini Trend Template and High-Growth Momentum Screen, but Its Setup Calls for Patience",
+    "ar": "تحليل فني لكلاود فلير"
+   },
+   "sources": [
+    {
+     "name": "ChartMill",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMmozeE9IMnJ3UVFWRmVlMjR4dG5nakRkandSb0l0UFFtQmtMd1lsbHVBTVRkQWhWemNkTjlJOTdXTURvWEt0ckE3UjVGN1IxN2NRUmdrQVhPekZ3dEFaT1BRbVBQSnZsUUlXc0JidGs1Z25hYkZIbnl1ak1FckV6OUhIVkNDSWRkN3g1eGdreWpjdmpWcE9BOVBnNTQ3YnBnTEhIM3h3WngxT1RHNXFEUHljdVJRSTBNUTMtY01GVEtvNlZXUUpYdEtBZUFMU0stSnctSHJDMVRhYk8yQk52c0x2aGJnUWdoZG5HSV9CT21iek55eWozcUhXUUtIdw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "13:05",
+   "date": "2026-12-29",
+   "tickers": [
+    "MRVL"
+   ],
+   "text": {
+    "en": "Why Marvell Technology (MRVL) Is Back In The Spotlight",
+    "ar": "مارفيل تحت الأضواء"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcks5SDRfSXdiSW10WlVvQTBpNEliSm5JWmFudGJMVlgydmRKNjFXT3BmdC1sdFRaT0RjUDE2NVJMMVJlVThjTEhGRE5xMXRaYzFKanZjeDVEWjVLcVQyUWpDb2pyQmxJNFJVV0ZPWFB1UzdTMjFwMVNEOXU1RFRZSEs3T25PS283T3NzT0g1SW5yVWNWaDJXbDI2SWd1dw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "12:22",
+   "date": "2026-12-29",
+   "tickers": [
+    "MARA"
+   ],
+   "text": {
+    "en": "Is Cantor Fitzgerald Wrong to Give Up on MARA? Wall Street Still Sees $14",
+    "ar": "هل أخطأت كانتور في التخلي عن مارا؟"
+   },
+   "sources": [
+    {
+     "name": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTRBT0tJVkhrQzRvWTV5OGRjeFVuT21vQ1o0aWlZZ0o3UGVFTDVsOFltVmFUVzc2S29MbE1FVWxzR1d6QVM3cWtEOGFXYlQ5bHBKMzZCSk5SWmdEeW5kOGQ4cU5ZN2xCdUdkWVlMaGx5NzNkUWRDOHdqcm4wcG41Nm1oVGxSRjkybUk2clU4MlRfeEVieVl2UDgtVUQzdw?oc=5"
     }
    ]
   },
@@ -1732,12 +1529,48 @@
    ],
    "text": {
     "en": "U.S. judge closes $40M fund linked to Elon Musk's 2018 SEC case (TSLA)",
-    "ar": "قاضٍ أمريكي يغلق صندوقاً بقيمة 40 مليون دولار مرتبط بقضية إيلون ماسك"
+    "ar": "إغلاق صندوق مرتبط بقضية إيلون ماسك"
    },
    "sources": [
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNUxWRWNrODY1TEgzTVRKa25ZcERFSHFzY2NGMGdId09zTTUzOXJRY1BxbnQ0bHlfcnFrNzJndm9fYmY5c1EyS1VhaDBtdlZoNEphYmxRcmdhcGxkNXVnc1R4U1VNTE1YVFdmSF9JRUxMSmxkUkVjN1hNNm5yUUhPdzBabFNhUG5ydzJibWUyZVZGLU5SUmI2ZzlveEhweElzMnM3UmJpdjhCcVFnZC1LNDIxXzFiQ2hmVXpraXJWNWItR3ZjbVVuX2dDSlNVeVpFbG5DYjc1MnRWVkZVclVKYklFMm5FV3VtdmJWRW5mb2xRbmtU?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "07:22",
+   "date": "2026-12-29",
+   "tickers": [
+    "TSLA"
+   ],
+   "text": {
+    "en": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+    "ar": "تسلا وتعريفات الطاقة في المملكة المتحدة"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNERzUXFVblQ0OFI1ZTNLQzhReDdKMTdReElFc0UwNkFJbUZsMmRidUk2YTdvc3U5dmxoeWxlTERsLVloc3JKX3UxbVJQUXJtSVBIVFlINnFvWm1EYWtabjY5REkyZkoxcDA5X0JJQXdZWWhRNkhvV01laXJTaHJ6cUVYanZHSzdQOXJZa1ExZms?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "07:00",
+   "date": "2026-12-29",
+   "tickers": [
+    "AMD"
+   ],
+   "text": {
+    "en": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027",
+    "ar": "بديل أرخص لـ AMD في 2027"
+   },
+   "sources": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16c0daMmU2LW4wWk5Oc3BhdElJSnVady00OVBWOTByY2gtUThKWnNBYzlFSl9nV0Y0VEhaNjg4c3hycEZaVnQ1ZlNsY3BpOS1mQWZxenpBZ1JYMXVYQ2lTeXF1ODd6V1FYdVVua19qOVBQQVdXVkNR?oc=5"
     }
    ]
   },
@@ -1768,7 +1601,7 @@
    ],
    "text": {
     "en": "Amazon.com, Inc. $AMZN Stock Sold by Mirabaud Asset Management Ltd",
-    "ar": "سهم أمازون يباع من قبل ميرابود"
+    "ar": "بيع أسهم أمازون من قبل ميرابود"
    },
    "sources": [
     {
@@ -1779,19 +1612,146 @@
   },
   {
    "score": 4,
-   "time": "00:48",
+   "time": "03:51",
    "date": "2026-12-29",
    "tickers": [
-    "MSFT"
+    "META",
+    "AMD"
    ],
    "text": {
-    "en": "Microsoft Corp (MSFT) Stock Price Today, Chart & Market Cap 2026",
-    "ar": "سعر سهم مايكروسوفت اليوم"
+    "en": "Nasdaq, S&P 500 Futures Pause After Record AI-Driven Rally: AMD, META, BABA, GME, HOOD, GRAB, VKTX Stocks In Focus",
+    "ar": "العقود الآجلة تتوقف"
    },
    "sources": [
     {
-     "name": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4ycF90Q3IyZy10TEVaRk1BUVJEYTZiaXByQm1iUmZKNGlyc1lIbzZNNG1NYUp4eFBMcTQtSF8xRDU2NGphTzR3SkJR?oc=5"
+     "name": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlB1LUJjazNsQy1oLS11cjUxcEluZms5TkdnUjRVR21UVVJreUYyYU5jOWc2OC02NkpvYVZiU0c4MVVTejhNbWVPYWp1eDFyNWNxa3c2SG9qV0lmOXk5SlNXcjNocFZ0V2NDT1MxMmwxQXA0d0p0X1haZHpDam5BS29obWlmM0xuc19xVnVaaDRQWUpCZ1FSa1FwMU9QMUZiWElqQ3JPZGVSMWJjeW1kSjFLSXNKZmxReTRWRmNoZWQwODE5QWFKNHRicHczREtPcVdaeTNQa0hqZE13WDBBbHVjWm9fV1RaZ0I2WFpOcnBZVGM3MzFydVlyczc?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "03:30",
+   "date": "2026-12-29",
+   "tickers": [
+    "AVGO"
+   ],
+   "text": {
+    "en": "Broadcom (AVGO) Up 1.4%: GF Value $492.41 vs $404.12",
+    "ar": "ارتفاع برودكوم"
+   },
+   "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHpicWktc2JwekNyeTNlMEpadVdJY3BjS1g2dDJuVzQxUXMxNWJnQ3U2bXJNcXRVT0ZJRmZZMkUwdDVkZWN5UTd5V3h1WW8yQllTbVB0N3B6TVo0ZlBrQlpkRWc3MnF4dEl3dHZYN1FFeGxpWWdxOTdrNVhDVXplNlNZU3ZfYTZKY3c?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "03:30",
+   "date": "2026-12-29",
+   "tickers": [
+    "TSM"
+   ],
+   "text": {
+    "en": "Taiwan Semiconductor (TSM) Down 0.0%, Now Undervalued?",
+    "ar": "تي إس إم سي مقومة بأقل من قيمتها؟"
+   },
+   "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnlkMzY2dXMzUDMzY0tZcHR4TG9mYklYeHFfcVliNUxzMjRDWW50U2lTbFB6QWZheFhzdUxrMWFsNWJ0N05aODJyc2k1NG5xWW9OMEdQa2htSkp5SEJWSmJxaVlQVF92Qmk4N1F5d010SEwyQ1FFaUNHdTI4elBtOWIxX0NsUmpRVU9zR0s4R0w?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "02:34",
+   "date": "2026-12-29",
+   "tickers": [
+    "IONQ"
+   ],
+   "text": {
+    "en": "Why Is IONQ Stock Up After Hours?",
+    "ar": "لماذا ارتفع سهم آيون كيو؟"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHBxc0NINThnS25veUY2ODJLcmdQeFEzMTk2NFAxYjljY0RLWU5uTWx3RzNRUS1YNW92XzJUWlB1ZjRLcGgtM19tUFU4ZEQ4Q2N3SFVFOWp4d0lITW1fZlZJdTFxbENJRnh1ejEzQXg4ejVhU0YwbUpzLVY5R3Nycks3RUFJby0wcXVSd3Zn?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "02:02",
+   "date": "2026-12-29",
+   "tickers": [
+    "AVGO"
+   ],
+   "text": {
+    "en": "Broadcom (NASDAQ:AVGO) Stock Jumps 1.4% - Here's Why",
+    "ar": "ارتفاع برودكوم"
+   },
+   "sources": [
+    {
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkUxWkMzbmJhZllIOWczdk04cDlBX01HOWdmZnpwd3dveHhzUGQyay1uZGJ2VjJ1eE1tOEgtWUhyV3NuMGZUYXJiTzRmRjN0UHM2dDQ4RHlTZURFc0JIb0dsbklsU2wyZXg2Y0NvWWJGVTZybmdDQTA4QW5QdEFWbmRybFExUDRtVTlGTHRMeWJMY09BZlAxTXJBV2ZINGlxT1JkTnkxYkM?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "01:41",
+   "date": "2026-12-29",
+   "tickers": [
+    "IONQ"
+   ],
+   "text": {
+    "en": "Why is IONQ stock climbing today?",
+    "ar": "لماذا يرتفع سهم آيون كيو؟"
+   },
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzU1ZTdDa1lhZHhLRlI4alQwc0E2alVvYlZGeUVzUDZ1VzZrSFNxWXZ0b0ZFWUVLRHpOd2VabjJfQlQxS1B5dERlci1keHBKRWpWaXJVSm9jbzZCdFZSc1Q5ejdaNVh0WTg2ZWZIcVplVV9FMEJGU0JreUl0Tk82UGc4NHdCRXJDeDBlZnR2RFhUeUtNc3ljZTZR?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "01:29",
+   "date": "2026-12-29",
+   "tickers": [
+    "AMD"
+   ],
+   "text": {
+    "en": "What Will 2027 Bring to AMD Stock?",
+    "ar": "ماذا سيحمل 2027 لـ AMD؟"
+   },
+   "sources": [
+    {
+     "name": "chronicleonline.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYm5QOExGZ0Zta2xtLWMtR2xnblRlZm9kVC1kZmxpOXNYRlZVTVVsd3k1SVREcVVfb0tfNWpMYkE1YWMxcVE1ZnpyX1JVOXBxSG4tM3lqOWxXSjZNNU9XeUlRenhHSEtpdUs4U3piWDU3RUdjWDZ4Ukl1OXV1VU54cm51UjMyd3Frb3N1Tzdhd0U3NjlPb3VoNlBlYi1fWWxUZEc0M2RiMGpfLVFoM2JFd0RVODMzc3JZSHdOVDlyOERSYms?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "00:53",
+   "date": "2026-12-29",
+   "tickers": [
+    "SPCX"
+   ],
+   "text": {
+    "en": "$10,000 Bet On Space Exploration Technologies (NASDAQ: SPCX) Could Grow To $38,900 By 2031 - But Patience Will Be The Price",
+    "ar": "رهان على سبيس إكس"
+   },
+   "sources": [
+    {
+     "name": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdENoeHc1aGxVR0lhQTJKNmpLQnVSemVVaVhLb1UtTnFYbnVaR3lhdzMtaHBvSGpQcnhpYjh1X1h4c1FHaHN4c0RIeklCLXFfeXpoR2JHSVlac0NMYjM4cDB3SS1ybFRoUU9UQkFaY013NVdINTF3NDJqVVA2REgySVYzdFNKeU9FdkxzYWlHRFRuNGdXR3dKU1ZTUXc3aVZaWnZPNGxWZ0RrUV9pN2luVjZLU2dxVXNtN04zUWh4Sm9aa2tKRXdfRFZ3bzNmYXgyXzhiczdzUXBsNjlaS25RekFLN09IMHRDM3pZNUY4VzhwSDdVR0E?oc=5"
     }
    ]
   },
@@ -1804,66 +1764,12 @@
    ],
    "text": {
     "en": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-    "ar": "سهم أبل: عمل تجاري ممتاز يستحق سعراً ممتازاً"
+    "ar": "أبل: عمل تجاري متميز"
    },
    "sources": [
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 4,
-   "time": "23:25",
-   "date": "2026-12-28",
-   "tickers": [
-    "AMD"
-   ],
-   "text": {
-    "en": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
-    "ar": "لمحبي سهم AMD، حددوا تقويمكم ليوم 1 يناير"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWVOMlVNbXZZUUk4bXdlalJLTi03eWhMVFN4S3VZRzdDNE5vVGVHai10ZGJabldlNXVsUnU3dnEwQ2ZpdmoxeGhScDdBWmdtdHNqZmFGT3NTWXlzdXZIOXBuZlowaUJDRHM4ZlpQbUh3V0xrUWVSOUJvTFpvQ1p1azBTcGJMa1BUbzFHN1dlSnVQMHM?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 4,
-   "time": "23:08",
-   "date": "2026-12-28",
-   "tickers": [
-    "ARM"
-   ],
-   "text": {
-    "en": "Arm Holdings plc (ADR) price today, ARM to USD live price, marketcap and chart",
-    "ar": "سعر سهم Arm اليوم"
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QT0tndWwtaG1YQUMzb0R6cFBxNm1WS3NzaUR5ZzhwZ3A4RHZzSVVmUF9rYnVWbVFvUk1aOGh3LTh1eHozODJYMGtvMjNTckhwdzBHRmZjcGFWS2M?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 4,
-   "time": "22:48",
-   "date": "2026-12-28",
-   "tickers": [
-    "QCOM"
-   ],
-   "text": {
-    "en": "QUALCOMM Incorporated (QCOM.TO) Stock Price, News, Quote & History",
-    "ar": "سعر سهم كوالكوم"
-   },
-   "sources": [
-    {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NU3V4YTlFaV9UQktTckhRZXYyZ1RPRkRNNHg4QkdEak1iOFI2cTBKR1JhUU1xbWkyYnlOZ1dZdm1LQlVvMVBhMUxIMzR0R0RWQkEyeEhWa192T0NvZE0wQVRNM01jdw?oc=5"
     }
    ]
   },
@@ -1876,7 +1782,7 @@
    ],
    "text": {
     "en": "SoFi Stock (SOFI): $2.08 of Marketing for Each $1 of Profit",
-    "ar": "سهم SoFi: تكاليف التسويق مقابل الأرباح"
+    "ar": "تحليل تسويق سو فاي"
    },
    "sources": [
     {
@@ -1887,24 +1793,114 @@
   },
   {
    "score": 4,
-   "time": "18:41",
+   "time": "20:19",
    "date": "2026-12-28",
    "tickers": [
-    "MRVL"
+    "PLTR"
    ],
    "text": {
-    "en": "MET,GSK,MRVL | Stock Prices | Quote Comparison - Yahoo Finance",
-    "ar": "مقارنة أسعار أسهم MET, GSK, MRVL"
+    "en": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
+    "ar": "بالانتير مقابل كوهيرنت"
    },
    "sources": [
     {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PLUJvcFVFbDNzd3d1MFJHYXBCTlBZWWJhQXJnT3BsRWk2WWdJblV3MmxfT2ZqSmNUbjl1YUwyYlZBRG1TbnB6MG9QbHhLTXJ4LWRFTzE1aUpyWURwcUE?oc=5"
+     "name": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWJsbUNLcUVocEdXUHZqVXBvcjZUbUFHM3BsVTZMSXBOUy0xbTlUbE1aYUZKLS15a2lZTzd6dVRKX25ZYVlGdnNlRzNhajB1S2ctTVRSRnFnTkxsa1k1RGN1OWxvZ3BhdWJUNXlSSzJCQ09CYW1UMGpkVU8tYmxDOHcyZDB1emhmclRPMA?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "time": "17:55",
+   "date": "2026-12-28",
+   "tickers": [
+    "ARM"
+   ],
+   "text": {
+    "en": "ARM trades flat as weak momentum dominates near $180.43 support",
+    "ar": "سهم آرم يتداول عرضياً"
+   },
+   "sources": [
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSWNnMzF3eUZXNHFTMGR0c1h1M3VRZ19GWjJmSHVWcGw2d0w0Tkt1SElMOC1jT1hhdHp4ZDFKWDdjdFhjVV9QRlpTY0dTc3BKQ01LYThVdlF4MGIyNTVOWGhQZ0trN3VIRzVIMWlwanZZV1F6QUx5WGNIdElYZURPdUFRODZPZlNMelE?oc=5"
     }
    ]
   },
   {
    "score": 3,
+   "time": "16:28",
+   "date": "2026-12-29",
+   "tickers": [
+    "AMD"
+   ],
+   "text": {
+    "en": "Roundhill AMD Weeklypay ETF (AMDW-A) Stock Price and News",
+    "ar": "أخبار صندوق Roundhill AMD"
+   },
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uektvbmZDY2tmcUhBaTA5YXAxTnR1bDNlWDV1SDVTUU80QVI1YklGbFVNU3JZamxMd1J3YS1fTUlqN3RISllSaE9obkNLcTJHUER4RjVjTERZSk1nY0RFczJ3TS1ua2hmV3pIZFRiOA?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "00:48",
+   "date": "2026-12-29",
+   "tickers": [
+    "MSFT"
+   ],
+   "text": {
+    "en": "Microsoft Corp (MSFT) Stock Price Today, Chart & Market Cap 2026",
+    "ar": "بيانات مايكروسوفت"
+   },
+   "sources": [
+    {
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4ycF90Q3IyZy10TEVaRk1BUVJEYTZiaXByQm1iUmZKNGlyc1lIbzZNNG1NYUp4eFBMcTQtSF8xRDU2NGphTzR3SkJR?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "23:25",
+   "date": "2026-12-28",
+   "tickers": [
+    "AMD"
+   ],
+   "text": {
+    "en": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
+    "ar": "تذكير لمستثمري AMD"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWVOMlVNbXZZUUk4bXdlalJLTi03eWhMVFN4S3VZRzdDNE5vVGVHai10ZGJabldlNXVsUnU3dnEwQ2ZpdmoxeGhScDdBWmdtdHNqZmFGT3NTWXlzdXZIOXBuZlowaUJDRHM4ZlpQbUh3V0xrUWVSOUJvTFpvQ1p1azBTcGJMa1BUbzFHN1dlSnVQMHM?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 3,
+   "time": "23:08",
+   "date": "2026-12-28",
+   "tickers": [
+    "ARM"
+   ],
+   "text": {
+    "en": "Arm Holdings plc (ADR) price today, ARM to USD live price, marketcap and chart",
+    "ar": "سعر سهم آرم"
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QT0tndWwtaG1YQUMzb0R6cFBxNm1WS3NzaUR5ZzhwZ3A4RHZzSVVmUF9rYnVWbVFvUk1aOGh3LTh1eHozODJYMGtvMjNTckhwdzBHRmZjcGFWS2M?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "14:30",
    "date": "2026-12-29",
    "tickers": [
@@ -1912,7 +1908,7 @@
    ],
    "text": {
     "en": "AMD Dec 2026 640.000 call (AMD261230C00640000) interactive stock chart",
-    "ar": "رسم بياني تفاعلي لخيار شراء AMD"
+    "ar": "بيانات خيارات AMD"
    },
    "sources": [
     {
@@ -1922,7 +1918,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "14:16",
    "date": "2026-12-29",
    "tickers": [
@@ -1930,7 +1926,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 106.000 put (NVDA261228P00106000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -1940,7 +1936,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "14:10",
    "date": "2026-12-29",
    "tickers": [
@@ -1948,7 +1944,7 @@
    ],
    "text": {
     "en": "NVDA Jan 2027 120.000 call (NVDA270122C00120000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -1958,7 +1954,25 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
+   "time": "13:27",
+   "date": "2026-12-29",
+   "tickers": [
+    "AAPL"
+   ],
+   "text": {
+    "en": "AAPL Dec 2026 400.000 put (AAPL261230P00400000) interactive stock chart",
+    "ar": "بيانات خيارات أبل"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkQ2NTRVR5aFVHWUZXUnFTU3ptOEg5MWVoc3Qza0Q5ZE82Nms0bXdiaUhQYlVWOTJuX0JmY2UyTXJRc1ZjeGRMSmlUYzhSdzVDUUZ2ZjlZQy1hdXRZeFhpUHV3NUlpRWZPUGZqcWtn?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "13:22",
    "date": "2026-12-29",
    "tickers": [
@@ -1966,7 +1980,7 @@
    ],
    "text": {
     "en": "AMD Dec 2026 470.000 call (AMD261230C00470000) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء AMD"
+    "ar": "بيانات خيارات AMD"
    },
    "sources": [
     {
@@ -1976,7 +1990,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "13:22",
    "date": "2026-12-29",
    "tickers": [
@@ -1984,7 +1998,7 @@
    ],
    "text": {
     "en": "AMD Jan 2027 320.000 call (AMD270129C00320000) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء AMD"
+    "ar": "بيانات خيارات AMD"
    },
    "sources": [
     {
@@ -1994,25 +2008,25 @@
    ]
   },
   {
-   "score": 3,
-   "time": "13:17",
+   "score": 2,
+   "time": "12:50",
    "date": "2026-12-29",
    "tickers": [
-    "AMD"
+    "PLTR"
    ],
    "text": {
-    "en": "AMD Dec 2026 360.000 put (AMD261230P00360000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع AMD"
+    "en": "PLTR Feb 2027 180.000 put (PLTR270205P00180000) interactive stock chart",
+    "ar": "بيانات خيارات بالانتير"
    },
    "sources": [
     {
      "name": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xbVJubVY5OFJEUllaUFl1ZmE4ZGxfeXVZdWg4MEtWYWV6N05mZjNrcFMwQzM0UGJQbTBEa3RZa0I0bXJnbU1lUTdTWUgtdzNaT1dfX21OR2o2VzgzSktsVDBwYXI?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96XzFHODB5QmNwQXJXZWYwUkhyV19kMXZMYk5nN2VqUWF3Wm5ZRlAtQW54TUNmVjNMT1B0Rk9tTXlHTDNyRjJzd2hJSGp3MkcxVmVNVU1GV19XaEo3M1pUdnJIbkJsNmdxaWVKbG5R?oc=5"
     }
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "12:40",
    "date": "2026-12-29",
    "tickers": [
@@ -2020,7 +2034,7 @@
    ],
    "text": {
     "en": "NVDA Jul 2027 190.000 call (NVDA270716C00190000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2030,7 +2044,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "12:23",
    "date": "2026-12-29",
    "tickers": [
@@ -2038,7 +2052,7 @@
    ],
    "text": {
     "en": "NVDA Jan 2027 205.000 call (NVDA270106C00205000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2048,7 +2062,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "12:23",
    "date": "2026-12-29",
    "tickers": [
@@ -2056,7 +2070,7 @@
    ],
    "text": {
     "en": "TSLA Jan 2027 387.500 call (TSLA270104C00387500) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء تسلا"
+    "ar": "بيانات خيارات تسلا"
    },
    "sources": [
     {
@@ -2066,7 +2080,25 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
+   "time": "12:19",
+   "date": "2026-12-29",
+   "tickers": [
+    "SPCX"
+   ],
+   "text": {
+    "en": "SPCX Jun 2027 405.000 put (SPCX270617P00405000) stock price, news, quote and history",
+    "ar": "بيانات خيارات سبيس إكس"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sdy15aHFqN1QtTUN1cG9rSkZ2MTVBZXJxczUydEVudE5GZ3dvcUtTYkt5LURnWnUwVGJtLXlJYURCWjhaa1ZDTWdrNURxQW1CbmgwY1VLZHR3a203N3gxbUJFdnBtdw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "11:47",
    "date": "2026-12-29",
    "tickers": [
@@ -2074,7 +2106,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 99.000 call (NVDA261230C00099000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2084,7 +2116,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "11:13",
    "date": "2026-12-29",
    "tickers": [
@@ -2092,7 +2124,7 @@
    ],
    "text": {
     "en": "AMD Dec 2026 520.000 call (AMD261228C00520000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء AMD"
+    "ar": "بيانات خيارات AMD"
    },
    "sources": [
     {
@@ -2102,7 +2134,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "10:49",
    "date": "2026-12-29",
    "tickers": [
@@ -2110,7 +2142,7 @@
    ],
    "text": {
     "en": "AVGO Feb 2027 260.000 call (AVGO270219C00260000) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء Broadcom"
+    "ar": "بيانات خيارات برودكوم"
    },
    "sources": [
     {
@@ -2120,7 +2152,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "10:49",
    "date": "2026-12-29",
    "tickers": [
@@ -2128,7 +2160,7 @@
    ],
    "text": {
     "en": "NVDA Jul 2027 290.000 call (NVDA270716C00290000) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2138,7 +2170,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "10:38",
    "date": "2026-12-29",
    "tickers": [
@@ -2146,7 +2178,7 @@
    ],
    "text": {
     "en": "QCOM Jan 2027 120.000 put (QCOM270122P00120000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع كوالكوم"
+    "ar": "بيانات خيارات كوالكوم"
    },
    "sources": [
     {
@@ -2156,7 +2188,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "10:28",
    "date": "2026-12-29",
    "tickers": [
@@ -2164,7 +2196,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 200.000 put (NVDA261230P00200000) interactive stock chart",
-    "ar": "رسم بياني لخيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2174,7 +2206,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "09:33",
    "date": "2026-12-29",
    "tickers": [
@@ -2182,7 +2214,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 200.000 put (NVDA261230P00200000) stock historical prices and data",
-    "ar": "بيانات تاريخية لخيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2192,7 +2224,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "09:28",
    "date": "2026-12-29",
    "tickers": [
@@ -2200,7 +2232,7 @@
    ],
    "text": {
     "en": "AVGO Jan 2027 345.000 call (AVGO270106C00345000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء Broadcom"
+    "ar": "بيانات خيارات برودكوم"
    },
    "sources": [
     {
@@ -2210,7 +2242,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "09:26",
    "date": "2026-12-29",
    "tickers": [
@@ -2218,7 +2250,7 @@
    ],
    "text": {
     "en": "NVDA Jan 2027 125.000 call (NVDA270104C00125000) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2228,7 +2260,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "09:05",
    "date": "2026-12-29",
    "tickers": [
@@ -2236,7 +2268,7 @@
    ],
    "text": {
     "en": "PLTR Dec 2026 177.500 put (PLTR261231P00177500) stock price, news, quote and history",
-    "ar": "سعر خيار بيع بالانتير"
+    "ar": "بيانات خيارات بالانتير"
    },
    "sources": [
     {
@@ -2246,7 +2278,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "08:53",
    "date": "2026-12-29",
    "tickers": [
@@ -2254,7 +2286,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 122.000 put (NVDA261231P00122000) interactive stock chart",
-    "ar": "رسم بياني لخيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2264,7 +2296,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "08:36",
    "date": "2026-12-29",
    "tickers": [
@@ -2272,7 +2304,7 @@
    ],
    "text": {
     "en": "TSLA Apr 2027 175.000 call (TSLA270416C00175000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء تسلا"
+    "ar": "بيانات خيارات تسلا"
    },
    "sources": [
     {
@@ -2282,7 +2314,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "08:34",
    "date": "2026-12-29",
    "tickers": [
@@ -2290,7 +2322,7 @@
    ],
    "text": {
     "en": "NVDA Jan 2027 107.000 put (NVDA270104P00107000) interactive stock chart",
-    "ar": "رسم بياني لخيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2300,7 +2332,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "07:29",
    "date": "2026-12-29",
    "tickers": [
@@ -2308,7 +2340,7 @@
    ],
    "text": {
     "en": "NVDA Sep 2028 420.000 put (NVDA280915P00420000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2318,7 +2350,25 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
+   "time": "06:32",
+   "date": "2026-12-29",
+   "tickers": [
+    "TSLA"
+   ],
+   "text": {
+    "en": "TSLA Jan 2027 390.000 put (TSLA270104P00390000) stock historical prices and data",
+    "ar": "بيانات خيارات تسلا"
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JUXJTN1c5am9iaWRycXNpb2h3a3VXMGNaM2lTakZ6bHQ4TU84MTdJMTdKSENFUE15NklOMTNlY0lqZ0hnSVR5ajhHcWJ4T0FURm5odVBzUEw1ZEJfR01wVndjNE14WWhQdVdKOUR2djA?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "06:23",
    "date": "2026-12-29",
    "tickers": [
@@ -2326,7 +2376,7 @@
    ],
    "text": {
     "en": "TSLA Dec 2026 580.000 call (TSLA261228C00580000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء تسلا"
+    "ar": "بيانات خيارات تسلا"
    },
    "sources": [
     {
@@ -2336,7 +2386,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "06:22",
    "date": "2026-12-29",
    "tickers": [
@@ -2344,7 +2394,7 @@
    ],
    "text": {
     "en": "TSLA Dec 2026 270.000 put (TSLA261228P00270000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع تسلا"
+    "ar": "بيانات خيارات تسلا"
    },
    "sources": [
     {
@@ -2354,7 +2404,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "06:19",
    "date": "2026-12-29",
    "tickers": [
@@ -2362,7 +2412,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 292.500 call (AAPL261228C00292500) interactive stock chart",
-    "ar": "رسم بياني لخيار شراء أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2372,7 +2422,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "06:18",
    "date": "2026-12-29",
    "tickers": [
@@ -2380,7 +2430,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 165.000 call (NVDA261230C00165000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2390,7 +2440,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "06:16",
    "date": "2026-12-29",
    "tickers": [
@@ -2398,7 +2448,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 430.000 put (AAPL261230P00430000) interactive stock chart",
-    "ar": "رسم بياني لخيار بيع أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2408,7 +2458,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "05:22",
    "date": "2026-12-29",
    "tickers": [
@@ -2416,7 +2466,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 145.000 call (NVDA261230C00145000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2426,43 +2476,7 @@
    ]
   },
   {
-   "score": 3,
-   "time": "05:05",
-   "date": "2026-12-29",
-   "tickers": [
-    "NVDA"
-   ],
-   "text": {
-    "en": "NVDA Dec 2026 141.000 put (NVDA261228P00141000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع إنفيديا"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fVFdvZ2RKX3llVXRCSEFJZU9qc1VGVUF0eXBPNTdXeWEyQkUwVElLQW15cDNWTHptWDM3Y08wYUppUGxVOUhOZWI3RW83Zkd1enlkSWNMbjBCMnE4VWVaNjhJeEhOdw?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
-   "time": "05:00",
-   "date": "2026-12-29",
-   "tickers": [
-    "TSLA"
-   ],
-   "text": {
-    "en": "TSLA Jun 2027 475.000 put (TSLA270617P00475000) stock price, news, quote and history",
-    "ar": "سعر خيار بيع تسلا"
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKVXR4S0E1MG85ak9KcFZua295WlRHT2dFakxsdDZGRFZpRkZmLUVDMU1Kb094V0hrdTJwbVpnRjBmWkxJVVZLTlZBWUpfNVI0ZFFaN05BVzZaREpKMmRXTWJ6eGZkUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
+   "score": 2,
    "time": "04:59",
    "date": "2026-12-29",
    "tickers": [
@@ -2470,7 +2484,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 97.000 call (NVDA261228C00097000) stock price, news, quote and history",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2480,7 +2494,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "04:31",
    "date": "2026-12-29",
    "tickers": [
@@ -2488,7 +2502,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 90.000 put (NVDA261230P00090000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2498,7 +2512,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:52",
    "date": "2026-12-29",
    "tickers": [
@@ -2506,7 +2520,7 @@
    ],
    "text": {
     "en": "MRVL Aug 2027 135.000 put (MRVL270820P00135000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع Marvell"
+    "ar": "بيانات خيارات مارفيل"
    },
    "sources": [
     {
@@ -2516,7 +2530,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:35",
    "date": "2026-12-29",
    "tickers": [
@@ -2524,7 +2538,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 297.500 put (AAPL261230P00297500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2534,25 +2548,7 @@
    ]
   },
   {
-   "score": 3,
-   "time": "03:13",
-   "date": "2026-12-29",
-   "tickers": [
-    "AAPL"
-   ],
-   "text": {
-    "en": "AAPL Dec 2026 347.500 put (AAPL261230P00347500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع أبل"
-   },
-   "sources": [
-    {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeUNuSDFid2pDbm11RTFobXF2NUJ0UllyeTNLNnBSV3U3OGJFcERFZlFjVDgxcXV4amd5Z0xJTWJjeUZORFBnbHJpSjZNRkhnam1tWDZnX2FZTlNKOWFnRXl4aFAydw?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
+   "score": 2,
    "time": "03:13",
    "date": "2026-12-29",
    "tickers": [
@@ -2560,7 +2556,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 297.500 call (AAPL261230C00297500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2570,7 +2566,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:13",
    "date": "2026-12-29",
    "tickers": [
@@ -2578,7 +2574,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 327.500 call (AAPL261230C00327500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2588,7 +2584,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:13",
    "date": "2026-12-29",
    "tickers": [
@@ -2596,7 +2592,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 302.500 put (AAPL261230P00302500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2606,25 +2602,7 @@
    ]
   },
   {
-   "score": 3,
-   "time": "03:13",
-   "date": "2026-12-29",
-   "tickers": [
-    "AAPL"
-   ],
-   "text": {
-    "en": "AAPL Dec 2026 322.500 call (AAPL261230C00322500) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء أبل"
-   },
-   "sources": [
-    {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWHF3dUdxem1NOHpGSUEydDBJcHVHYXdkeHozTk1rMHA4SzlFTlN5N3RqNTVqQmMxRjRYMlJWOFVqUk12WS1sbGZjMmFxMVlxYXZNMWRGbVU4VnZWOVd4eVNrZzBOdw?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
+   "score": 2,
    "time": "03:12",
    "date": "2026-12-29",
    "tickers": [
@@ -2632,7 +2610,7 @@
    ],
    "text": {
     "en": "AAPL Dec 2026 400.000 put (AAPL261230P00400000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع أبل"
+    "ar": "بيانات خيارات أبل"
    },
    "sources": [
     {
@@ -2642,7 +2620,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:04",
    "date": "2026-12-29",
    "tickers": [
@@ -2650,7 +2628,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 200.000 call (NVDA261230C00200000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2660,7 +2638,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:04",
    "date": "2026-12-29",
    "tickers": [
@@ -2668,7 +2646,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 99.000 call (NVDA261230C00099000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2678,25 +2656,7 @@
    ]
   },
   {
-   "score": 3,
-   "time": "03:04",
-   "date": "2026-12-29",
-   "tickers": [
-    "NVDA"
-   ],
-   "text": {
-    "en": "NVDA Dec 2026 131.000 put (NVDA261230P00131000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار بيع إنفيديا"
-   },
-   "sources": [
-    {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95SXhNQnpsczdFVlhaa2ZMQVRham05OHJ6RnRqcTlkdHBCN2ZjVGdQaHd0aEZyMEhVajhoTnkydE03LTZ2aDlyVDhRdFU3MU85SVBaeFl3bnl3UWc4YUVOT09xWGlzdw?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
+   "score": 2,
    "time": "03:04",
    "date": "2026-12-29",
    "tickers": [
@@ -2704,7 +2664,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 230.000 call (NVDA261230C00230000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2714,7 +2674,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:04",
    "date": "2026-12-29",
    "tickers": [
@@ -2722,7 +2682,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 170.000 call (NVDA261230C00170000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2732,7 +2692,25 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
+   "time": "03:03",
+   "date": "2026-12-29",
+   "tickers": [
+    "NVDA"
+   ],
+   "text": {
+    "en": "NVDA Dec 2026 143.000 call (NVDA261230C00143000) Stock Price, News, Quote & History",
+    "ar": "بيانات خيارات إنفيديا"
+   },
+   "sources": [
+    {
+     "name": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DZHlxZGlldmRzUnJYVUMxMGZkMjkyQjcyekRoUVZ0eDZKYnhzNzk5MkhUTzVEajdvSzR6aTZsNEQ0YXdWYUNxQXpmVUk3RnppOXhiTzBUX3NyY09zcnk5TGZCQ1I1dw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "03:03",
    "date": "2026-12-29",
    "tickers": [
@@ -2740,7 +2718,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 91.000 call (NVDA261230C00091000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2750,7 +2728,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:03",
    "date": "2026-12-29",
    "tickers": [
@@ -2758,7 +2736,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 134.000 call (NVDA261230C00134000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2768,7 +2746,7 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "time": "03:03",
    "date": "2026-12-29",
    "tickers": [
@@ -2776,7 +2754,7 @@
    ],
    "text": {
     "en": "NVDA Dec 2026 97.000 call (NVDA261230C00097000) Stock Price, News, Quote & History",
-    "ar": "سعر خيار شراء إنفيديا"
+    "ar": "بيانات خيارات إنفيديا"
    },
    "sources": [
     {
@@ -2786,7 +2764,25 @@
    ]
   },
   {
-   "score": 3,
+   "score": 2,
+   "time": "22:48",
+   "date": "2026-12-28",
+   "tickers": [
+    "QCOM"
+   ],
+   "text": {
+    "en": "QUALCOMM Incorporated (QCOM.TO) Stock Price, News, Quote & History",
+    "ar": "بيانات كوالكوم"
+   },
+   "sources": [
+    {
+     "name": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NU3V4YTlFaV9UQktTckhRZXYyZ1RPRkRNNHg4QkdEak1iOFI2cTBKR1JhUU1xbWkyYnlOZ1dZdm1LQlVvMVBhMUxIMzR0R0RWQkEyeEhWa192T0NvZE0wQVRNM01jdw?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
    "time": "20:24",
    "date": "2026-12-28",
    "tickers": [
@@ -2794,98 +2790,12 @@
    ],
    "text": {
     "en": "IONQ 261231 35.50P (IONQ261231P35500) Stock Options Chain | Quotes & News",
-    "ar": "سلسلة خيارات سهم IONQ"
+    "ar": "بيانات خيارات آيون كيو"
    },
    "sources": [
     {
      "name": "Moomoo",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfb1Q4V19kellMLXN3bXNUdnJLdFFCRVA4b2hEcWhadTdMbjlvQmh6OG5idzFDNUZTZ0NqQkFKSjVVdlVDYy1YaU1KNUE0d0J6bDVka0UwcWhvSkhLb0xn?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
-   "time": "18:16",
-   "date": "2026-12-28",
-   "tickers": [
-    "MRVL"
-   ],
-   "text": {
-    "en": "MRVL Dec 2026 111.000 put (MRVL261231P00111000) Interactive Stock Chart - Yahoo Finance",
-    "ar": "رسم بياني لخيار بيع Marvell"
-   },
-   "sources": [
-    {
-     "name": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KRnVHVHZfRUJfWWV1ZEJtX21FVkZRdGZTdklSTUlraHJjTkdLMGFrenc1R01JY3BaYWc0c3pNTG1JMFRHczlNT2lYQlBrVWNHNlMxTjRJZ3NGZ2M3ZkFqcUtpTzYyT2Uzc3poQ1V3?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 3,
-   "time": "18:08",
-   "date": "2026-12-28",
-   "tickers": [
-    "NET"
-   ],
-   "text": {
-    "en": "NET 261231 195.00C (NET261231C195000) Stock Options Chain | Quotes & News",
-    "ar": "سلسلة خيارات سهم NET"
-   },
-   "sources": [
-    {
-     "name": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVlh6cUxmaFlia3BDeERoR3JHZnVqX2kyc0MxdlpxNEhWZUdJSkUxUVFpMVNQWnpYbUwxNnEzRkU0ZExvZVo4SDZ0djRhM2J4UEw0OHpwQnotYkNNTlpJ?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 2,
-   "time": "17:30",
-   "date": "2026-12-29",
-   "tickers": [],
-   "text": {
-    "en": "Moneymaxxing in the new year",
-    "ar": "تحقيق أقصى استفادة من المال في العام الجديد"
-   },
-   "sources": [
-    {
-     "name": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories"
-    }
-   ]
-  },
-  {
-   "score": 2,
-   "time": "17:30",
-   "date": "2026-12-29",
-   "tickers": [],
-   "text": {
-    "en": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "ar": "المتقاعدون يخشون نفاد مدخراتهم، فلماذا نعامل رواتبنا كأنها لانهائية؟"
-   },
-   "sources": [
-    {
-     "name": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-    }
-   ]
-  },
-  {
-   "score": 2,
-   "time": "03:29",
-   "date": "2026-12-29",
-   "tickers": [
-    "NET"
-   ],
-   "text": {
-    "en": "1 NET to IDR: Live Exchange Rate",
-    "ar": "سعر صرف NET إلى الروبية الإندونيسية"
-   },
-   "sources": [
-    {
-     "name": "WEEX",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMRlh1OGZvSHNsWDJCWUMyOFlRTWcyU2tyLU9MTzZiY3Rmc3FJdEZra0thTDBhZzFSelAtU1hUTjFxYm1LZm9kb2hGdGY4Y0w1bnBQS2xVODNFdjZYX0dvRWxfaHdac3psWGRXdGFzbklMRTVwODQ3WElLSQ?oc=5"
     }
    ]
   },
@@ -2898,7 +2808,7 @@
    ],
    "text": {
     "en": "Top BTQ Technologies (BTQ) Competitors 2026",
-    "ar": "أكبر منافسي BTQ"
+    "ar": "منافسو BTQ"
    },
    "sources": [
     {
@@ -2906,9 +2816,233 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94c1ByV2dqZkVhdmtUSGpfTkRkdkY3RnhLZm1oX1NVUVhkZC1LcGx4cHg3cHd1ajNqck44Z1M4LVg1OXNpTE5rbTV4bkNrNWp2T1RqSDNTYzZCRkJtQjE5VTBSZlpBaS1oUzdYYU9qR19YSTZJWkRtQk1CQWdMRG8?oc=5"
     }
    ]
+  },
+  {
+   "score": 2,
+   "time": "18:41",
+   "date": "2026-12-28",
+   "tickers": [
+    "MRVL"
+   ],
+   "text": {
+    "en": "MET,GSK,MRVL | Stock Prices | Quote Comparison - Yahoo Finance",
+    "ar": "مقارنة أسهم"
+   },
+   "sources": [
+    {
+     "name": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PLUJvcFVFbDNzd3d1MFJHYXBCTlBZWWJhQXJnT3BsRWk2WWdJblV3MmxfT2ZqSmNUbjl1YUwyYlZBRG1TbnB6MG9QbHhLTXJ4LWRFTzE1aUpyWURwcUE?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "18:16",
+   "date": "2026-12-28",
+   "tickers": [
+    "MRVL"
+   ],
+   "text": {
+    "en": "MRVL Dec 2026 111.000 put (MRVL261231P00111000) Interactive Stock Chart - Yahoo Finance",
+    "ar": "بيانات خيارات مارفيل"
+   },
+   "sources": [
+    {
+     "name": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KRnVHVHZfRUJfWWV1ZEJtX21FVkZRdGZTdklSTUlraHJjTkdLMGFrenc1R01JY3BaYWc0c3pNTG1JMFRHczlNT2lYQlBrVWNHNlMxTjRJZ3NGZ2M3ZkFqcUtpTzYyT2Uzc3poQ1V3?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 2,
+   "time": "18:08",
+   "date": "2026-12-28",
+   "tickers": [
+    "NET"
+   ],
+   "text": {
+    "en": "NET 261231 195.00C (NET261231C195000) Stock Options Chain | Quotes & News",
+    "ar": "بيانات خيارات كلاود فلير"
+   },
+   "sources": [
+    {
+     "name": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVlh6cUxmaFlia3BDeERoR3JHZnVqX2kyc0MxdlpxNEhWZUdJSkUxUVFpMVNQWnpYbUwxNnEzRkU0ZExvZVo4SDZ0djRhM2J4UEw0OHpwQnotYkNNTlpJ?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "17:45",
+   "date": "2026-12-29",
+   "tickers": [],
+   "text": {
+    "en": "My brother left 70% of his estate to his favorite charities. Can I challenge these beneficiary designations?",
+    "ar": "نزاع عائلي حول الوصايا الخيرية"
+   },
+   "sources": [
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "score": 1,
+   "time": "03:29",
+   "date": "2026-12-29",
+   "tickers": [
+    "NET"
+   ],
+   "text": {
+    "en": "1 NET to IDR: Live Exchange Rate",
+    "ar": "سعر صرف كلاود فلير"
+   },
+   "sources": [
+    {
+     "name": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMRlh1OGZvSHNsWDJCWUMyOFlRTWcyU2tyLU9MTzZiY3Rmc3FJdEZra0thTDBhZzFSelAtU1hUTjFxYm1LZm9kb2hGdGY4Y0w1bnBQS2xVODNFdjZYX0dvRWxfaHdac3psWGRXdGFzbklMRTVwODQ3WElLSQ?oc=5"
+    }
+   ]
   }
  ],
  "latest": [
+  {
+   "time": "17:45",
+   "date": "2026-12-29",
+   "alert": false,
+   "text": {
+    "en": "Treasury yields rose above 5% as investors await Fed minutes.",
+    "ar": "ارتفعت عوائد السندات فوق 5% بانتظار محضر اجتماع الفيدرالي."
+   },
+   "score": 8,
+   "sources": [
+    {
+     "name": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    }
+   ],
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+  },
+  {
+   "time": "17:48",
+   "date": "2026-12-29",
+   "alert": true,
+   "text": {
+    "en": "Tesla door handle probe expands to 3.7 million vehicles.",
+    "ar": "توسع تحقيق في مقابض أبواب سيارات تسلا ليشمل 3.7 مليون مركبة."
+   },
+   "score": 9,
+   "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnJUUlVzZjRHNjlJdmFTZ25iUk5IZ0NYSHQ2YVo3MUxsSTdGRVlwVXV5OVlJaUhsWFZNbnRRQlZOZUpGQkZsMno3cU1ualJYdkFmT0pwTXM5YVhXaV85bkl6Vm5vTEg1Yk5iT1pfMmJLT3hwNW9YNnhTRGVha2R3ZVlQWW5kNGw4QlhyeGU2U1NkY2FU?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnJUUlVzZjRHNjlJdmFTZ25iUk5IZ0NYSHQ2YVo3MUxsSTdGRVlwVXV5OVlJaUhsWFZNbnRRQlZOZUpGQkZsMno3cU1ualJYdkFmT0pwTXM5YVhXaV85bkl6Vm5vTEg1Yk5iT1pfMmJLT3hwNW9YNnhTRGVha2R3ZVlQWW5kNGw4QlhyeGU2U1NkY2FU?oc=5"
+  },
+  {
+   "time": "21:47",
+   "date": "2026-12-28",
+   "alert": true,
+   "text": {
+    "en": "Super Micro Computer (SMCI) shares slide 4% on dilution concerns.",
+    "ar": "تراجع أسهم سوبر مايكرو (SMCI) بنسبة 4% بسبب مخاوف التخفيف."
+   },
+   "score": 7,
+   "sources": [
+    {
+     "name": "Stocks Down Under",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5"
+  },
+  {
+   "time": "02:02",
+   "date": "2026-12-29",
+   "alert": true,
+   "text": {
+    "en": "Rocket Lab (RKLB) stock falls 4%.",
+    "ar": "تراجع سهم روكيت لاب (RKLB) بنسبة 4%."
+   },
+   "score": 6,
+   "sources": [
+    {
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
+  },
+  {
+   "time": "02:22",
+   "date": "2026-12-29",
+   "alert": true,
+   "text": {
+    "en": "IonQ (IONQ) stock falls 4.8%.",
+    "ar": "تراجع سهم آيون كيو (IONQ) بنسبة 4.8%."
+   },
+   "score": 6,
+   "sources": [
+    {
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
+  },
+  {
+   "time": "03:00",
+   "date": "2026-12-29",
+   "alert": true,
+   "text": {
+    "en": "Arqit Quantum (ARQQ) falls 5.7%.",
+    "ar": "تراجع سهم أركيت كوانتوم (ARQQ) بنسبة 5.7%."
+   },
+   "score": 6,
+   "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5"
+  },
+  {
+   "time": "19:17",
+   "date": "2026-12-28",
+   "alert": false,
+   "text": {
+    "en": "Netherlands court bans Meta smart glasses.",
+    "ar": "محكمة هولندية تحظر النظارات الذكية لشركة ميتا."
+   },
+   "score": 7,
+   "sources": [
+    {
+     "name": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRFQzYmtGSVlWV2pTbDZ2ZXR6dERmNU04VmtlYmRwSkhCaDl2SV9oZGtXUERDbURqRWpDb1N5SDVidm0yQmpxaklxaUpIbW1JLU9KSVFpSGhWZy1CVTJUWGw4NmMtak82RmFGX2k2ZU55MEpFLUNtUlRxc25uWVFUTUJKdzJKaFhQV25VN2w2a2ZIUVN6a3dpZTIwakZRNWNCSzl5RDhoNUpHanBXWTFmMHBNTXRNOFZRYnI4eWNrdzJ1d3RyV19tOWloYzBVMUVTc0ptZHdMUGt4R25jb1BfV3Y3bnNINlY4ZHJQb0RkRnJCdTIzU1hzb1JsbXNrdXhO?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRFQzYmtGSVlWV2pTbDZ2ZXR6dERmNU04VmtlYmRwSkhCaDl2SV9oZGtXUERDbURqRWpDb1N5SDVidm0yQmpxaklxaUpIbW1JLU9KSVFpSGhWZy1CVTJUWGw4NmMtak82RmFGX2k2ZU55MEpFLUNtUlRxc25uWVFUTUJKdzJKaFhQV25VN2w2a2ZIUVN6a3dpZTIwakZRNWNCSzl5RDhoNUpHanBXWTFmMHBNTXRNOFZRYnI4eWNrdzJ1d3RyV19tOWloYzBVMUVTc0ptZHdMUGt4R25jb1BfV3Y3bnNINlY4ZHJQb0RkRnJCdTIzU1hzb1JsbXNrdXhO?oc=5"
+  },
+  {
+   "time": "22:39",
+   "date": "2026-12-28",
+   "alert": false,
+   "text": {
+    "en": "Microsoft CEO Nadella warns of AI risks as stock slides.",
+    "ar": "الرئيس التنفيذي لمايكروسوفت يحذر من مخاطر الذكاء الاصطناعي مع تراجع السهم."
+   },
+   "score": 7,
+   "sources": [
+    {
+     "name": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
+    }
+   ],
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
+  },
   {
    "time": "17:22",
    "date": "2026-12-29",
@@ -2995,23 +3129,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamlscmFsRVVmREwzaFNzc3ZDcWNURHc4cTVtUXpIN18zbzNiTHdNQkJTaFM4TTZtRUQ5QlZFbER4b0NSUy1sVy1Cc1JlZTV0Q1lweFc0MG13d0otOXlqWW5KN3JLUEMxOC10Nko0QTVPcHl5OHhsUlMxcDNWTU84VHhFVkFMVC1QNEZUd0hXNVgwQzFqYV9iZndCUFBPdzhoZGdOTmpn?oc=5"
   },
   {
-   "time": "19:17",
-   "date": "2026-12-28",
-   "alert": false,
-   "text": {
-    "en": "Dutch court bans Meta's smart glasses, impacting sentiment.",
-    "ar": "محكمة هولندية تحظر النظارات الذكية لشركة ميتا، مما يؤثر على المعنويات."
-   },
-   "score": 7,
-   "sources": [
-    {
-     "name": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRFQzYmtGSVlWV2pTbDZ2ZXR6dERmNU04VmtlYmRwSkhCaDl2SV9oZGtXUERDbURqRWpDb1N5SDVidm0yQmpxaklxaUpIbW1JLU9KSVFpSGhWZy1CVTJUWGw4NmMtak82RmFGX2k2ZU55MEpFLUNtUlRxc25uWVFUTUJKdzJKaFhQV25VN2w2a2ZIUVN6a3dpZTIwakZRNWNCSzl5RDhoNUpHanBXWTFmMHBNTXRNOFZRYnI4eWNrdzJ1d3RyV19tOWloYzBVMUVTc0ptZHdMUGt4R25jb1BfV3Y3bnNINlY4ZHJQb0RkRnJCdTIzU1hzb1JsbXNrdXhO?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRFQzYmtGSVlWV2pTbDZ2ZXR6dERmNU04VmtlYmRwSkhCaDl2SV9oZGtXUERDbURqRWpDb1N5SDVidm0yQmpxaklxaUpIbW1JLU9KSVFpSGhWZy1CVTJUWGw4NmMtak82RmFGX2k2ZU55MEpFLUNtUlRxc25uWVFUTUJKdzJKaFhQV25VN2w2a2ZIUVN6a3dpZTIwakZRNWNCSzl5RDhoNUpHanBXWTFmMHBNTXRNOFZRYnI4eWNrdzJ1d3RyV19tOWloYzBVMUVTc0ptZHdMUGt4R25jb1BfV3Y3bnNINlY4ZHJQb0RkRnJCdTIzU1hzb1JsbXNrdXhO?oc=5"
-  },
-  {
    "time": "00:44",
    "date": "2026-12-29",
    "alert": false,
@@ -3078,23 +3195,6 @@
     }
    ],
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbVpMRFpYRUFIeG9zaDBNSkhjM0JnNndyUFdDbmNpOVlRQnZaNW9XaVJXaGYtTmNROS1jbHYtcHVkVllVQzRYb04xX1F2OHhMYzA1RlBwVERDYmRKZ0E5VWd4SG1tb2l6U2IxNDFib1I2YlJpU2pnQg?oc=5"
-  },
-  {
-   "time": "22:39",
-   "date": "2026-12-28",
-   "alert": false,
-   "text": {
-    "en": "Microsoft slides toward its first annual loss since 2022 as CEO Nadella warns of dark-side risks in the AI era.",
-    "ar": "مايكروسوفت تتراجع نحو تسجيل أول خسارة سنوية لها منذ عام 2022 مع تحذير الرئيس التنفيذي ناديلا من مخاطر الجانب المظلم في عصر الذكاء الاصطناعي."
-   },
-   "score": 8,
-   "sources": [
-    {
-     "name": "Foreign Policy Journal",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
   },
   {
    "time": "14:30",
@@ -3180,23 +3280,6 @@
     }
    ],
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3RKZkdqYWhTdTFsbDFxNTBYdWVnTkxmalA5ejZoZk5meWQ1X3JhNzhmQ1ZQb0xMNDRib3Q4LU4xUUJRU1c1blpxN09MREJzdy1yMjZvbVdMYkR6a3pYTUk2QS1IcEJjdEx1UWJXTFN1OWNfZkgyWHpCWFFrY1FMTXh5RFdfSVAzUkcyaUo1aGJPcXRMd1YzSW9udnlnb3FacUJzVl9RSUg5eXcwcUxYQ2M5SnBJQQ?oc=5"
-  },
-  {
-   "time": "16:09",
-   "date": "2026-12-29",
-   "alert": false,
-   "text": {
-    "en": "Treasury yields rise, with 10-year yield above 5% ahead of Fed minutes.",
-    "ar": "ارتفاع عوائد سندات الخزانة، حيث تجاوز عائد العشر سنوات 5% قبل محاضر الفيدرالي."
-   },
-   "score": 8,
-   "sources": [
-    {
-     "name": "CNBC Top News",
-     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-    }
-   ],
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
   },
   {
    "time": "16:11",
@@ -3350,48 +3433,14 @@
     }
    ],
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU5aTHBUTFRxSEdBZWgyd3B1Qlh1R0hIc0FtNFRaU0lkY3pndWNwUUpfZ2Z1NjdFcFNrWkk1TUNsOWxOVTc4dXdRRWxkSFRPeDZzY3p5VHE2LS1Dc2tsUXpBN09ybXJDMU9NQVNWUjF3WDBIU3pYSE00MXRYOTBKTWRhM09KbElzT21sZ2trQlpOS1NSNFRRZEp2dG9UQkEyRnM2VlBEbTA3WUkteks4Vmg2Zi1MWXN2bG1VandHcXZ4T3JVenVmWjNzdXBxS0JHRGpN?oc=5"
-  },
-  {
-   "time": "02:02",
-   "date": "2026-12-29",
-   "alert": false,
-   "text": {
-    "en": "Rocket Lab (RKLB) falls 4% amid market focus.",
-    "ar": "سهم روكيت لاب (RKLB) ينخفض بنسبة 4% وسط تركيز السوق."
-   },
-   "score": 5,
-   "sources": [
-    {
-     "name": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
-  },
-  {
-   "time": "02:22",
-   "date": "2026-12-29",
-   "alert": false,
-   "text": {
-    "en": "IonQ (IONQ) stock drops 4.8%.",
-    "ar": "سهم أيون كيو (IONQ) ينخفض بنسبة 4.8%."
-   },
-   "score": 5,
-   "sources": [
-    {
-     "name": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
-    }
-   ],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
   }
  ],
  "watchlist": [
   {
    "ticker": "AGLT",
    "text": {
-    "en": "Stock fell double digits; no specific reason found in today's news.",
-    "ar": "انخفض السهم بنسبة مزدوجة؛ لم يتم العثور على سبب محدد في أخبار اليوم."
+    "en": "Agility Robotics fell double digits today.",
+    "ar": "تراجع سهم أجيليتي روبوتيكس بنسبة مزدوجة اليوم."
    },
    "sources": [
     {
@@ -3407,10 +3456,14 @@
   {
    "ticker": "TSLA",
    "text": {
-    "en": "NHTSA is conducting a broader engineering analysis into electronic door handles.",
-    "ar": "تجري الإدارة الوطنية للسلامة المرورية على الطرق السريعة تحليلاً هندسياً أوسع لمقابض الأبواب الإلكترونية."
+    "en": "NHTSA expanded its engineering analysis into Tesla door handles affecting 3.7M vehicles.",
+    "ar": "وسعت الإدارة الوطنية للسلامة المرورية على الطرق السريعة تحليلها الهندسي لمقابض أبواب تسلا، مما يؤثر على 3.7 مليون مركبة."
    },
    "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnJUUlVzZjRHNjlJdmFTZ25iUk5IZ0NYSHQ2YVo3MUxsSTdGRVlwVXV5OVlJaUhsWFZNbnRRQlZOZUpGQkZsMno3cU1ualJYdkFmT0pwTXM5YVhXaV85bkl6Vm5vTEg1Yk5iT1pfMmJLT3hwNW9YNnhTRGVha2R3ZVlQWW5kNGw4QlhyeGU2U1NkY2FU?oc=5"
+    },
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3ZTTnR6bXlCZmVraGVfNkRkWXB4TjFGUy10M1RNaU1JbktXUVMxRzJXUXYyMHBHdGE4dDdHLTNsSlF2WW81OGU5UmswUVk1c3AycW9hazg5bmFKQVE4NE8wc1BlbHRubURWZnI1Mk5IUFFESjNzdjhhcFdPaHBQejR4WC1hM2hkZlYycFhVWVV6aHl3YTVSNW5CdjE?oc=5"
@@ -3424,31 +3477,23 @@
   {
    "ticker": "SPCX",
    "text": {
-    "en": "Focus remains on the successful recovery of the Mars rocket.",
-    "ar": "ينصب التركيز على الاسترداد الناجح لصاروخ المريخ."
+    "en": "SpaceX successfully recovered its Mars-bound rocket for the first time.",
+    "ar": "نجحت سبيس إكس في استعادة صاروخها المتجه للمريخ لأول مرة."
    },
    "sources": [
     {
      "name": "Barchart.com",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVDliT09HWFV0WC1oLTgxb0FDSmpfUzRLQmRvc3FfcGI0RmpDajJaV2Jvem1uNEYwb3d5Z1EtLVZrRkZYWDczZGRwcW5LcXVnMTFpZXNvT0FvWHhlWU1WT3BkNkp0LWhMSTRfclVCOEVrSlJmT2JnTmRaT3F6X0pWZ0w2Mko3OG45bU5HUnh6aF9kblFuNm4yTmVINTFLLTNOcW5tMENEWFd1MndqRmlTZ091SXBXOGpTR2hnajVoT1NVUlhRMHVfTHcteS03U2ZWNzJkOF9EakxTWVFFUEVmWTRlVmtMVUZhSkFWVg?oc=5"
-    },
-    {
-     "name": "Foreign Policy Journal",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdENoeHc1aGxVR0lhQTJKNmpLQnVSemVVaVhLb1UtTnFYbnVaR3lhdzMtaHBvSGpQcnhpYjh1X1h4c1FHaHN4c0RIeklCLXFfeXpoR2JHSVlac0NMYjM4cDB3SS1ybFRoUU9UQkFaY013NVdINTF3NDJqVVA2REgySVYzdFNKeU9FdkxzYWlHRFRuNGdXR3dKU1ZTUXc3aVZaWnZPNGxWZ0RrUV9pN2luVjZLU2dxVXNtN04zUWh4Sm9aa2tKRXdfRFZ3bzNmYXgyXzhiczdzUXBsNjlaS25RekFLN09IMHRDM3pZNUY4VzhwSDdVR0E?oc=5"
     }
    ]
   },
   {
    "ticker": "NVDA",
    "text": {
-    "en": "Analysts debate AI bubble risks and reliance on leadership.",
-    "ar": "يناقش المحللون مخاطر فقاعة الذكاء الاصطناعي والاعتماد على القيادة."
+    "en": "Michael Burry questioned Nvidia's reliance on CEO Jensen Huang, citing an AI bubble.",
+    "ar": "شكك مايكل بيري في اعتماد إنفيديا على رئيسها التنفيذي جينسن هوانغ، مشيراً إلى فقاعة في الذكاء الاصطناعي."
    },
    "sources": [
-    {
-     "name": "FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJMzRkeFZCamZzaDliRzUxb2d5VkNPNG83M01peG9neTdUS2FadkpFakFpdjRNYUYtUEI1T1NhaWJ4b29FMUR1bmFXaGdJNmVFRzFQRjhLWDJLUXY4NnBVdWVNNnpjRGJzZ0NKX0ZEWk5lb1RabzU5X2tlOGM?oc=5"
-    },
     {
      "name": "Benzinga",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5"
@@ -3456,14 +3501,18 @@
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5"
+    },
+    {
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5"
     }
    ]
   },
   {
    "ticker": "PLTR",
    "text": {
-    "en": "Stock valuation is being questioned against cash flow outlook.",
-    "ar": "يتم التشكيك في تقييم السهم مقابل توقعات التدفق النقدي."
+    "en": "Analysts note Palantir's valuation appears high relative to cash flow.",
+    "ar": "يشير المحللون إلى أن تقييم بالانتير يبدو مرتفعاً مقارنة بالتدفق النقدي."
    },
    "sources": [
     {
@@ -3479,29 +3528,29 @@
   {
    "ticker": "AMD",
    "text": {
-    "en": "Stock faces volatility with analysts split on 2027 growth prospects.",
-    "ar": "يواجه السهم تقلبات مع انقسام المحللين حول آفاق النمو في عام 2027."
+    "en": "AMD faces questions regarding its enterprise AI performance and market competition.",
+    "ar": "تواجه إيه إم دي تساؤلات بشأن أدائها في مجال الذكاء الاصطناعي للمؤسسات والمنافسة في السوق."
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2JvVS13RHJEd1Z6UkxLQUpWUHZhM2Z6UnNJUWhZa0d2dGd0bGpNX2NmS19HTXZVY0F4RHA2eWJuY3VPdi1jY1NmV2d5b19OUzdRVWZ2bWZZV2ZpQWxlbTEzcUFlbkF1TGt4dVNTNUF6NmtfY3pacnlOLXdGem5RSU51c0owRnl1SFJ3?oc=5"
     },
     {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHZvU2VnSnZFQll6X2FWVktza05Kdm9Pc0lYMjdXYzZ2T3I3NVBycGxRTGx6ZmtTT1pUczdvb2c4QmJWRVRxYldMQjJJdDJvamRTb3dqa2k5dWVvYkhlaThhT1F0Z1M4Wi1xVVB2Y2JhaURaQkZVVklhTmZsVjdRRGx0UDNyUW9Uc09WM21PdFFGYmNzS3F2YTBEVzdUclBYVWpN?oc=5"
+     "name": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XUHdCQ0d3bnFWeGY3M09CcmZjM2NIMkVVdGNyd1RzTkFhS1ZOUmlwRUhRY0VUVnhzMnFLc3pKWThWMnhyd1hFWkt5czFPOG1qblpQSXp0cHc4YmE4aWZXM0taSmZvY1l4aXM1Z1pNc00?oc=5"
     },
     {
      "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFJtT0RxOXdDakxGdHhnVDE3UmFvb0ZFRzZFOGJMQkF6d0g2MEdXMnNOTktqY010QWVOYmZPSlB6Y2Y1SHJVanZVaDNLdElQMjJzV3lDN1ZGeGxMQzlPQzJHWnB6Z09mYURTTGl1aTM5M3hCQVpob1BNYlo1bnQ1QzhsRTJxUHJSU1RvVnNR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXlady1HaDhzbmJ3bXNjZkU3XzVBcm1uZTQ5RlUyclZRSFdLRUdYaWx0Qlc0a3Z2Xy1YY3d1NEpEMVpsVTBBLTVCT0l2S3JnT3pWRDZ0ZEtNMHpmR3YyUzVOSDFxQTNVZFltSTMybGs3NTRoWFJFNXk5Y2hDb2lBbWM2RW9SekM4NzFNR0F4VHNRMUhwQ083N2FBbw?oc=5"
     }
    ]
   },
   {
    "ticker": "AAPL",
    "text": {
-    "en": "Analysts highlight Siri AI as a potential catalyst for 2027 performance.",
-    "ar": "يسلط المحللون الضوء على ذكاء سيري الاصطناعي كمحفز محتمل لأداء عام 2027."
+    "en": "Analysts suggest Siri AI could be a key driver for Apple's 2027 performance.",
+    "ar": "يقترح المحللون أن ذكاء سيري الاصطناعي قد يكون محركاً رئيسياً لأداء أبل في عام 2027."
    },
    "sources": [
     {
@@ -3517,14 +3566,10 @@
   {
    "ticker": "AMZN",
    "text": {
-    "en": "Reports of potential 2027 layoffs and debates over spending cuts continue.",
-    "ar": "تستمر تقارير تسريح العمال المحتمل في 2027 والنقاشات حول خفض الإنفاق."
+    "en": "Reports suggest potential Amazon layoffs in 2027.",
+    "ar": "تشير تقارير إلى احتمالية تسريح موظفين في أمازون عام 2027."
    },
    "sources": [
-    {
-     "name": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1hrUVFjbFpCT3pYaFNDTnZmYjZpS0hSOWk2aE5VbWY5RFI0emlDSVpaSGhiMTFHSXV1akZZal96Y3kzNi1jN2xtMzc4N0d1WmN1ZUcyXzNPZVRfTnZPRDk3RjdvamJEcW9Ic0xlelhLYlQxajloanJLZWM3NWZROXNjUUFGRDFtWVlhVkdxQQ?oc=5"
-    },
     {
      "name": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek9EeTdlQmQwTTdPUmVXNGdXN0hVTTJOcmlSNkh3Wm9RaWlDZUZqcndTUTdJS1FjNnhHSGlYdTd0bl9rd3RjWGxIeTE4a0JnTEhyRXdWWndXRjE4M0pxY0RuSFAzMVN4TU1xNzVPclRyQ25IN041NEc1aEF2TFJQLWc1Vm5RallhSVY0UWVicUhzWG9mb0NhQg?oc=5"
@@ -3534,13 +3579,17 @@
   {
    "ticker": "MSFT",
    "text": {
-    "en": "Shares slipped following CEO Nadella's cautious comments on AI results.",
-    "ar": "تراجعت الأسهم في أعقاب تعليقات الرئيس التنفيذي ناديلا الحذرة بشأن نتائج الذكاء الاصطناعي."
+    "en": "Microsoft stock slipped after CEO Nadella expressed doubts about AI premises.",
+    "ar": "تراجع سهم مايكروسوفت بعد أن أعرب الرئيس التنفيذي ناديلا عن شكوكه حول فرضيات الذكاء الاصطناعي."
    },
    "sources": [
     {
-     "name": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNmU3Q4cGo4MEhQaUlJVzNlVncyQ1NpWDVadzdGYTVLblJLaW9GYno5cEZIS1cwSllsWG9MVFVBbFMza25zTlNYTV9HQXNjWkVWZzNYY2t3N3RiTXpKb3FnbFJ0ZGYxZzdUMFpKMk5zRHllZ09JMmtsaHF5ZUVyaml4ZjRVZnA1cmtuUk9aV3hJME1YcVZHRjRKQWk?oc=5"
+     "name": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDF2Rk81dFc2TGdlTS1CQmJ5Yk1fb1I4YUlyVkpTVlNpZmstQV9TSG90YWlVeHNpeTg4MXdTZUhmTE1Oa0dDd3ByczRnVC12MkY5aVdjbHVSNmRCUDBHWVI1ODlPakRUNHRjZkhpQTNDN0dXR21iWXB2ejJDdFZwRlNFaERtQjlNNkJLX19FT3RQcVYxd0JtVFFmdlhESHBsTUd0STV4NkFXMUZ0QlZLSWxsQ3FROF9WRHBnYkMtRUNHTjZO?oc=5"
+    },
+    {
+     "name": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
     },
     {
      "name": "TipRanks",
@@ -3559,8 +3608,8 @@
   {
    "ticker": "META",
    "text": {
-    "en": "A Dutch court has banned the company's smart glasses.",
-    "ar": "حظرت محكمة هولندية النظارات الذكية للشركة."
+    "en": "A Dutch court banned Meta's smart glasses, impacting the stock.",
+    "ar": "حظرت محكمة هولندية النظارات الذكية لشركة ميتا، مما أثر على السهم."
    },
    "sources": [
     {
@@ -3572,13 +3621,13 @@
   {
    "ticker": "RKLB",
    "text": {
-    "en": "Investors are evaluating the impact of the Iridium acquisition.",
-    "ar": "يقوم المستثمرون بتقييم تأثير الاستحواذ على شركة إيريديوم."
+    "en": "Rocket Lab shares fell 4% following recent FCC approval news.",
+    "ar": "تراجعت أسهم روكيت لاب بنسبة 4% بعد أخبار موافقة لجنة الاتصالات الفيدرالية الأخيرة."
    },
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW1ISnJUaEotdmlsS3ItYmZnWWJuYnNIdXVrdWREYmxsNEk4NXIwd3U3eVhVRG05RUdKbXpkRU1MNDh1d240UGRraVBLNVFIXzNLS0tRcFg3cm50WktmYV9UbVctWU9TRHRBemduZFV0dTV1NW96ajBYbTVwLVhwWGZ5N2paNDNLV3QxR3RpTW11dDNvOHcxZTBMSi1IZ1FXQmdaU1F2LVRERk5ROXF0TWY4NkRENk5WdXY4?oc=5"
+     "name": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb29jTEFxaWVoUUpmcGRrU0JYX2ZfN2w2d1c5Y0ZVUll0NjJCa3Y0bmhHMEk1aF9IOHJKeVg2aVhnWUV5bDM3RW1ubS13c1Z6UkpnaTc1RzhPYkUwZU0xSEhwa0x2YVlDQ0M4V2prZ1ZRR21WQW1MZGtSY1NlQmZ6anlhYnRkeVpXLTVfWl8xbjg3OHpMOHpMWFF1blFGVk0zNHQzazR3SWVHOU0?oc=5"
     },
     {
      "name": "24/7 Wall St.",
@@ -3589,8 +3638,8 @@
   {
    "ticker": "MARA",
    "text": {
-    "en": "Officer Zabi proposed a sale of 4,887 shares.",
-    "ar": "اقترح المسؤول زابي بيع 4,887 سهماً."
+    "en": "An officer at MARA Holdings proposed to sell 4,887 shares.",
+    "ar": "اقترح مسؤول في شركة مارا هولدينغز بيع 4,887 سهماً."
    },
    "sources": [
     {
@@ -3610,29 +3659,25 @@
   {
    "ticker": "IONQ",
    "text": {
-    "en": "Stock shows high volatility with conflicting reports on price movement.",
-    "ar": "يظهر السهم تقلبات عالية مع تقارير متضاربة حول حركة السعر."
+    "en": "IonQ shares fell 4.8% today.",
+    "ar": "تراجعت أسهم آيون كيو بنسبة 4.8% اليوم."
    },
    "sources": [
     {
-     "name": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3Y4X3pUdURDZkxsNXlFQ2xlOVU5UGYtbjdPODhCUGdPbkxRa3FuZ2hjOUUwYkZWck5UbkpGOXk5VHNYVUxfX2hmT3BmSUV4SFNhWjNhUmk1bVJXUElfeDdBV21QYm1CTy15QlN5VGJSUjBjTmpTblE0QWNaTjZ4N0V5QWZLZ3FhclJla29BUXByWnhiMW1mYXZkTTVDWnp4a2tWMFI1eDJEODZSSHhxQklkYmR2MHNXOHRoSXplMWczN2s?oc=5"
-    },
-    {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHljUEI1a2FPcEs1Y01HOXA2Q0MydVlDRWJ1azFqb1Z4U0xUUHpiMWt1Wmh3d2xUaEMtamVXcWhCMUZHNDJWdXlCWkJFdkRDSlg4VzMtTjFjZi1xN2J0S2JkbUFHS0xVS1J1Qld1YXlvMkhEZE5UX2tndWdBTjRVRWRtLUhwc3BfYmY5S2lmeXRyM3hjd3RoR3lIRDdDMi1hVF80MWxhSkNFd0VZQXNLMGpSUU5FTU9fLXFVMA?oc=5"
-    },
-    {
      "name": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzlOcGFTZ3JHSklkSW1oV2tGQnc0MG5DdDNWV21NRDZsdndfOWk4d1BRdXVoc01nWWtPdHZQRklKelBUMDNHb3NkdWhpYzNFbDFHU205U3BWZjVUTUR3YWU4NUdaLVlVZHRXaXBfOC13dHVSQXRiQS01R1U5blZ5NDZaX2hfUDRaS3l3TTJlSGlEOVZmUnhJc3FEMm93OGQzUGdyQm1FTklLWXp6eE1r?oc=5"
+    },
+    {
+     "name": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lUGxLODZjTF9OaHVtSGYtOVp4MDNZQkdqWDZ4SlBiWUJZd2NySHBXelpnZC1talE5anVmS25TYnN3Z1RVVWU1SGpZSksyVVAxQURSV05RYUFuQ1REck5tQmhIYXZVem9fRWMxaWdRT1pQTzhKSnZTV3c1QlI?oc=5"
     }
    ]
   },
   {
    "ticker": "SOFI",
    "text": {
-    "en": "Stock down 1.6%; no specific reason found in today's news.",
-    "ar": "انخفض السهم بنسبة 1.6%؛ لم يتم العثور على سبب محدد في أخبار اليوم."
+    "en": "SoFi Technologies stock is down 1.6%.",
+    "ar": "تراجع سهم سو فاي تكنولوجيز بنسبة 1.6%."
    },
    "sources": [
     {
@@ -3644,8 +3689,8 @@
   {
    "ticker": "AVGO",
    "text": {
-    "en": "Stock remains in focus due to custom AI chip demand and analyst upgrades.",
-    "ar": "يظل السهم تحت التركيز بسبب الطلب على رقائق الذكاء الاصطناعي المخصصة وترقيات المحللين."
+    "en": "Broadcom stock remains in focus following analyst upgrades and AI revenue guidance.",
+    "ar": "لا يزال سهم برودكوم تحت المجهر بعد ترقيات المحللين وتوجيهات إيرادات الذكاء الاصطناعي."
    },
    "sources": [
     {
@@ -3653,8 +3698,8 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbVpMRFpYRUFIeG9zaDBNSkhjM0JnNndyUFdDbmNpOVlRQnZaNW9XaVJXaGYtTmNROS1jbHYtcHVkVllVQzRYb04xX1F2OHhMYzA1RlBwVERDYmRKZ0E5VWd4SG1tb2l6U2IxNDFib1I2YlJpU2pnQg?oc=5"
     },
     {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDFxQUZiM2J6VWNOX1BEc014TzNsTnQyVEliVU4zWlhERElJWlhQOWdoRFFUZEV5V1NVUXdMOEw5RGttekdIZnVDWENMRHp1MllIdGtIcWpIQTkxMXZST3V1S0kxQm5CTGpyMDEyV2dHNTZtWmV6cmhnN05uVnBRLVktR3NCc1A4OGVuU3BzQjhCYi1H?oc=5"
+     "name": "FXLeaders",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaVdEejhkd1ZZcHVKRy1XcXJHMzRXZUE2dHpwSnFibFIybGxBTzN3TW9rQzR0WE5oVjlzeXR0YmdGc19NNGF5Y2l4STVsUEpvRmsySjlnTFhvcVdoMXpJQl9WQWxmRFpQaTJyQ1ZFUXl6TVZoY0w1cC01UTFtaWNwVkEwclV6dFdhdTdhaXR0RnVhYzM3Q01UU2ViT1VVOUtmdmNGZ2lXTVpfNjF0RVZsQ2RZajNRM0ZuRTQwR0c4LTFTU1VpSTB6Rm9n?oc=5"
     },
     {
      "name": "GuruFocus",
@@ -3665,8 +3710,8 @@
   {
    "ticker": "SMCI",
    "text": {
-    "en": "Shares fell 4% following a price target cut by Mizuho.",
-    "ar": "انخفضت الأسهم بنسبة 4% في أعقاب خفض السعر المستهدف من قبل ميزوهو."
+    "en": "SMCI shares slid 4% due to growing dilution concerns.",
+    "ar": "تراجعت أسهم SMCI بنسبة 4% بسبب تزايد مخاوف التخفيف."
    },
    "sources": [
     {
@@ -3682,30 +3727,30 @@
   {
    "ticker": "TSM",
    "text": {
-    "en": "Stock faces its worst quarter since 2002.",
-    "ar": "يواجه السهم أسوأ ربع له منذ عام 2002."
+    "en": "TSMC stock is testing recovery levels.",
+    "ar": "يختبر سهم تي إس إم سي مستويات التعافي."
    },
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVlQVFBncGt4bm5IbDFSUDVKNUNHdnh5MmlkN0hSYkpabjUtYU5SeUF5NGtCcjVka3g0TzJZT0NhX2ZOdkZTaU9EYW1hTnc0eGdsd2NaMklvMHlBTDRmSVM3NEdpUUJ6XzJGVFprcm9OMi12ZlB1TkhVcEtxZjNjYVd2V2pwYS1EUFB2S2t5aUVsdlJkUmVtbjFlZlhjSWdJY1hvWk0wT09LUGZDVFE?oc=5"
+     "name": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVpfOWNrSm1SUWhmdi1PdVlEWkxwMl9VS0kyVURWaWFYbmZkUUxCTnVQa0Z6emJHQXFCcUxKY1V2anNIZUtJN2lfdU1WNEFYcmVCRzJHZlNZcHRZZmR5ZVdfTXZhM2UxWjhFWmU1QlVMOGo1dlVNWUhPSThkN3RhRDFIXzVxYTRqa0tCdTNsT3MzU01oQzN5X182aVloUm5fbjJLdw?oc=5"
+    },
+    {
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnlkMzY2dXMzUDMzY0tZcHR4TG9mYklYeHFfcVliNUxzMjRDWW50U2lTbFB6QWZheFhzdUxrMWFsNWJ0N05aODJyc2k1NG5xWW9OMEdQa2htSkp5SEJWSmJxaVlQVF92Qmk4N1F5d010SEwyQ1FFaUNHdTI4elBtOWIxX0NsUmpRVU9zR0s4R0w?oc=5"
     }
    ]
   },
   {
    "ticker": "ENPH",
    "text": {
-    "en": "Stock up 3.2%; analysts debate valuation vs. AI support launches.",
-    "ar": "ارتفع السهم بنسبة 3.2%؛ يناقش المحللون التقييم مقابل إطلاق دعم الذكاء الاصطناعي."
+    "en": "Enphase Energy shares rose 3.2%.",
+    "ar": "ارتفعت أسهم إنفايز إنرجي بنسبة 3.2%."
    },
    "sources": [
     {
      "name": "GuruFocus",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDIyTzVSbjVIcWV1cVBJcjk5YzBkZkpmNklDSWZiZ0VjbjBtX0ZTcDZSejV5U0V3S3FjaXZ4UFJaVDhnUlZKVGxYMFhmanBEeGMzeVhvRTNiQUl5bmJOYTVzNDZmcWNQNzRQd3h4NU9ObmFEclFQNUsxWWRvclYxZ3REb3gxSGJWaXN2ZjMtOA?oc=5"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXp4LUhUb2NiS3F3czZJcFZkR3o4WG1nYU5uclRBM0FDNldlUUJpY2xlZnp0QTVybDliUm5hWnktOW4xRC1jYUU5QWdVOXlDWFBRSU1LM2Q1ZGgtSEZfU1FjRlA3VlVSdl9PLTdZRXpqQk92RENrV0NYd1kxcGUxRU5IUnM0X0kzOVY0bGNIbmVmcVBhVUl1TWZoWlhlSEk?oc=5"
     }
    ]
   },
@@ -3720,10 +3765,14 @@
   {
    "ticker": "ARM",
    "text": {
-    "en": "Stock trades flat near $180 support level.",
-    "ar": "يتم تداول السهم بشكل عرضي بالقرب من مستوى دعم 180 دولاراً."
+    "en": "Arm Holdings trades flat near $180 support.",
+    "ar": "يتداول سهم آرم هولدينغز بشكل عرضي بالقرب من مستوى دعم 180 دولاراً."
    },
    "sources": [
+    {
+     "name": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2piMTFRZ2s3bi02VFJfQ0tkZm43V2hVUXhOaDZrcU9PRmhKWFZjUkd1YmpfRkFIQkRZYmpEMGxXTXlLVVpXMUpjQmVnV1VIYTVHYUtfeU5IUTdBQTVBVTE0dzBXOXpRekJsOU9OQ3lpczJXSW5sejNlamRYNXVOTngyYXhqcnNJSTlpT2VKQnVDZVhNeFB0NDZ6aExrVmFW?oc=5"
+    },
     {
      "name": "Traders Union",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSWNnMzF3eUZXNHFTMGR0c1h1M3VRZ19GWjJmSHVWcGw2d0w0Tkt1SElMOC1jT1hhdHp4ZDFKWDdjdFhjVV9QRlpTY0dTc3BKQ01LYThVdlF4MGIyNTVOWGhQZ0trN3VIRzVIMWlwanZZV1F6QUx5WGNIdElYZURPdUFRODZPZlNMelE?oc=5"
@@ -3733,21 +3782,16 @@
   {
    "ticker": "MRVL",
    "text": {
-    "en": "Stock is back in the spotlight; no specific news catalyst identified.",
-    "ar": "عاد السهم إلى دائرة الضوء؛ لم يتم تحديد محفز إخباري محدد."
+    "en": "No company news found today.",
+    "ar": "لم يتم العثور على أخبار للشركة اليوم."
    },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcks5SDRfSXdiSW10WlVvQTBpNEliSm5JWmFudGJMVlgydmRKNjFXT3BmdC1sdFRaT0RjUDE2NVJMMVJlVThjTEhGRE5xMXRaYzFKanZjeDVEWjVLcVQyUWpDb2pyQmxJNFJVV0ZPWFB1UzdTMjFwMVNEOXU1RFRZSEs3T25PS283T3NzT0g1SW5yVWNWaDJXbDI2SWd1dw?oc=5"
-    }
-   ]
+   "sources": []
   },
   {
    "ticker": "ARQQ",
    "text": {
-    "en": "Stock fell 5.7% with a GF Score of 58/100.",
-    "ar": "انخفض السهم بنسبة 5.7% مع درجة GF تبلغ 58/100."
+    "en": "Arqit Quantum fell 5.7% today.",
+    "ar": "تراجع سهم أركيت كوانتوم بنسبة 5.7% اليوم."
    },
    "sources": [
     {
@@ -3767,10 +3811,14 @@
   {
    "ticker": "NET",
    "text": {
-    "en": "Stock meets momentum screens but setup calls for patience.",
-    "ar": "يلبي السهم شاشات الزخم ولكن الإعداد يتطلب الصبر."
+    "en": "Cloudflare is attracting investor attention, though technical setups suggest patience.",
+    "ar": "تجذب كلاود فلير اهتمام المستثمرين، رغم أن الإعدادات الفنية تشير إلى ضرورة التحلي بالصبر."
    },
    "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREQzdnQtc0F0QVJFdV8yX2p3RDBmWHpGZkl5cE5yUFc1UTJ2QzdoR09FUXN1OV9zUHBIZXFsdE5GbTZFOER1QjdGejBRbjlPcW9ReHZsWjM2dWZPRE9pQTBCbmVaak1pWENfak1UWDlBQ3lmZVFYeE4xUEdxZmRJM2FkSVNJRHE2dzJNZlhDRkUtYzM5WTZqcGVLRWVab25YUjZXX0lR?oc=5"
+    },
     {
      "name": "ChartMill",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMmozeE9IMnJ3UVFWRmVlMjR4dG5nakRkandSb0l0UFFtQmtMd1lsbHVBTVRkQWhWemNkTjlJOTdXTURvWEt0ckE3UjVGN1IxN2NRUmdrQVhPekZ3dEFaT1BRbVBQSnZsUUlXc0JidGs1Z25hYkZIbnl1ak1FckV6OUhIVkNDSWRkN3g1eGdreWpjdmpWcE9BOVBnNTQ3YnBnTEhIM3h3WngxT1RHNXFEUHljdVJRSTBNUTMtY01GVEtvNlZXUUpYdEtBZUFMU0stSnctSHJDMVRhYk8yQk52c0x2aGJnUWdoZG5HSV9CT21iek55eWozcUhXUUtIdw?oc=5"
@@ -3782,41 +3830,23 @@
   {
    "score": 9,
    "title": {
-    "en": "TSMC Faces Worst Quarter Since 2002",
-    "ar": "TSMC تواجه أسوأ ربع لها منذ عام 2002"
+    "en": "Tesla Safety Probe Expands",
+    "ar": "توسع التحقيق في سلامة سيارات تسلا"
    },
    "body": {
-    "en": "Taiwan Semiconductor Manufacturing Company is experiencing its most difficult quarter in over two decades. The decline has drawn significant attention from investors monitoring the chip sector's health.",
-    "ar": "تمر شركة تايوان لصناعة أشباه الموصلات بأصعب ربع لها منذ أكثر من عقدين. وقد جذب هذا التراجع اهتماماً كبيراً من المستثمرين الذين يراقبون صحة قطاع الرقائق."
+    "en": "The NHTSA has expanded its engineering analysis into Tesla's electronic door handles. The probe now covers approximately 3.7 million vehicles.",
+    "ar": "وسعت الإدارة الوطنية للسلامة المرورية على الطرق السريعة تحليلها الهندسي لمقابض أبواب تسلا الإلكترونية. ويغطي التحقيق الآن حوالي 3.7 مليون مركبة."
    },
    "why": {
-    "en": "As a primary foundry for major tech companies, TSMC's performance is a bellwether for the entire semiconductor industry.",
-    "ar": "بصفتها مسبكاً رئيسياً لشركات التكنولوجيا الكبرى، فإن أداء TSMC يعد مؤشراً لصناعة أشباه الموصلات بأكملها."
+    "en": "Regulatory scrutiny on core vehicle components poses a potential recall risk and operational cost for Tesla.",
+    "ar": "يشكل التدقيق التنظيمي على المكونات الأساسية للمركبات خطراً محتملاً للاستدعاء وتكاليف تشغيلية على تسلا."
    },
    "label": "confirmed",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVlQVFBncGt4bm5IbDFSUDVKNUNHdnh5MmlkN0hSYkpabjUtYU5SeUF5NGtCcjVka3g0TzJZT0NhX2ZOdkZTaU9EYW1hTnc0eGdsd2NaMklvMHlBTDRmSVM3NEdpUUJ6XzJGVFprcm9OMi12ZlB1TkhVcEtxZjNjYVd2V2pwYS1EUFB2S2t5aUVsdlJkUmVtbjFlZlhjSWdJY1hvWk0wT09LUGZDVFE?oc=5"
-    }
-   ]
-  },
-  {
-   "score": 8,
-   "title": {
-    "en": "Tesla Under Broader NHTSA Engineering Analysis",
-    "ar": "تسلا تخضع لتحليل هندسي أوسع من قبل الإدارة الوطنية للسلامة المرورية"
-   },
-   "body": {
-    "en": "The NHTSA has expanded its engineering analysis into Tesla's electronic door handles. The probe affects millions of vehicles and adds regulatory pressure on the company.",
-    "ar": "وسعت الإدارة الوطنية للسلامة المرورية على الطرق السريعة تحليلها الهندسي لمقابض أبواب تسلا الإلكترونية. يؤثر التحقيق على ملايين المركبات ويضيف ضغوطاً تنظيمية على الشركة."
-   },
-   "why": {
-    "en": "Regulatory probes into core vehicle components can lead to costly recalls and impact brand sentiment.",
-    "ar": "يمكن أن تؤدي التحقيقات التنظيمية في المكونات الأساسية للمركبات إلى عمليات استدعاء مكلفة وتؤثر على معنويات العلامة التجارية."
-   },
-   "label": "confirmed",
-   "sources": [
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnJUUlVzZjRHNjlJdmFTZ25iUk5IZ0NYSHQ2YVo3MUxsSTdGRVlwVXV5OVlJaUhsWFZNbnRRQlZOZUpGQkZsMno3cU1ualJYdkFmT0pwTXM5YVhXaV85bkl6Vm5vTEg1Yk5iT1pfMmJLT3hwNW9YNnhTRGVha2R3ZVlQWW5kNGw4QlhyeGU2U1NkY2FU?oc=5"
+    },
     {
      "name": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3ZTTnR6bXlCZmVraGVfNkRkWXB4TjFGUy10M1RNaU1JbktXUVMxRzJXUXYyMHBHdGE4dDdHLTNsSlF2WW81OGU5UmswUVk1c3AycW9hazg5bmFKQVE4NE8wc1BlbHRubURWZnI1Mk5IUFFESjNzdjhhcFdPaHBQejR4WC1hM2hkZlYycFhVWVV6aHl3YTVSNW5CdjE?oc=5"
@@ -3830,16 +3860,42 @@
   {
    "score": 8,
    "title": {
-    "en": "SMCI Shares Slide on Dilution Concerns",
-    "ar": "أسهم SMCI تتراجع بسبب مخاوف التخفيف"
+    "en": "Microsoft CEO Questions AI Premise",
+    "ar": "الرئيس التنفيذي لمايكروسوفت يشكك في فرضيات الذكاء الاصطناعي"
    },
    "body": {
-    "en": "Super Micro Computer shares fell 4% today after Mizuho trimmed its price target to $28. Investors are increasingly concerned about potential equity dilution.",
-    "ar": "انخفضت أسهم سوبر مايكرو كمبيوتر بنسبة 4% اليوم بعد أن خفض ميزوهو سعره المستهدف إلى 28 دولاراً. يشعر المستثمرون بقلق متزايد بشأن التخفيف المحتمل للأسهم."
+    "en": "Satya Nadella has publicly expressed doubts regarding the basic premises of the current AI boom. Microsoft shares slipped following these comments.",
+    "ar": "أعرب ساتيا ناديلا علناً عن شكوكه بشأن الفرضيات الأساسية لطفرة الذكاء الاصطناعي الحالية. وتراجع سهم مايكروسوفت عقب هذه التصريحات."
    },
    "why": {
-    "en": "Dilution concerns often weigh heavily on stock prices as they signal potential value reduction for current shareholders.",
-    "ar": "غالباً ما تؤثر مخاوف التخفيف بشكل كبير على أسعار الأسهم لأنها تشير إلى انخفاض محتمل في القيمة للمساهمين الحاليين."
+    "en": "As a major AI investor, Microsoft's leadership skepticism may signal a shift in market expectations for AI profitability.",
+    "ar": "باعتبارها مستثمراً رئيسياً في الذكاء الاصطناعي، قد تشير شكوك قيادة مايكروسوفت إلى تحول في توقعات السوق لربحية الذكاء الاصطناعي."
+   },
+   "label": "confirmed",
+   "sources": [
+    {
+     "name": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5"
+    },
+    {
+     "name": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamlscmFsRVVmREwzaFNzc3ZDcWNURHc4cTVtUXpIN18zbzNiTHdNQkJTaFM4TTZtRUQ5QlZFbER4b0NSUy1sVy1Cc1JlZTV0Q1lweFc0MG13d0otOXlqWW5KN3JLUEMxOC10Nko0QTVPcHl5OHhsUlMxcDNWTU84VHhFVkFMVC1QNEZUd0hXNVgwQzFqYV9iZndCUFBPdzhoZGdOTmpn?oc=5"
+    }
+   ]
+  },
+  {
+   "score": 7,
+   "title": {
+    "en": "Super Micro Computer Faces Dilution Concerns",
+    "ar": "سوبر مايكرو تواجه مخاوف بشأن تخفيف الأسهم"
+   },
+   "body": {
+    "en": "Shares of Super Micro Computer (SMCI) fell 4% today. Investors are reacting to growing concerns regarding potential share dilution.",
+    "ar": "تراجعت أسهم سوبر مايكرو (SMCI) بنسبة 4% اليوم. ويتفاعل المستثمرون مع المخاوف المتزايدة بشأن التخفيف المحتمل للأسهم."
+   },
+   "why": {
+    "en": "Dilution concerns often weigh on stock prices by reducing earnings per share for existing holders.",
+    "ar": "غالباً ما تؤثر مخاوف التخفيف على أسعار الأسهم من خلال تقليل ربحية السهم للمساهمين الحاليين."
    },
    "label": "confirmed",
    "sources": [
@@ -3852,32 +3908,6 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5"
     }
    ]
-  },
-  {
-   "score": 7,
-   "title": {
-    "en": "Microsoft CEO Cautions on AI Results",
-    "ar": "الرئيس التنفيذي لمايكروسوفت يحذر بشأن نتائج الذكاء الاصطناعي"
-   },
-   "body": {
-    "en": "Microsoft shares slipped following comments from CEO Satya Nadella expressing caution about the immediate impact of AI. He warned that the industry must deliver real results.",
-    "ar": "تراجعت أسهم مايكروسوفت في أعقاب تعليقات من الرئيس التنفيذي ساتيا ناديلا عبر فيها عن حذره بشأن التأثير الفوري للذكاء الاصطناعي. وحذر من أن الصناعة يجب أن تقدم نتائج حقيقية."
-   },
-   "why": {
-    "en": "Market sentiment is highly sensitive to leadership commentary on AI, given the massive capital expenditure currently flowing into the sector.",
-    "ar": "معنويات السوق حساسة للغاية لتعليقات القيادة حول الذكاء الاصطناعي، بالنظر إلى الإنفاق الرأسمالي الهائل الذي يتدفق حالياً إلى القطاع."
-   },
-   "label": "confirmed",
-   "sources": [
-    {
-     "name": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNmU3Q4cGo4MEhQaUlJVzNlVncyQ1NpWDVadzdGYTVLblJLaW9GYno5cEZIS1cwSllsWG9MVFVBbFMza25zTlNYTV9HQXNjWkVWZzNYY2t3N3RiTXpKb3FnbFJ0ZGYxZzdUMFpKMk5zRHllZ09JMmtsaHF5ZUVyaml4ZjRVZnA1cmtuUk9aV3hJME1YcVZHRjRKQWk?oc=5"
-    },
-    {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamlscmFsRVVmREwzaFNzc3ZDcWNURHc4cTVtUXpIN18zbzNiTHdNQkJTaFM4TTZtRUQ5QlZFbER4b0NSUy1sVy1Cc1JlZTV0Q1lweFc0MG13d0otOXlqWW5KN3JLUEMxOC10Nko0QTVPcHl5OHhsUlMxcDNWTU84VHhFVkFMVC1QNEZUd0hXNVgwQzFqYV9iZndCUFBPdzhoZGdOTmpn?oc=5"
-    }
-   ]
   }
  ],
  "also_noted": [
@@ -3888,8 +3918,8 @@
     "ar": "العملات المشفرة"
    },
    "body": {
-    "en": "MARA Holdings officer Zabi proposed a sale of 4,887 shares, while the company continues to monitor financing pressures.",
-    "ar": "اقترح المسؤول زابي في شركة مارا القابضة بيع 4,887 سهماً، بينما تواصل الشركة مراقبة ضغوط التمويل."
+    "en": "MARA Holdings officer proposed to sell 4,887 shares, while the stock tests recovery levels.",
+    "ar": "اقترح مسؤول في شركة مارا هولدينغز بيع 4,887 سهماً، بينما يختبر السهم مستويات التعافي."
    },
    "sources": [
     {
@@ -3909,61 +3939,42 @@
     "ar": "الفضاء"
    },
    "body": {
-    "en": "Rocket Lab faces investor scrutiny following its Iridium acquisition, while SpaceX's Mars rocket recovery remains a key industry milestone.",
-    "ar": "تواجه شركة روكيت لاب تدقيق المستثمرين بعد استحواذها على إيريديوم، بينما يظل استرداد صاروخ المريخ التابع لشركة سبيس إكس معلماً رئيسياً في الصناعة."
+    "en": "SpaceX successfully recovered its Mars-bound rocket for the first time, impacting the SPCX outlook.",
+    "ar": "نجحت سبيس إكس في استعادة صاروخها المتجه للمريخ لأول مرة، مما يؤثر على التوقعات لـ SPCX."
    },
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW1ISnJUaEotdmlsS3ItYmZnWWJuYnNIdXVrdWREYmxsNEk4NXIwd3U3eVhVRG05RUdKbXpkRU1MNDh1d240UGRraVBLNVFIXzNLS0tRcFg3cm50WktmYV9UbVctWU9TRHRBemduZFV0dTV1NW96ajBYbTVwLVhwWGZ5N2paNDNLV3QxR3RpTW11dDNvOHcxZTBMSi1IZ1FXQmdaU1F2LVRERk5ROXF0TWY4NkRENk5WdXY4?oc=5"
-    },
-    {
      "name": "Barchart.com",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVDliT09HWFV0WC1oLTgxb0FDSmpfUzRLQmRvc3FfcGI0RmpDajJaV2Jvem1uNEYwb3d5Z1EtLVZrRkZYWDczZGRwcW5LcXVnMTFpZXNvT0FvWHhlWU1WT3BkNkp0LWhMSTRfclVCOEVrSlJmT2JnTmRaT3F6X0pWZ0w2Mko3OG45bU5HUnh6aF9kblFuNm4yTmVINTFLLTNOcW5tMENEWFd1MndqRmlTZ091SXBXOGpTR2hnajVoT1NVUlhRMHVfTHcteS03U2ZWNzJkOF9EakxTWVFFUEVmWTRlVmtMVUZhSkFWVg?oc=5"
-    },
-    {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONUpDS0JnMWZGV0R3Q21pRFByVVNnYXF6Xzd4d2I3UDJ2WXJPQ1RqYjFEQjZ1Ql9nR0hUSlJUdTBrZ1V3cjRvd1lPOTZ4UFRxRElCblFFcTVabVRPQjlVNXFQVExVWFpCN0FwRU51YXhjdzdvTWVwcm1kbE9WZjF3VUxoaHBUTEdkc05iRWx3M0JabTJqYUNvTTVqaGY5S0gzbmVsYjNmdlNUWWFlZU9oX2taWXJ0OUZHdmJha25XMnlYaW81X3pFSDdMdW9UZnZTS1dIbk15YTIzVzNaSngxUlBiZ05mZUdSdWEyc2VGSVdMV0hueXc?oc=5"
     }
    ]
   },
   {
-   "score": 5,
+   "score": 4,
    "title": {
     "en": "Mining and metals",
     "ar": "التعدين والمعادن"
    },
    "body": {
-    "en": "No significant new developments reported in the mining and metals sector today.",
-    "ar": "لم يتم الإبلاغ عن أي تطورات جديدة مهمة في قطاع التعدين والمعادن اليوم."
+    "en": "No significant sector-wide news was found today.",
+    "ar": "لم يتم العثور على أخبار مهمة على مستوى القطاع اليوم."
    },
    "sources": []
   }
  ],
- "upcoming": [
-  {
-   "when": {
-    "en": "January 1",
-    "ar": "١ يناير"
-   },
-   "what": {
-    "en": "AMD stock event",
-    "ar": "حدث سهم AMD"
-   }
-  }
- ],
+ "upcoming": [],
  "figures": [],
  "movers": [],
  "movers_note": {
-  "en": "Prices at 5:40 PM Riyadh time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
-  "ar": "الأسعار عند 5:40 مساءً بتوقيت الرياض، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم."
+  "en": "Prices at 5:50 PM Riyadh time, against the previous close (Yahoo Finance, or Stooq as backup). They move during the day.",
+  "ar": "الأسعار عند 5:50 مساءً بتوقيت الرياض، مقارنة بالإغلاق السابق (من Yahoo Finance أو Stooq كمصدر احتياطي)، وتتغير خلال اليوم."
  },
  "feeds_report": {
   "worked": [
    "Watchlist headlines (AGLT…AMZN) via Google News, Yahoo refused (100)",
-   "Watchlist headlines (MSFT…SOFI) via Google News, Yahoo refused (94)",
+   "Watchlist headlines (MSFT…SOFI) via Google News, Yahoo refused (98)",
    "Watchlist headlines (AVGO…ARQQ) via Google News, Yahoo refused (49)",
-   "Watchlist headlines (BTQ…NET) via Google News, Yahoo refused (32)",
+   "Watchlist headlines (BTQ…NET) via Google News, Yahoo refused (34)",
    "CNBC Top News (15)",
    "MarketWatch (10)",
    "Wall Street Journal (headlines) (0)",
@@ -3988,8 +3999,8 @@
   "ar": "الثلاثاء 29 ديسمبر 2026 · تُحدَّث هذه الصفحة على مدار اليوم عند وصول أخبار مهمة، وجميع الأوقات بتوقيت الرياض"
  },
  "last_updated": {
-  "en": "Last updated Tue 29 Dec 2026, 5:40 PM Riyadh time",
-  "ar": "آخر تحديث الثلاثاء 29 ديسمبر 2026، 5:40 مساءً بتوقيت الرياض"
+  "en": "Last updated Tue 29 Dec 2026, 5:50 PM Riyadh time",
+  "ar": "آخر تحديث الثلاثاء 29 ديسمبر 2026، 5:50 مساءً بتوقيت الرياض"
  },
  "made_by": "gemini / gemini-3.1-flash-lite",
  "trusted_sources": [
@@ -4105,8 +4116,8 @@
   }
  ],
  "roundup_date": "2026-12-29",
- "updated_at": "2026-12-29T14:40:28+00:00",
- "checked_at": "2026-12-29T14:40:28+00:00",
+ "updated_at": "2026-12-29T14:50:35+00:00",
+ "checked_at": "2026-12-29T14:50:35+00:00",
  "mode": "update",
  "watchlist_source": "TradingView",
  "session": {
